@@ -3,17 +3,19 @@
 from __future__ import annotations
 
 import argparse
+import fcntl
 import json
 import os
 import re
 import sys
+import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode, urlparse
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 PARENT_GROUP = "Skydex"
 TAXONOMY_NAME = "Skydex verdict"
@@ -34,6 +36,14 @@ LOCAL_HOSTS = {"127.0.0.1", "localhost", "::1"}
 
 class ApiError(RuntimeError):
     pass
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise ApiError(f"refusing redirect from {req.full_url} to {newurl}")
+
+
+_OPENER = build_opener(_NoRedirect)
 
 
 class SkyPortal:
@@ -62,25 +72,38 @@ class SkyPortal:
         if body is not None:
             headers["Content-Type"] = "application/json"
         req = Request(url, data=body, headers=headers, method=method)
-        try:
-            with urlopen(req, timeout=self.timeout) as resp:
-                raw = resp.read()
-                status = resp.status
-        except HTTPError as exc:
-            raw = exc.read()
-            status = exc.code
-            payload = _decode(raw)
-            if status not in ok:
+        last_error: Exception | None = None
+        for attempt in range(4):
+            try:
+                with _OPENER.open(req, timeout=self.timeout) as resp:
+                    raw = resp.read()
+                    status = resp.status
+            except HTTPError as exc:
+                raw = exc.read()
+                status = exc.code
+                payload = _decode(raw)
+                if status in ok:
+                    return payload
+                if status in {429, 500, 502, 503, 504} and attempt < 3:
+                    time.sleep(2**attempt)
+                    last_error = ApiError(
+                        f"{method} /api/{path} -> {status}: {_message(payload)}"
+                    )
+                    continue
                 raise ApiError(
                     f"{method} /api/{path} -> {status}: {_message(payload)}"
                 ) from None
+            except URLError as exc:
+                if attempt < 3:
+                    time.sleep(2**attempt)
+                    last_error = ApiError(f"{method} /api/{path} failed: {exc.reason}")
+                    continue
+                raise ApiError(f"{method} /api/{path} failed: {exc.reason}") from None
+            payload = _decode(raw)
+            if status not in ok:
+                raise ApiError(f"{method} /api/{path} -> {status}: {_message(payload)}")
             return payload
-        except URLError as exc:
-            raise ApiError(f"{method} /api/{path} failed: {exc.reason}") from None
-        payload = _decode(raw)
-        if status not in ok:
-            raise ApiError(f"{method} /api/{path} -> {status}: {_message(payload)}")
-        return payload
+        raise last_error or ApiError(f"{method} /api/{path} failed")
 
 
 def _decode(raw: bytes) -> Any:
@@ -113,30 +136,41 @@ def hunt_group_name(hunt: str) -> str:
     return f"Skydex: {hunt}"
 
 
-def load_token(explicit: str | None, token_file: str | None) -> str:
+def load_token(
+    explicit: str | None, token_file: str | None, *, allow_local_fallback: bool
+) -> str:
     if explicit:
         return explicit.strip()
     env_token = os.environ.get("SKYPORTAL_TOKEN") or os.environ.get("FRITZ_TOKEN")
     if env_token:
         return env_token.strip()
-    path = Path(
-        token_file
-        or os.environ.get("SKYPORTAL_TOKEN_FILE")
-        or "/skyportal/.tokens.yaml"
-    )
+    if token_file or os.environ.get("SKYPORTAL_TOKEN_FILE"):
+        path = Path(token_file or os.environ["SKYPORTAL_TOKEN_FILE"])
+        if path.is_file():
+            return _token_from_file(path)
+        raise SystemExit(f"Token file not found: {path}")
+    if not allow_local_fallback:
+        raise SystemExit(
+            "Remote imports need an explicit token via --token, --token-file, "
+            "SKYPORTAL_TOKEN, or FRITZ_TOKEN."
+        )
+    path = Path("/skyportal/.tokens.yaml")
     if path.is_file():
-        text = path.read_text()
-        for line in text.splitlines():
-            line = line.strip()
-            if not line or line.startswith("#"):
-                continue
-            return line.split()[-1]
+        return _token_from_file(path)
     docker_token = _token_from_local_container()
     if docker_token:
         return docker_token
     raise SystemExit(
         "No API token found. Set SKYPORTAL_TOKEN, pass --token, or --token-file."
     )
+
+
+def _token_from_file(path: Path) -> str:
+    for line in path.read_text().splitlines():
+        line = line.strip()
+        if line and not line.startswith("#"):
+            return line.split()[-1]
+    raise SystemExit(f"No token found in {path}")
 
 
 def _token_from_local_container() -> str | None:
@@ -176,6 +210,11 @@ def _token_from_local_container() -> str | None:
     return None
 
 
+def is_local_url(base_url: str) -> bool:
+    host = (urlparse(base_url).hostname or "").lower()
+    return host in LOCAL_HOSTS
+
+
 def assert_safe_base_url(base_url: str, allow_remote: bool) -> None:
     parsed = urlparse(base_url)
     host = (parsed.hostname or "").lower()
@@ -185,6 +224,10 @@ def assert_safe_base_url(base_url: str, allow_remote: bool) -> None:
         raise SystemExit(
             f"Refusing non-local base URL {base_url!r}. "
             "Pass --allow-remote to import into another Fritz instance."
+        )
+    if parsed.scheme != "https":
+        raise SystemExit(
+            f"Refusing non-local base URL {base_url!r} without HTTPS."
         )
 
 
@@ -201,10 +244,11 @@ def agent_link(search: dict[str, Any]) -> str | None:
 
 
 def one_line_result(search: dict[str, Any]) -> str:
-    return (
-        (search.get("headline_result") or search.get("summary") or "").strip()
-        or "(no headline result)"
-    )
+    headline = (search.get("headline_result") or "").strip()
+    summary = (search.get("summary") or "").strip()
+    if headline and headline.lower() != "still running.":
+        return headline
+    return summary or headline or "(no headline result)"
 
 
 def has_coords(item: dict[str, Any]) -> bool:
@@ -215,61 +259,61 @@ def object_verdict(search: dict[str, Any], item: dict[str, Any]) -> str:
     note = " ".join(
         str(item.get(key) or "") for key in ("note", "name", "description")
     ).lower()
-    if "rejected" in note or "false positive" in note or "false trigger" in note:
+    if any(word in note for word in ("rejected", "false positive", "false trigger", "died")):
         return "rejected"
     if "recovered" in note:
         return "benchmark recovered"
-    name = str(item.get("name") or "")
+    name = str(item.get("name") or "").strip()
     blob = f"{search.get('headline_result') or ''} {search.get('summary') or ''}"
-    blob_l = blob.lower()
-    name_l = name.lower()
-    if item.get("_kind") in {"points", "extra_points"} and re.search(
-        r"recovered \d+ known", blob_l
+    for sentence in re.split(r"[.;]", blob):
+        sentence_l = sentence.lower()
+        if not name or name.lower() not in sentence_l:
+            continue
+        if any(word in sentence_l for word in ("false positive", "false trigger", "died", "rejected")):
+            return "rejected"
+        if "recover" in sentence_l or re.search(r"\bseen\b", sentence_l):
+            return "benchmark recovered"
+    points = [
+        p
+        for p in (search.get("points") or [])
+        if isinstance(p, dict) and has_coords(p)
+    ]
+    headline = (search.get("headline_result") or "").lower()
+    counted = re.search(r"recovered (\d+) known", headline)
+    if (
+        counted
+        and item.get("_kind") == "points"
+        and int(counted.group(1)) == len(points)
     ):
         return "benchmark recovered"
-    if name_l and name_l in blob_l:
-        window_hit = False
-        for match in re.finditer(re.escape(name_l), blob_l):
-            start = max(0, match.start() - 40)
-            end = min(len(blob_l), match.end() + 40)
-            window = blob_l[start:end]
-            if "recover" in window or "benchmark" in window:
-                window_hit = True
-                break
-        if window_hit:
-            return "benchmark recovered"
-        if "false positive" in blob_l and name_l in blob_l:
-            # Keep search-level verdict unless the name is listed as a false positive.
-            fp_idx = blob_l.find("false positive")
-            name_idx = blob_l.find(name_l)
-            if fp_idx != -1 and abs(fp_idx - name_idx) < 80:
-                return "rejected"
     verdict = str(search.get("verdict") or "NULL")
     return verdict if verdict in VERDICTS else "NULL"
 
 
 def collect_coord_items(search: dict[str, Any]) -> list[dict[str, Any]]:
-    items: list[dict[str, Any]] = []
-    seen: set[str] = set()
+    merged: dict[str, dict[str, Any]] = {}
+    order: list[str] = []
     for kind in ("points", "extra_points", "objects"):
         for raw in search.get(kind) or []:
-            if not isinstance(raw, dict) or not has_coords(raw):
+            if not isinstance(raw, dict):
                 continue
             name = str(raw.get("name") or "unnamed")
             key = name.strip().lower()
-            if key in seen:
-                # Keep the first occurrence; later notes are merged below.
-                for existing in items:
-                    if str(existing.get("name") or "").strip().lower() == key:
-                        if raw.get("note") and not existing.get("note"):
-                            existing["note"] = raw["note"]
-                        break
+            if key not in merged:
+                item = dict(raw)
+                item["_kind"] = kind
+                merged[key] = item
+                order.append(key)
                 continue
-            seen.add(key)
-            item = dict(raw)
-            item["_kind"] = kind
-            items.append(item)
-    return items
+            existing = merged[key]
+            if raw.get("note") and not existing.get("note"):
+                existing["note"] = raw["note"]
+            if has_coords(raw) and not has_coords(existing):
+                existing["ra_deg"] = raw["ra_deg"]
+                existing["dec_deg"] = raw["dec_deg"]
+                if raw.get("coord_source"):
+                    existing["coord_source"] = raw["coord_source"]
+    return [merged[key] for key in order if has_coords(merged[key])]
 
 
 def collect_unlocated(search: dict[str, Any]) -> list[str]:
@@ -353,7 +397,7 @@ def find_group(api: SkyPortal, name: str) -> dict[str, Any] | None:
         for group in data:
             if group.get("name") == name:
                 return group
-        return data[0] if data else None
+        return None
     if isinstance(data, dict):
         for key in ("user_groups", "all_groups", "user_accessible_groups"):
             for group in data.get(key) or []:
@@ -378,6 +422,8 @@ def ensure_group(
     description: str,
     user_id: int,
     member_ids: list[int],
+    *,
+    add_members: bool,
 ) -> int:
     existing = find_group(api, name)
     if existing is None:
@@ -398,24 +444,22 @@ def ensure_group(
             f"groups/{group_id}",
             data={"name": name, "description": description},
         )
+    if not add_members:
+        return group_id
     detail = api.request("GET", f"groups/{group_id}").get("data") or {}
-    # Keep hunt groups stream-free so local debug users can be added as members.
-    for stream in detail.get("streams") or []:
-        api.request(
-            "DELETE",
-            f"groups/{group_id}/streams/{int(stream['id'])}",
-            ok=(200, 400),
-        )
     have = {int(u["id"]) for u in detail.get("users") or [] if u.get("id") is not None}
     for member_id in member_ids:
         if member_id in have:
             continue
-        api.request(
-            "POST",
-            f"groups/{group_id}/users",
-            data={"userID": member_id, "admin": member_id == user_id},
-            ok=(200, 400),
-        )
+        try:
+            api.request(
+                "POST",
+                f"groups/{group_id}/users",
+                data={"userID": member_id, "admin": member_id == user_id},
+            )
+        except ApiError as exc:
+            if "already" not in str(exc).lower():
+                raise
     return group_id
 
 
@@ -424,16 +468,12 @@ def ensure_taxonomy(api: SkyPortal, group_ids: list[int]) -> int:
     for tax in payload.get("data") or []:
         if tax.get("name") == TAXONOMY_NAME:
             tax_id = int(tax["id"])
+            # Hierarchy edits are rejected, and this SkyPortal build errors on
+            # group_ids updates. Keep the existing taxonomy and refresh metadata.
             api.request(
                 "PUT",
                 f"taxonomy/{tax_id}",
-                data={
-                    "hierarchy": taxonomy_hierarchy(),
-                    "group_ids": group_ids,
-                    "isLatest": True,
-                    "version": TAXONOMY_VERSION,
-                },
-                ok=(200, 400),
+                data={"isLatest": True, "version": TAXONOMY_VERSION},
             )
             return tax_id
     created = api.request(
@@ -469,17 +509,29 @@ def upsert_source(
     group_ids: list[int],
     origin: str,
 ) -> None:
-    api.request(
-        "POST",
-        "sources",
-        data={
-            "id": obj_id,
-            "ra": ra,
-            "dec": dec,
-            "group_ids": group_ids,
-            "origin": origin,
-        },
-    )
+    try:
+        api.request("GET", f"sources/{quote(obj_id, safe='')}")
+        exists = True
+    except ApiError as exc:
+        if "404" not in str(exc) and "Cannot find" not in str(exc):
+            raise
+        exists = False
+    payload = {
+        "id": obj_id,
+        "ra": ra,
+        "dec": dec,
+        "group_ids": group_ids,
+        "origin": origin,
+    }
+    if exists:
+        api.request(
+            "PATCH",
+            f"sources/{quote(obj_id, safe='')}",
+            data={"ra": ra, "dec": dec, "origin": origin},
+        )
+        api.request("POST", "sources", data=payload)
+        return
+    api.request("POST", "sources", data=payload)
 
 
 def upsert_comment(api: SkyPortal, obj_id: str, text: str, group_ids: list[int], marker: str) -> str:
@@ -525,10 +577,19 @@ def upsert_classification(
         ),
         None,
     )
-    if match and match.get("classification") == classification:
-        return
     if match and match.get("id") is not None:
-        api.request("DELETE", f"classification/{match['id']}")
+        api.request(
+            "PUT",
+            f"classification/{match['id']}",
+            data={
+                "classification": classification,
+                "origin": CLASSIFICATION_ORIGIN,
+                "taxonomy_id": taxonomy_id,
+                "probability": 1.0,
+                "group_ids": group_ids,
+            },
+        )
+        return
     api.request(
         "POST",
         "classification",
@@ -570,17 +631,34 @@ def upsert_annotation(
     )
 
 
-def upsert_tag(api: SkyPortal, obj_id: str, tag_id: int, group_ids: list[int]) -> None:
-    api.request(
-        "POST",
-        "objtag",
-        data={
-            "objtagoption_id": tag_id,
-            "obj_id": obj_id,
-            "group_ids": group_ids,
-        },
-        ok=(200, 400),
-    )
+def reconcile_verdict_tags(
+    api: SkyPortal,
+    obj_id: str,
+    tag_ids: dict[str, int],
+    verdict: str,
+    group_ids: list[int],
+) -> None:
+    wanted = tag_ids[verdict]
+    payload = api.request("GET", "objtag", params={"obj_id": obj_id})
+    owned = set(tag_ids.values())
+    present = False
+    for assoc in payload.get("data") or []:
+        option_id = assoc.get("objtagoption_id")
+        if option_id == wanted:
+            present = True
+            continue
+        if option_id in owned and assoc.get("id") is not None:
+            api.request("DELETE", f"objtag/{assoc['id']}")
+    if not present:
+        api.request(
+            "POST",
+            "objtag",
+            data={
+                "objtagoption_id": wanted,
+                "obj_id": obj_id,
+                "group_ids": group_ids,
+            },
+        )
 
 
 def unique_obj_id(search_id: str, name: str, used: set[str]) -> str:
@@ -640,11 +718,57 @@ def hunt_description(hunt: str, searches: list[dict[str, Any]], unlocated: dict[
     return "\n".join(lines)
 
 
+def list_group_sources(api: SkyPortal, group_id: int) -> list[dict[str, Any]]:
+    sources: list[dict[str, Any]] = []
+    page = 1
+    while True:
+        payload = api.request(
+            "GET",
+            "sources",
+            params={"group_ids": group_id, "numPerPage": 500, "pageNumber": page},
+        )
+        data = payload.get("data") or {}
+        batch = data.get("sources") or []
+        sources.extend(batch)
+        total = int(data.get("totalMatches") or 0)
+        if not batch or len(sources) >= total:
+            return sources
+        page += 1
+
+
+def unsave_stale_sources(
+    api: SkyPortal, group_ids: list[int], keep_ids: set[str]
+) -> int:
+    removed = 0
+    seen: set[str] = set()
+    for group_id in group_ids:
+        for source in list_group_sources(api, group_id):
+            obj_id = str(source.get("id") or "")
+            if not obj_id or obj_id in keep_ids or obj_id in seen:
+                continue
+            if not re.match(r"^AST\d+-", obj_id):
+                continue
+            seen.add(obj_id)
+            for gid in group_ids:
+                try:
+                    api.request(
+                        "DELETE",
+                        f"sources/{quote(obj_id, safe='')}",
+                        data={"group_id": gid},
+                    )
+                except ApiError as exc:
+                    if "No such source" not in str(exc):
+                        raise
+            removed += 1
+    return removed
+
+
 def import_findings(
     api: SkyPortal,
     findings: list[dict[str, Any]],
     *,
     workers: int = 8,
+    add_members: bool = False,
 ) -> dict[str, int]:
     profile = api.request("GET", "internal/profile")["data"]
     user_id = int(profile["id"])
@@ -659,6 +783,7 @@ def import_findings(
         parent_description(findings, unlocated),
         user_id,
         member_ids,
+        add_members=add_members,
     )
     hunts = sorted({str(s.get("hunt")) for s in findings if s.get("hunt")})
     hunt_ids = {
@@ -668,6 +793,7 @@ def import_findings(
             hunt_description(hunt, findings, unlocated),
             user_id,
             member_ids,
+            add_members=add_members,
         )
         for hunt in hunts
     }
@@ -701,6 +827,7 @@ def import_findings(
         "unlocated_searches": sum(
             1 for s in findings if not collect_coord_items(s)
         ),
+        "sources_removed": 0,
     }
 
     def load_one(job: dict[str, Any]) -> str:
@@ -752,7 +879,7 @@ def import_findings(
             },
             group_ids=group_ids,
         )
-        upsert_tag(api, obj_id, tag_ids[verdict], group_ids)
+        reconcile_verdict_tags(api, obj_id, tag_ids, verdict, group_ids)
         return comment_status
 
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
@@ -762,6 +889,11 @@ def import_findings(
             stats["sources"] += 1
             stats[f"comments_{status}"] += 1
 
+    stats["sources_removed"] = unsave_stale_sources(
+        api,
+        [parent_id, *hunt_ids.values()],
+        {job["obj_id"] for job in jobs},
+    )
     return stats
 
 
@@ -791,24 +923,34 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     assert_safe_base_url(args.base_url, args.allow_remote)
-    token = load_token(args.token, args.token_file)
+    local = is_local_url(args.base_url)
+    token = load_token(args.token, args.token_file, allow_local_fallback=local)
     findings = json.loads(Path(args.findings).read_text())
     if not isinstance(findings, list):
         raise SystemExit("findings.json must be a list of searches")
-    api = SkyPortal(args.base_url, token)
-    stats = import_findings(api, findings, workers=args.workers)
-    sources = api.request(
-        "GET",
-        "sources",
-        params={"numPerPage": 1, "group_ids": find_group(api, PARENT_GROUP)["id"]},
-    )
-    total = (sources.get("data") or {}).get("totalMatches")
+    lock_path = Path("/tmp/skydex-import.lock")
+    with lock_path.open("w") as lock_file:
+        fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)
+        api = SkyPortal(args.base_url, token)
+        stats = import_findings(
+            api, findings, workers=args.workers, add_members=local
+        )
+        group = find_group(api, PARENT_GROUP)
+        if group is None:
+            raise SystemExit("Skydex group was not created")
+        sources = api.request(
+            "GET",
+            "sources",
+            params={"numPerPage": 1, "group_ids": group["id"]},
+        )
+        total = (sources.get("data") or {}).get("totalMatches")
     print(
         "Skydex import complete: "
         f"{stats['sources']} sources processed, "
         f"comments created={stats['comments_created']} "
         f"updated={stats['comments_updated']} "
         f"unchanged={stats['comments_unchanged']}, "
+        f"removed={stats['sources_removed']}, "
         f"unlocated searches={stats['unlocated_searches']}, "
         f"Skydex group source count={total}"
     )

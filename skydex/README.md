@@ -48,10 +48,12 @@ Token lookup order:
 1. `--token`
 2. `SKYPORTAL_TOKEN` or `FRITZ_TOKEN`
 3. `--token-file` or `SKYPORTAL_TOKEN_FILE`
-4. `/skyportal/.tokens.yaml`
-5. The local Docker container file `/skyportal/.tokens.yaml` in `skyportal-web-1`
+4. `/skyportal/.tokens.yaml` (localhost only)
+5. The local Docker container file `/skyportal/.tokens.yaml` in `skyportal-web-1` (localhost only)
 
-By default the importer refuses any base URL that is not localhost.
+By default the importer refuses any base URL that is not localhost. A remote
+URL also requires HTTPS and an explicit token. Local token files are not sent
+to a remote host.
 
 ## Boot hook
 
@@ -80,8 +82,12 @@ uv run skydex/import_findings.py \
   --allow-remote
 ```
 
-`--allow-remote` is required for any non-localhost URL. Use a token that can
-create groups, upload sources, comment, classify, annotate, and manage tags.
+`--allow-remote` is required for any non-localhost URL, and that URL must use
+HTTPS. Pass the remote token explicitly; the importer will not reuse a local
+token file or the local Docker token. Use a token that can create groups,
+upload sources, comment, classify, annotate, and manage tags. On localhost the
+importer also adds the instance's existing users to the Skydex groups so the
+debug-login account can open the logbook. Remote imports do not add users.
 
 ## Filtering in the UI
 

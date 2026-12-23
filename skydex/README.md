@@ -1,0 +1,98 @@
+# Skydex logbook
+
+This directory turns a local Fritz (SkyPortal) instance into a durable logbook of
+Skydex astronomy searches. The source of truth is [`findings.json`](findings.json).
+[`import_findings.py`](import_findings.py) rebuilds the logbook from that file
+through the SkyPortal REST API. Re-running the importer updates existing groups,
+sources, comments, classifications, annotations, and tags instead of duplicating
+them.
+
+## What gets loaded
+
+- A parent group named `Skydex`.
+- One group per hunt, named `Skydex: <hunt>`. SkyPortal groups are not nested, so
+  each hunt is a sibling group. Sources are saved to both `Skydex` and the hunt
+  group.
+- Local users on the instance are added to those groups so the debug-login
+  account can open the logbook in the web UI.
+- One source per searched object or candidate that has coordinates. Source ids
+  are stable, for example `AST33-<name-slug>`.
+- A comment on each source with the search id, verdict, one-line result, data
+  used, and the agent link and branch when those fields exist.
+- A `Skydex verdict` classification (`NULL`, `MARGINAL`, `rejected`, or
+  `benchmark recovered`) plus a matching annotation and alphanumeric tag so the
+  sources page can filter on the result.
+- Searches and named objects with no coordinates stay visible in the `Skydex`
+  group description, the hunt-group description, and (when the search also has
+  located objects) a note on the first source comment. Positions are never
+  invented.
+
+## Local import
+
+Fritz must already be running on localhost. The importer never prints the API
+token.
+
+```bash
+# From the repository root, after Fritz is healthy on port 5000:
+./skydex/boot.sh
+```
+
+Or call the importer directly:
+
+```bash
+uv run skydex/import_findings.py --base-url http://127.0.0.1:5000
+```
+
+Token lookup order:
+
+1. `--token`
+2. `SKYPORTAL_TOKEN` or `FRITZ_TOKEN`
+3. `--token-file` or `SKYPORTAL_TOKEN_FILE`
+4. `/skyportal/.tokens.yaml` (localhost only)
+5. The local Docker container file `/skyportal/.tokens.yaml` in `skyportal-web-1` (localhost only)
+
+By default the importer refuses any base URL that is not localhost. A remote
+URL also requires HTTPS and an explicit token. Local token files are not sent
+to a remote host.
+
+## Boot hook
+
+[`boot.sh`](boot.sh) waits until Fritz answers on port 5000, then runs the
+importer. The Cloud Agent environment start script should call it after the
+existing Fritz health and seed steps:
+
+```bash
+./skydex/boot.sh
+```
+
+That rebuilds the logbook on every boot from the files in this repository, so a
+VM reset does not lose the Skydex record.
+
+## Pointing at fritz.science later
+
+Do not run this against the real Fritz instance unless you intend to write
+there. When you do, pass a different base URL and token, and opt in to a remote
+host:
+
+```bash
+export SKYPORTAL_URL="https://fritz.science"
+export SKYPORTAL_TOKEN="…"   # Fritz API token; do not commit or print it
+uv run skydex/import_findings.py \
+  --base-url "$SKYPORTAL_URL" \
+  --allow-remote
+```
+
+`--allow-remote` is required for any non-localhost URL, and that URL must use
+HTTPS. Pass the remote token explicitly; the importer will not reuse a local
+token file or the local Docker token. Use a token that can create groups,
+upload sources, comment, classify, annotate, and manage tags. On localhost the
+importer also adds the instance's existing users to the Skydex groups so the
+debug-login account can open the logbook. Remote imports do not add users.
+
+## Filtering in the UI
+
+- Group `Skydex` lists every located Skydex source.
+- Hunt groups such as `Skydex: kilonovae-in-tess` list that hunt only.
+- On the Sources page, filter classifications by taxonomy `Skydex verdict` and
+  class `NULL`, `MARGINAL`, `rejected`, or `benchmark recovered`.
+- Annotation origin `skydex` stores `search_id`, `hunt`, and `verdict`.

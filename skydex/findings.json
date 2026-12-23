@@ -1,0 +1,5619 @@
+[
+ {
+  "id": "AST-1",
+  "hunt": "kilonovae-in-tess",
+  "short_title": "Kilonovae in TESS",
+  "verdict": "NULL",
+  "data": "TESS full-frame images around GLADE+ galaxies within ~50-110 Mpc",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "7302",
+    "ra_deg": 29.20095,
+    "dec_deg": 35.99479,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "1RXSJ210910.1-094011",
+    "ra_deg": 317.287,
+    "dec_deg": -9.67186,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4329A",
+    "ra_deg": 207.33032,
+    "dec_deg": -30.3094,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC028438",
+    "ra_deg": 148.07987,
+    "dec_deg": -1.61225,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1316",
+    "ra_deg": 50.67412,
+    "dec_deg": -37.2082,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7603",
+    "ra_deg": 349.73599,
+    "dec_deg": 0.24379,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO217-017",
+    "ra_deg": 179.586,
+    "dec_deg": -50.97639,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0450",
+    "ra_deg": 103.05151,
+    "dec_deg": 74.42701,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024776",
+    "ra_deg": 88.72329,
+    "dec_deg": 46.43938,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0694",
+    "ra_deg": 172.128,
+    "dec_deg": 58.56183,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5995",
+    "ra_deg": 237.10381,
+    "dec_deg": -13.75761,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03271",
+    "ra_deg": 79.04748,
+    "dec_deg": -0.1499,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC062134",
+    "ra_deg": 279.24274,
+    "dec_deg": -59.40234,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO323-077",
+    "ra_deg": 196.60892,
+    "dec_deg": -40.41449,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7469",
+    "ra_deg": 345.815,
+    "dec_deg": 8.87392,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4699",
+    "ra_deg": 192.25911,
+    "dec_deg": -8.6643,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0424",
+    "ra_deg": 17.86529,
+    "dec_deg": -38.08351,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC040819",
+    "ra_deg": 186.824,
+    "dec_deg": 14.14737,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6876",
+    "ra_deg": 304.579,
+    "dec_deg": -70.85906,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5005",
+    "ra_deg": 197.734,
+    "dec_deg": 37.05924,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025911",
+    "ra_deg": 1.58159,
+    "dec_deg": 20.20294,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3557",
+    "ra_deg": 167.49022,
+    "dec_deg": -37.53917,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1060",
+    "ra_deg": 40.81269,
+    "dec_deg": 32.42501,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151964",
+    "ra_deg": 281.22504,
+    "dec_deg": -62.36479,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1399",
+    "ra_deg": 54.62118,
+    "dec_deg": -35.45074,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0507",
+    "ra_deg": 20.9161,
+    "dec_deg": 33.25583,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1016",
+    "ra_deg": 39.5814,
+    "dec_deg": 2.11919,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6860",
+    "ra_deg": 302.19501,
+    "dec_deg": -61.09989,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4473",
+    "ra_deg": 187.45366,
+    "dec_deg": 13.42932,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7674",
+    "ra_deg": 351.98627,
+    "dec_deg": 8.77899,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6861",
+    "ra_deg": 301.83118,
+    "dec_deg": -48.37026,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0260",
+    "ra_deg": 42.7536,
+    "dec_deg": 46.95486,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150837",
+    "ra_deg": 186.32425,
+    "dec_deg": -39.75966,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO507-011",
+    "ra_deg": 191.91812,
+    "dec_deg": -26.19995,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0777",
+    "ra_deg": 30.06223,
+    "dec_deg": 31.42938,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO548-081",
+    "ra_deg": 55.51551,
+    "dec_deg": -21.24443,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5532",
+    "ra_deg": 214.221,
+    "dec_deg": 10.80767,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1152094",
+    "ra_deg": 297.2887,
+    "dec_deg": -10.5737,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO395-002",
+    "ra_deg": 275.61,
+    "dec_deg": -35.67788,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4507",
+    "ra_deg": 188.90257,
+    "dec_deg": -39.90921,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6482",
+    "ra_deg": 267.95334,
+    "dec_deg": 23.07196,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1265",
+    "ra_deg": 49.5652,
+    "dec_deg": 41.85757,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1404",
+    "ra_deg": 54.71632,
+    "dec_deg": -35.59439,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1633",
+    "ra_deg": 17.48166,
+    "dec_deg": -45.93122,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150888",
+    "ra_deg": 157.61034,
+    "dec_deg": -35.35954,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "3095650",
+    "ra_deg": 56.91759,
+    "dec_deg": 1.08731,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0931",
+    "ra_deg": 37.06026,
+    "dec_deg": 31.31151,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5322",
+    "ra_deg": 207.313,
+    "dec_deg": 60.19039,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0750",
+    "ra_deg": 29.3864,
+    "dec_deg": 33.2092,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7626",
+    "ra_deg": 350.177,
+    "dec_deg": 8.21706,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3250",
+    "ra_deg": 156.63449,
+    "dec_deg": -39.94391,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5506",
+    "ra_deg": 213.31209,
+    "dec_deg": -3.20756,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6183",
+    "ra_deg": 250.42464,
+    "dec_deg": -69.37212,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5353",
+    "ra_deg": 208.36142,
+    "dec_deg": 40.28312,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7619",
+    "ra_deg": 350.06052,
+    "dec_deg": 8.20628,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "90054",
+    "ra_deg": 105.85117,
+    "dec_deg": -60.25614,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC09412",
+    "ra_deg": 219.09222,
+    "dec_deg": 58.79415,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC084885",
+    "ra_deg": 278.17157,
+    "dec_deg": -34.19096,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151057",
+    "ra_deg": 18.44688,
+    "dec_deg": -31.74725,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03426",
+    "ra_deg": 93.90191,
+    "dec_deg": 71.03757,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7123",
+    "ra_deg": 327.69406,
+    "dec_deg": -70.33419,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6868",
+    "ra_deg": 302.47534,
+    "dec_deg": -48.37951,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12591",
+    "ra_deg": 351.34064,
+    "dec_deg": 28.49516,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "69810",
+    "ra_deg": 342.40488,
+    "dec_deg": -19.27406,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "141861",
+    "ra_deg": 233.625,
+    "dec_deg": -38.82755,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0410",
+    "ra_deg": 17.7453,
+    "dec_deg": 33.15203,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3256",
+    "ra_deg": 156.96368,
+    "dec_deg": -43.90376,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO443-024",
+    "ra_deg": 195.25331,
+    "dec_deg": -32.44138,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025538",
+    "ra_deg": 115.63699,
+    "dec_deg": 49.80973,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC5105",
+    "ra_deg": 321.0917,
+    "dec_deg": -40.53775,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5328",
+    "ra_deg": 208.22214,
+    "dec_deg": -28.48927,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0526",
+    "ra_deg": 20.97654,
+    "dec_deg": -35.06543,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1600",
+    "ra_deg": 67.91608,
+    "dec_deg": -5.0861,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5516",
+    "ra_deg": 213.97781,
+    "dec_deg": -48.11488,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1453",
+    "ra_deg": 56.61362,
+    "dec_deg": -3.96876,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7052",
+    "ra_deg": 319.638,
+    "dec_deg": 26.44652,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6196",
+    "ra_deg": 249.47479,
+    "dec_deg": 36.07314,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150835",
+    "ra_deg": 210.91154,
+    "dec_deg": -33.97839,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12016",
+    "ra_deg": 335.80011,
+    "dec_deg": 40.0556,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "68534",
+    "ra_deg": 334.58536,
+    "dec_deg": 13.62375,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO185-054",
+    "ra_deg": 300.86261,
+    "dec_deg": -55.94719,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0257",
+    "ra_deg": 42.4402,
+    "dec_deg": 46.976,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0521",
+    "ra_deg": 21.1409,
+    "dec_deg": 1.73125,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6487",
+    "ra_deg": 268.174,
+    "dec_deg": 29.83866,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5018",
+    "ra_deg": 198.25417,
+    "dec_deg": -19.5183,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4742",
+    "ra_deg": 280.469,
+    "dec_deg": -63.86229,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6776",
+    "ra_deg": 291.32971,
+    "dec_deg": -63.86019,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0499",
+    "ra_deg": 20.7981,
+    "dec_deg": 33.46041,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3348",
+    "ra_deg": 161.79164,
+    "dec_deg": 72.83968,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1069564",
+    "ra_deg": 56.32123,
+    "dec_deg": 76.63826,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150879",
+    "ra_deg": 74.23478,
+    "dec_deg": -4.86573,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1275",
+    "ra_deg": 49.95098,
+    "dec_deg": 41.51168,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5985",
+    "ra_deg": 234.904,
+    "dec_deg": 59.33142,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150811",
+    "ra_deg": 319.75104,
+    "dec_deg": -48.56201,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO462-015",
+    "ra_deg": 305.80765,
+    "dec_deg": -27.71459,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6841",
+    "ra_deg": 299.45441,
+    "dec_deg": -31.81069,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5252",
+    "ra_deg": 204.56612,
+    "dec_deg": 4.54251,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7426",
+    "ra_deg": 344.01187,
+    "dec_deg": 36.36142,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0050",
+    "ra_deg": 3.68565,
+    "dec_deg": -7.34511,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "15282",
+    "ra_deg": 67.373,
+    "dec_deg": 26.5313,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4931",
+    "ra_deg": 300.20978,
+    "dec_deg": -38.57503,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1365",
+    "ra_deg": 53.40191,
+    "dec_deg": -36.14066,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150801",
+    "ra_deg": 344.29453,
+    "dec_deg": -36.46248,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3094",
+    "ra_deg": 150.35799,
+    "dec_deg": 15.76994,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0227",
+    "ra_deg": 10.6535,
+    "dec_deg": -1.52878,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7753",
+    "ra_deg": 356.77,
+    "dec_deg": 29.48336,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1218",
+    "ra_deg": 47.10937,
+    "dec_deg": 4.11079,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "3095715",
+    "ra_deg": 77.6897,
+    "dec_deg": 16.49939,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4765",
+    "ra_deg": 281.82562,
+    "dec_deg": -63.33115,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0741",
+    "ra_deg": 29.08733,
+    "dec_deg": 5.62882,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024514",
+    "ra_deg": 214.60712,
+    "dec_deg": 36.49369,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4696",
+    "ra_deg": 192.206,
+    "dec_deg": -41.31107,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2258",
+    "ra_deg": 101.94244,
+    "dec_deg": 74.48184,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024455",
+    "ra_deg": 184.84692,
+    "dec_deg": 5.82471,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5908",
+    "ra_deg": 229.18,
+    "dec_deg": 55.40887,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0128",
+    "ra_deg": 7.31279,
+    "dec_deg": 2.86405,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151019",
+    "ra_deg": 79.89703,
+    "dec_deg": -77.72873,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2775",
+    "ra_deg": 137.5838,
+    "dec_deg": 7.03792,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO597-026",
+    "ra_deg": 310.236,
+    "dec_deg": -20.47025,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "26292",
+    "ra_deg": 139.60825,
+    "dec_deg": 16.30546,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0057",
+    "ra_deg": 3.87864,
+    "dec_deg": 17.32839,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3158",
+    "ra_deg": 153.46039,
+    "dec_deg": 38.76491,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3706",
+    "ra_deg": 172.4351,
+    "dec_deg": -36.39126,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151125",
+    "ra_deg": 214.54398,
+    "dec_deg": -48.01014,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02066",
+    "ra_deg": 38.8536,
+    "dec_deg": 40.8695,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC10731",
+    "ra_deg": 257.043,
+    "dec_deg": 63.63102,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1392",
+    "ra_deg": 323.8862,
+    "dec_deg": 35.39838,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2693",
+    "ra_deg": 134.24686,
+    "dec_deg": 51.34736,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1490",
+    "ra_deg": 58.3925,
+    "dec_deg": -66.01813,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC10528",
+    "ra_deg": 251.206,
+    "dec_deg": 22.52052,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7562",
+    "ra_deg": 348.98959,
+    "dec_deg": 6.68749,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151234",
+    "ra_deg": 280.1709,
+    "dec_deg": -41.5739,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6660",
+    "ra_deg": 278.65277,
+    "dec_deg": 22.90966,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02783",
+    "ra_deg": 53.57656,
+    "dec_deg": 39.35675,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7025",
+    "ra_deg": 316.9472,
+    "dec_deg": 16.33586,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6223",
+    "ra_deg": 250.76808,
+    "dec_deg": 61.57894,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4782",
+    "ra_deg": 193.64874,
+    "dec_deg": -12.56859,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0883",
+    "ra_deg": 34.77152,
+    "dec_deg": -6.79087,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1549",
+    "ra_deg": 63.93843,
+    "dec_deg": -55.59236,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4786",
+    "ra_deg": 193.63509,
+    "dec_deg": -6.85944,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1574",
+    "ra_deg": 65.49509,
+    "dec_deg": -56.97475,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO197-021",
+    "ra_deg": 31.13573,
+    "dec_deg": -52.17213,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "14467",
+    "ra_deg": 61.6574,
+    "dec_deg": 30.37663,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7618",
+    "ra_deg": 349.94672,
+    "dec_deg": 42.85268,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0323",
+    "ra_deg": 14.17355,
+    "dec_deg": -52.97591,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2950",
+    "ra_deg": 145.64632,
+    "dec_deg": 58.85122,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2231",
+    "ra_deg": 122.757,
+    "dec_deg": 5.08731,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO069-014",
+    "ra_deg": 253.07651,
+    "dec_deg": -69.12514,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7785",
+    "ra_deg": 358.82932,
+    "dec_deg": 5.91588,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC06132",
+    "ra_deg": 166.11385,
+    "dec_deg": 38.2089,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4884",
+    "ra_deg": 195.03374,
+    "dec_deg": 27.97702,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3665",
+    "ra_deg": 171.182,
+    "dec_deg": 38.76278,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO268-004",
+    "ra_deg": 186.33813,
+    "dec_deg": -47.47405,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1210112",
+    "ra_deg": 227.73202,
+    "dec_deg": -11.47993,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3962",
+    "ra_deg": 178.6671,
+    "dec_deg": -13.97499,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3091",
+    "ra_deg": 150.05885,
+    "dec_deg": -19.63648,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0890",
+    "ra_deg": 35.5041,
+    "dec_deg": 33.26608,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3872",
+    "ra_deg": 176.45445,
+    "dec_deg": 13.76669,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2832",
+    "ra_deg": 139.945,
+    "dec_deg": 33.74957,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1045",
+    "ra_deg": 40.12135,
+    "dec_deg": -11.27754,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4709",
+    "ra_deg": 192.51645,
+    "dec_deg": -41.38207,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024873",
+    "ra_deg": 352.22873,
+    "dec_deg": 17.30975,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1671",
+    "ra_deg": 72.39173,
+    "dec_deg": 0.25288,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1207932",
+    "ra_deg": 274.49512,
+    "dec_deg": -42.77096,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO373-003",
+    "ra_deg": 142.08983,
+    "dec_deg": -36.16666,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2191",
+    "ra_deg": 92.0995,
+    "dec_deg": -52.51228,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1614",
+    "ra_deg": 68.50011,
+    "dec_deg": -8.57905,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4704",
+    "ra_deg": 276.97372,
+    "dec_deg": -71.60981,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0898",
+    "ra_deg": 35.83498,
+    "dec_deg": 41.95146,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5548",
+    "ra_deg": 214.49797,
+    "dec_deg": 25.13679,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC062122",
+    "ra_deg": 279.16525,
+    "dec_deg": 19.72929,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150931",
+    "ra_deg": 330.5079,
+    "dec_deg": -31.86989,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0828",
+    "ra_deg": 32.53991,
+    "dec_deg": 39.19039,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1217",
+    "ra_deg": 46.52499,
+    "dec_deg": -39.03643,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4797",
+    "ra_deg": 284.12357,
+    "dec_deg": -54.30584,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4335",
+    "ra_deg": 185.75795,
+    "dec_deg": 58.44471,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4789",
+    "ra_deg": 193.579,
+    "dec_deg": 27.06768,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1270",
+    "ra_deg": 49.74227,
+    "dec_deg": 41.47004,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO486-019",
+    "ra_deg": 75.80496,
+    "dec_deg": -22.83317,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC3986",
+    "ra_deg": 195.38388,
+    "dec_deg": -32.29102,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5090",
+    "ra_deg": 200.30359,
+    "dec_deg": -43.70469,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0973",
+    "ra_deg": 38.58375,
+    "dec_deg": 32.50556,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3193",
+    "ra_deg": 154.60368,
+    "dec_deg": 21.89398,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO461-007",
+    "ra_deg": 298.03653,
+    "dec_deg": -30.82533,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4991",
+    "ra_deg": 304.59699,
+    "dec_deg": -41.05017,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4352",
+    "ra_deg": 209.60469,
+    "dec_deg": -34.51735,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2629",
+    "ra_deg": 131.81607,
+    "dec_deg": 72.98563,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7330",
+    "ra_deg": 339.23413,
+    "dec_deg": 38.548,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4350",
+    "ra_deg": 209.30806,
+    "dec_deg": -25.24587,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7796",
+    "ra_deg": 359.74921,
+    "dec_deg": -55.45837,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "16263",
+    "ra_deg": 73.35734,
+    "dec_deg": 4.06158,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3562",
+    "ra_deg": 168.24446,
+    "dec_deg": 72.87929,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7265",
+    "ra_deg": 335.61447,
+    "dec_deg": 36.20985,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO510-009",
+    "ra_deg": 208.57916,
+    "dec_deg": -26.87348,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0679",
+    "ra_deg": 27.43247,
+    "dec_deg": 35.78566,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC10097",
+    "ra_deg": 238.93045,
+    "dec_deg": 47.86734,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0529",
+    "ra_deg": 21.41793,
+    "dec_deg": 34.71293,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4831",
+    "ra_deg": 288.682,
+    "dec_deg": -62.27263,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7680",
+    "ra_deg": 352.14618,
+    "dec_deg": 32.4157,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO045-011",
+    "ra_deg": 280.16092,
+    "dec_deg": -77.15793,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5011",
+    "ra_deg": 198.21603,
+    "dec_deg": -43.09618,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6146",
+    "ra_deg": 246.29303,
+    "dec_deg": 40.89275,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6771",
+    "ra_deg": 289.66464,
+    "dec_deg": -60.54601,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "15524",
+    "ra_deg": 68.4078,
+    "dec_deg": -13.26152,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0550",
+    "ra_deg": 21.67733,
+    "dec_deg": 2.02237,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5129",
+    "ra_deg": 201.04167,
+    "dec_deg": 13.97644,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5490",
+    "ra_deg": 212.48888,
+    "dec_deg": 17.54543,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2314",
+    "ra_deg": 107.6357,
+    "dec_deg": 75.32661,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5357",
+    "ra_deg": 208.99809,
+    "dec_deg": -30.34142,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "3081155",
+    "ra_deg": 90.18041,
+    "dec_deg": -9.86762,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1278",
+    "ra_deg": 49.97568,
+    "dec_deg": 41.56341,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03840",
+    "ra_deg": 111.33711,
+    "dec_deg": 19.17743,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0484",
+    "ra_deg": 19.89458,
+    "dec_deg": -58.52424,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0547",
+    "ra_deg": 21.5024,
+    "dec_deg": -1.34512,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO353-040",
+    "ra_deg": 25.93502,
+    "dec_deg": -36.08882,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0677",
+    "ra_deg": 27.3086,
+    "dec_deg": 13.05524,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6730",
+    "ra_deg": 286.89041,
+    "dec_deg": -68.91283,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0266",
+    "ra_deg": 12.44914,
+    "dec_deg": 32.27772,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7014",
+    "ra_deg": 316.96744,
+    "dec_deg": -47.17903,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO197-010",
+    "ra_deg": 28.30259,
+    "dec_deg": -49.56031,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2418",
+    "ra_deg": 114.15634,
+    "dec_deg": 17.88398,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11465",
+    "ra_deg": 295.42548,
+    "dec_deg": 50.63254,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4570",
+    "ra_deg": 189.2225,
+    "dec_deg": 7.24666,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024500",
+    "ra_deg": 14.45382,
+    "dec_deg": 30.35231,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO490-026",
+    "ra_deg": 100.04869,
+    "dec_deg": -25.89538,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3894",
+    "ra_deg": 177.20985,
+    "dec_deg": 59.41559,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4329",
+    "ra_deg": 207.27214,
+    "dec_deg": -30.29589,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3309",
+    "ra_deg": 159.14854,
+    "dec_deg": -27.51843,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5306",
+    "ra_deg": 207.29756,
+    "dec_deg": -7.22436,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO012-021",
+    "ra_deg": 10.19273,
+    "dec_deg": -79.24011,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4832",
+    "ra_deg": 194.44812,
+    "dec_deg": -39.7617,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150961",
+    "ra_deg": 147.50325,
+    "dec_deg": -32.88274,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "97561",
+    "ra_deg": 308.517,
+    "dec_deg": -81.70939,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6398",
+    "ra_deg": 265.6821,
+    "dec_deg": -61.69432,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5791",
+    "ra_deg": 224.6926,
+    "dec_deg": -19.26684,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0533",
+    "ra_deg": 21.38097,
+    "dec_deg": 1.75933,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3209",
+    "ra_deg": 155.16002,
+    "dec_deg": 25.50494,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO323-034",
+    "ra_deg": 193.35812,
+    "dec_deg": -41.20287,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5146",
+    "ra_deg": 201.6563,
+    "dec_deg": -12.32389,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4555",
+    "ra_deg": 188.92158,
+    "dec_deg": 26.523,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7585",
+    "ra_deg": 349.50561,
+    "dec_deg": -4.6503,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6653",
+    "ra_deg": 281.159,
+    "dec_deg": -73.26372,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2005",
+    "ra_deg": 59.4147,
+    "dec_deg": 36.78747,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7550",
+    "ra_deg": 348.81708,
+    "dec_deg": 18.96137,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1589",
+    "ra_deg": 67.68938,
+    "dec_deg": 0.86366,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0288",
+    "ra_deg": 46.88712,
+    "dec_deg": 42.38753,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1029",
+    "ra_deg": 218.11337,
+    "dec_deg": 49.90477,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5028",
+    "ra_deg": 198.44118,
+    "dec_deg": -13.04234,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0641",
+    "ra_deg": 24.66345,
+    "dec_deg": -42.52753,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5124",
+    "ra_deg": 201.20947,
+    "dec_deg": -30.30777,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0393",
+    "ra_deg": 17.15396,
+    "dec_deg": 39.64435,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7274",
+    "ra_deg": 336.04614,
+    "dec_deg": 36.12584,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024859",
+    "ra_deg": 333.13141,
+    "dec_deg": 38.68292,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6127",
+    "ra_deg": 244.79814,
+    "dec_deg": 57.98411,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2274",
+    "ra_deg": 101.8224,
+    "dec_deg": 33.56726,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1226",
+    "ra_deg": 47.7723,
+    "dec_deg": 35.38683,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5135",
+    "ra_deg": 201.43358,
+    "dec_deg": -29.83368,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024762",
+    "ra_deg": 274.73145,
+    "dec_deg": 23.65561,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3462",
+    "ra_deg": 163.83784,
+    "dec_deg": 7.69674,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7671",
+    "ra_deg": 351.83054,
+    "dec_deg": 12.46739,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7660",
+    "ra_deg": 351.45282,
+    "dec_deg": 27.02996,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4825",
+    "ra_deg": 194.30096,
+    "dec_deg": -13.66485,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2513",
+    "ra_deg": 120.60274,
+    "dec_deg": 9.41359,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1150909",
+    "ra_deg": 199.88178,
+    "dec_deg": -12.65702,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2522",
+    "ra_deg": 121.55605,
+    "dec_deg": 17.70644,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0262",
+    "ra_deg": 12.19632,
+    "dec_deg": 31.95693,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0978A",
+    "ra_deg": 38.69573,
+    "dec_deg": 32.84618,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO381-012",
+    "ra_deg": 191.02197,
+    "dec_deg": -34.20205,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO316-044",
+    "ra_deg": 152.75906,
+    "dec_deg": -39.69351,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12157",
+    "ra_deg": 340.47363,
+    "dec_deg": 34.91962,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0687",
+    "ra_deg": 27.63853,
+    "dec_deg": 36.37076,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7248",
+    "ra_deg": 334.219,
+    "dec_deg": 40.50475,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151801",
+    "ra_deg": 237.68237,
+    "dec_deg": -7.56034,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0023",
+    "ra_deg": 2.47255,
+    "dec_deg": 25.92374,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0383",
+    "ra_deg": 16.85391,
+    "dec_deg": 32.41256,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3070",
+    "ra_deg": 149.52881,
+    "dec_deg": 10.35981,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO235-049",
+    "ra_deg": 316.17099,
+    "dec_deg": -48.19092,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4794",
+    "ra_deg": 284.2901,
+    "dec_deg": -62.09089,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6703",
+    "ra_deg": 281.82852,
+    "dec_deg": 45.55065,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1571",
+    "ra_deg": 65.53728,
+    "dec_deg": -43.62955,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5739",
+    "ra_deg": 220.62022,
+    "dec_deg": 41.84227,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151115",
+    "ra_deg": 286.95328,
+    "dec_deg": -61.36809,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO005-010",
+    "ra_deg": 113.13242,
+    "dec_deg": -84.07228,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO337-010",
+    "ra_deg": 286.49973,
+    "dec_deg": -42.36564,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5549",
+    "ra_deg": 214.66165,
+    "dec_deg": 7.37734,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0194",
+    "ra_deg": 9.82679,
+    "dec_deg": 3.03746,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4453",
+    "ra_deg": 218.61932,
+    "dec_deg": -27.51855,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4936",
+    "ra_deg": 196.07121,
+    "dec_deg": -30.52631,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3497",
+    "ra_deg": 166.82524,
+    "dec_deg": -19.47154,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0911",
+    "ra_deg": 36.42665,
+    "dec_deg": 41.95628,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4915",
+    "ra_deg": 195.36762,
+    "dec_deg": -4.5464,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03536",
+    "ra_deg": 101.5147,
+    "dec_deg": 29.34831,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0092",
+    "ra_deg": 5.38214,
+    "dec_deg": -48.62479,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6078",
+    "ra_deg": 243.02275,
+    "dec_deg": 14.20882,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3778",
+    "ra_deg": 174.58922,
+    "dec_deg": -50.71533,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12214",
+    "ra_deg": 342.754,
+    "dec_deg": 31.375,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC01042",
+    "ra_deg": 22.025,
+    "dec_deg": 49.2413,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7075",
+    "ra_deg": 322.88748,
+    "dec_deg": -38.61796,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC046718",
+    "ra_deg": 200.60202,
+    "dec_deg": -16.72836,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC294794",
+    "ra_deg": 124.741,
+    "dec_deg": -67.50264,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024953",
+    "ra_deg": 354.62244,
+    "dec_deg": 27.0313,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025286",
+    "ra_deg": 44.35832,
+    "dec_deg": 10.47893,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151626",
+    "ra_deg": 270.86438,
+    "dec_deg": -0.29522,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC5250B",
+    "ra_deg": 341.84232,
+    "dec_deg": -65.05849,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO234-053",
+    "ra_deg": 309.10437,
+    "dec_deg": -49.25901,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4855",
+    "ra_deg": 194.82684,
+    "dec_deg": -13.2311,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5959",
+    "ra_deg": 234.34349,
+    "dec_deg": -16.5958,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7391",
+    "ra_deg": 342.6506,
+    "dec_deg": -1.54481,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2187",
+    "ra_deg": 90.9684,
+    "dec_deg": -69.57743,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "26614",
+    "ra_deg": 140.9292,
+    "dec_deg": 22.90901,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2205",
+    "ra_deg": 92.63635,
+    "dec_deg": -62.53845,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7777",
+    "ra_deg": 358.30203,
+    "dec_deg": 28.28339,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1107",
+    "ra_deg": 42.33174,
+    "dec_deg": 8.09262,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4296",
+    "ra_deg": 204.16272,
+    "dec_deg": -33.96592,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO575-013",
+    "ra_deg": 193.03491,
+    "dec_deg": -21.86512,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12573",
+    "ra_deg": 350.79901,
+    "dec_deg": 43.95885,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5644",
+    "ra_deg": 217.60654,
+    "dec_deg": 11.928,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC002598",
+    "ra_deg": 10.8685,
+    "dec_deg": -6.34873,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2305",
+    "ra_deg": 102.1554,
+    "dec_deg": -64.27335,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151061",
+    "ra_deg": 205.12863,
+    "dec_deg": -51.0709,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6697",
+    "ra_deg": 281.31226,
+    "dec_deg": 25.51255,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2872",
+    "ra_deg": 141.42725,
+    "dec_deg": 11.43214,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC00006",
+    "ra_deg": 0.7901,
+    "dec_deg": 21.96025,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4727",
+    "ra_deg": 279.48373,
+    "dec_deg": -62.70061,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5062",
+    "ra_deg": 199.59842,
+    "dec_deg": -35.45866,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4073",
+    "ra_deg": 181.11275,
+    "dec_deg": 1.89601,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4256",
+    "ra_deg": 184.67941,
+    "dec_deg": 65.89834,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03667",
+    "ra_deg": 106.588,
+    "dec_deg": 39.17227,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "22412",
+    "ra_deg": 119.97282,
+    "dec_deg": 23.39005,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4714",
+    "ra_deg": 192.58022,
+    "dec_deg": -13.32432,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6504",
+    "ra_deg": 269.02377,
+    "dec_deg": 33.20834,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "65215",
+    "ra_deg": 310.45151,
+    "dec_deg": -13.84694,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4562",
+    "ra_deg": 233.98752,
+    "dec_deg": 43.49311,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC01590",
+    "ra_deg": 31.51676,
+    "dec_deg": 29.79308,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5094",
+    "ra_deg": 200.19524,
+    "dec_deg": -14.08068,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7436",
+    "ra_deg": 344.48962,
+    "dec_deg": 26.15002,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC011287",
+    "ra_deg": 44.75492,
+    "dec_deg": 42.34597,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC015806",
+    "ra_deg": 70.22894,
+    "dec_deg": -8.37281,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0430",
+    "ra_deg": 18.24969,
+    "dec_deg": -0.25242,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO562-023",
+    "ra_deg": 129.14569,
+    "dec_deg": -20.47047,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1710",
+    "ra_deg": 74.32114,
+    "dec_deg": -15.28901,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4785",
+    "ra_deg": 193.364,
+    "dec_deg": -48.74905,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1726",
+    "ra_deg": 74.92458,
+    "dec_deg": -7.75514,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC004829",
+    "ra_deg": 20.12861,
+    "dec_deg": 50.14446,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC060910",
+    "ra_deg": 267.27878,
+    "dec_deg": 8.10286,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03024",
+    "ra_deg": 65.6108,
+    "dec_deg": 27.29781,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2672",
+    "ra_deg": 132.34123,
+    "dec_deg": 19.07496,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1069791",
+    "ra_deg": 47.23,
+    "dec_deg": 70.56327,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC012193",
+    "ra_deg": 49.26511,
+    "dec_deg": 41.63369,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024890",
+    "ra_deg": 16.82325,
+    "dec_deg": 32.48282,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO218-002",
+    "ra_deg": 185.28604,
+    "dec_deg": -52.58611,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6824",
+    "ra_deg": 295.91946,
+    "dec_deg": 56.10944,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7768",
+    "ra_deg": 357.74414,
+    "dec_deg": 27.14743,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12163",
+    "ra_deg": 340.664,
+    "dec_deg": 29.72515,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5546",
+    "ra_deg": 214.53839,
+    "dec_deg": 7.56458,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO141-003",
+    "ra_deg": 281.73251,
+    "dec_deg": -57.69504,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12517",
+    "ra_deg": 349.97678,
+    "dec_deg": 43.95768,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1143",
+    "ra_deg": 232.73506,
+    "dec_deg": 82.45589,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5111",
+    "ra_deg": 200.73547,
+    "dec_deg": -12.96475,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO402-010",
+    "ra_deg": 317.03137,
+    "dec_deg": -33.24269,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO489-057",
+    "ra_deg": 96.71986,
+    "dec_deg": -24.61706,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO002-010",
+    "ra_deg": 13.17116,
+    "dec_deg": -83.85516,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO033-002",
+    "ra_deg": 73.99603,
+    "dec_deg": -75.5412,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1208",
+    "ra_deg": 46.5495,
+    "dec_deg": -9.54089,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6928",
+    "ra_deg": 308.20926,
+    "dec_deg": 9.92643,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7458",
+    "ra_deg": 345.36942,
+    "dec_deg": 1.75333,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2918",
+    "ra_deg": 143.93347,
+    "dec_deg": 31.70541,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC019127",
+    "ra_deg": 97.32311,
+    "dec_deg": -17.3588,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3615",
+    "ra_deg": 169.52776,
+    "dec_deg": 23.39728,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7824",
+    "ra_deg": 1.27603,
+    "dec_deg": 6.92006,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1167",
+    "ra_deg": 45.42649,
+    "dec_deg": 35.20565,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151196",
+    "ra_deg": 141.74677,
+    "dec_deg": -12.10899,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0794",
+    "ra_deg": 30.62215,
+    "dec_deg": 18.37297,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6936",
+    "ra_deg": 308.98456,
+    "dec_deg": -25.28001,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO151-012",
+    "ra_deg": 14.19659,
+    "dec_deg": -53.0973,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6502",
+    "ra_deg": 271.05701,
+    "dec_deg": -65.40992,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO142-019",
+    "ra_deg": 293.32898,
+    "dec_deg": -58.11427,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4227",
+    "ra_deg": 184.14033,
+    "dec_deg": 33.52198,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6968",
+    "ra_deg": 312.13519,
+    "dec_deg": -8.36017,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2563",
+    "ra_deg": 125.14867,
+    "dec_deg": 21.06786,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4760",
+    "ra_deg": 193.28014,
+    "dec_deg": -10.4943,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151410",
+    "ra_deg": 194.54334,
+    "dec_deg": -22.87597,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7386",
+    "ra_deg": 342.50888,
+    "dec_deg": 11.69875,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC00902",
+    "ra_deg": 20.48252,
+    "dec_deg": 50.04748,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5444",
+    "ra_deg": 210.85066,
+    "dec_deg": 35.13206,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0080",
+    "ra_deg": 5.29527,
+    "dec_deg": 22.35725,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC027509",
+    "ra_deg": 144.72279,
+    "dec_deg": -4.8487,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6137",
+    "ra_deg": 245.76286,
+    "dec_deg": 37.92236,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4926",
+    "ra_deg": 300.05054,
+    "dec_deg": -38.57864,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO327-023",
+    "ra_deg": 222.84662,
+    "dec_deg": -37.98572,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151959",
+    "ra_deg": 200.35727,
+    "dec_deg": -16.30575,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5488",
+    "ra_deg": 212.01302,
+    "dec_deg": -33.31492,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7194",
+    "ra_deg": 330.87888,
+    "dec_deg": 12.63678,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0736",
+    "ra_deg": 29.1703,
+    "dec_deg": 33.04351,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6407",
+    "ra_deg": 266.24027,
+    "dec_deg": -60.7398,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO282-024",
+    "ra_deg": 288.38242,
+    "dec_deg": -47.06146,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO033-005",
+    "ra_deg": 74.34203,
+    "dec_deg": -75.44508,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1175",
+    "ra_deg": 46.13487,
+    "dec_deg": 42.33926,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3411",
+    "ra_deg": 162.60877,
+    "dec_deg": -12.84507,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0311",
+    "ra_deg": 14.38642,
+    "dec_deg": 30.2808,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0407",
+    "ra_deg": 17.65243,
+    "dec_deg": 33.12643,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2435",
+    "ra_deg": 116.05677,
+    "dec_deg": 31.65126,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0171",
+    "ra_deg": 28.79257,
+    "dec_deg": 35.28195,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "2403260",
+    "ra_deg": 19.6266,
+    "dec_deg": 51.94561,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02784",
+    "ra_deg": 53.5812,
+    "dec_deg": 39.54564,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO274-006",
+    "ra_deg": 229.04146,
+    "dec_deg": -44.01494,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7832",
+    "ra_deg": 1.61854,
+    "dec_deg": -3.71614,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3269",
+    "ra_deg": 157.48779,
+    "dec_deg": -35.22439,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1250",
+    "ra_deg": 48.83792,
+    "dec_deg": 41.35542,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4706",
+    "ra_deg": 192.47575,
+    "dec_deg": -41.27934,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "[WTK2001]J152642.24+292349.8",
+    "ra_deg": 231.676,
+    "dec_deg": 29.39701,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO575-043",
+    "ra_deg": 194.93909,
+    "dec_deg": -22.17537,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO425-019",
+    "ra_deg": 95.36038,
+    "dec_deg": -28.11143,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11315",
+    "ra_deg": 280.08261,
+    "dec_deg": 24.2,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1152763",
+    "ra_deg": 228.68932,
+    "dec_deg": -40.35461,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0252",
+    "ra_deg": 12.00618,
+    "dec_deg": 27.62382,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03792",
+    "ra_deg": 109.82762,
+    "dec_deg": 51.29246,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1154660",
+    "ra_deg": 167.69989,
+    "dec_deg": -28.50108,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO461-013",
+    "ra_deg": 299.00803,
+    "dec_deg": -27.4527,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03894",
+    "ra_deg": 113.26937,
+    "dec_deg": 65.07906,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO445-014",
+    "ra_deg": 205.53665,
+    "dec_deg": -30.76349,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "320",
+    "ra_deg": 1.16626,
+    "dec_deg": -8.10046,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6338",
+    "ra_deg": 258.84546,
+    "dec_deg": 57.41125,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "72803",
+    "ra_deg": 358.54196,
+    "dec_deg": 0.38298,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4464",
+    "ra_deg": 219.45418,
+    "dec_deg": -36.87804,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6483",
+    "ra_deg": 269.87848,
+    "dec_deg": -63.66866,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1322",
+    "ra_deg": 51.22798,
+    "dec_deg": -2.91924,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12242",
+    "ra_deg": 343.60632,
+    "dec_deg": 32.45168,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1277",
+    "ra_deg": 49.96453,
+    "dec_deg": 41.57341,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO337-002",
+    "ra_deg": 284.08246,
+    "dec_deg": -40.9775,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7539",
+    "ra_deg": 348.62265,
+    "dec_deg": 23.68481,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1153",
+    "ra_deg": 239.26248,
+    "dec_deg": 48.16844,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0624",
+    "ra_deg": 159.06317,
+    "dec_deg": -8.33392,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1653",
+    "ra_deg": 71.44734,
+    "dec_deg": -2.3928,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0665",
+    "ra_deg": 26.23372,
+    "dec_deg": 10.42307,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6805",
+    "ra_deg": 294.19049,
+    "dec_deg": -37.55431,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6350",
+    "ra_deg": 259.67627,
+    "dec_deg": 41.69423,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025258",
+    "ra_deg": 47.32641,
+    "dec_deg": 42.97214,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO317-003",
+    "ra_deg": 153.36487,
+    "dec_deg": -38.19611,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4703",
+    "ra_deg": 192.32903,
+    "dec_deg": -9.10836,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3042",
+    "ra_deg": 148.33437,
+    "dec_deg": 0.69765,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "170041",
+    "ra_deg": 47.16494,
+    "dec_deg": -3.38,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5082",
+    "ra_deg": 200.16681,
+    "dec_deg": -43.69996,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO325-004",
+    "ra_deg": 205.88829,
+    "dec_deg": -38.17602,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO137-045",
+    "ra_deg": 252.76137,
+    "dec_deg": -60.80871,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6492",
+    "ra_deg": 270.701,
+    "dec_deg": -66.43055,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0183",
+    "ra_deg": 9.62248,
+    "dec_deg": 29.51124,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1539",
+    "ra_deg": 64.75822,
+    "dec_deg": 26.82748,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11605",
+    "ra_deg": 309.83707,
+    "dec_deg": 10.80571,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6732",
+    "ra_deg": 284.10013,
+    "dec_deg": 52.37763,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2597",
+    "ra_deg": 159.44727,
+    "dec_deg": -27.08124,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7711",
+    "ra_deg": 353.91418,
+    "dec_deg": 15.30215,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2720",
+    "ra_deg": 134.78371,
+    "dec_deg": 11.14908,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025215",
+    "ra_deg": 266.71384,
+    "dec_deg": 20.76113,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1071",
+    "ra_deg": 223.55208,
+    "dec_deg": 4.75019,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6635",
+    "ra_deg": 276.90469,
+    "dec_deg": 14.81903,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2332",
+    "ra_deg": 107.3924,
+    "dec_deg": 50.18222,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO399-010",
+    "ra_deg": 299.49988,
+    "dec_deg": -32.66341,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1678",
+    "ra_deg": 72.89769,
+    "dec_deg": -2.62321,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12482",
+    "ra_deg": 349.39062,
+    "dec_deg": 29.01935,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC10693",
+    "ra_deg": 256.2207,
+    "dec_deg": 41.86549,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11587",
+    "ra_deg": 308.08,
+    "dec_deg": 11.36803,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC04051",
+    "ra_deg": 117.8234,
+    "dec_deg": 50.17942,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1080",
+    "ra_deg": 224.49919,
+    "dec_deg": -6.72323,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO511-021",
+    "ra_deg": 214.5601,
+    "dec_deg": -27.41522,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "29675",
+    "ra_deg": 152.82901,
+    "dec_deg": -17.20419,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1335",
+    "ra_deg": 52.58117,
+    "dec_deg": 41.57274,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1567",
+    "ra_deg": 65.28641,
+    "dec_deg": -48.25484,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO445-002",
+    "ra_deg": 204.84786,
+    "dec_deg": -30.77409,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "15162",
+    "ra_deg": 66.93677,
+    "dec_deg": -12.03382,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2320",
+    "ra_deg": 106.4251,
+    "dec_deg": 50.5811,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO549-049",
+    "ra_deg": 60.60696,
+    "dec_deg": -18.0476,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4187",
+    "ra_deg": 183.37218,
+    "dec_deg": 50.74147,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC3097125",
+    "ra_deg": 69.3307,
+    "dec_deg": 24.78667,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151388",
+    "ra_deg": 83.67245,
+    "dec_deg": -29.23216,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5440",
+    "ra_deg": 210.75421,
+    "dec_deg": 34.75782,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1211",
+    "ra_deg": 244.21632,
+    "dec_deg": 53.00593,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO386-014",
+    "ra_deg": 220.78319,
+    "dec_deg": -36.48917,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7362",
+    "ra_deg": 340.95544,
+    "dec_deg": 8.70554,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0270",
+    "ra_deg": 43.93427,
+    "dec_deg": -14.20774,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2492",
+    "ra_deg": 119.87378,
+    "dec_deg": 27.02638,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC064389",
+    "ra_deg": 304.07501,
+    "dec_deg": -44.29995,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2562",
+    "ra_deg": 125.09868,
+    "dec_deg": 21.13149,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025217",
+    "ra_deg": 31.36887,
+    "dec_deg": 13.25151,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4169",
+    "ra_deg": 183.07842,
+    "dec_deg": 29.17929,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151718",
+    "ra_deg": 329.48032,
+    "dec_deg": -28.80409,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1152328",
+    "ra_deg": 10.69089,
+    "dec_deg": -23.5613,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0010",
+    "ra_deg": 2.1441,
+    "dec_deg": -33.85782,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5193",
+    "ra_deg": 202.97286,
+    "dec_deg": -33.23445,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2208",
+    "ra_deg": 95.64432,
+    "dec_deg": 51.9096,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO575-059",
+    "ra_deg": 196.93286,
+    "dec_deg": -19.39558,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO460-004",
+    "ra_deg": 292.07086,
+    "dec_deg": -29.52896,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2493",
+    "ra_deg": 120.09862,
+    "dec_deg": 39.8304,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1628",
+    "ra_deg": 17.19807,
+    "dec_deg": -28.58238,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC072639",
+    "ra_deg": 357.86145,
+    "dec_deg": 20.58627,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO402-022",
+    "ra_deg": 319.99179,
+    "dec_deg": -34.49138,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0215",
+    "ra_deg": 10.20354,
+    "dec_deg": -56.21401,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4166",
+    "ra_deg": 183.03986,
+    "dec_deg": 17.75689,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0038",
+    "ra_deg": 2.94577,
+    "dec_deg": -5.58621,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO596-048",
+    "ra_deg": 307.55948,
+    "dec_deg": -19.11596,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC012039",
+    "ra_deg": 48.53536,
+    "dec_deg": 42.74918,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6557",
+    "ra_deg": 275.35275,
+    "dec_deg": -76.58329,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC047776",
+    "ra_deg": 203.47702,
+    "dec_deg": 3.28366,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO197-018",
+    "ra_deg": 30.62842,
+    "dec_deg": -50.93165,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5820",
+    "ra_deg": 224.66592,
+    "dec_deg": 53.88612,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2892",
+    "ra_deg": 143.22041,
+    "dec_deg": 67.6174,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0467",
+    "ra_deg": 19.79216,
+    "dec_deg": 3.30089,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151593",
+    "ra_deg": 100.77486,
+    "dec_deg": -74.23621,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO075-028",
+    "ra_deg": 327.74262,
+    "dec_deg": -71.41328,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO443-034",
+    "ra_deg": 195.42368,
+    "dec_deg": -30.91238,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO264-024",
+    "ra_deg": 159.79674,
+    "dec_deg": -46.14098,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02902",
+    "ra_deg": 59.2879,
+    "dec_deg": 34.16081,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1152252",
+    "ra_deg": 274.90472,
+    "dec_deg": -42.18995,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151262",
+    "ra_deg": 221.28772,
+    "dec_deg": -20.8705,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4006",
+    "ra_deg": 179.52412,
+    "dec_deg": -2.12012,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151793",
+    "ra_deg": 285.97662,
+    "dec_deg": -22.94109,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3222",
+    "ra_deg": 155.644,
+    "dec_deg": 19.8871,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "3097018",
+    "ra_deg": 255.47168,
+    "dec_deg": -23.41144,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4360",
+    "ra_deg": 186.09039,
+    "dec_deg": 9.29275,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7311",
+    "ra_deg": 338.52817,
+    "dec_deg": 5.57031,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "154633",
+    "ra_deg": 151.54147,
+    "dec_deg": -39.74361,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "58730",
+    "ra_deg": 250.11658,
+    "dec_deg": 39.32005,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3121",
+    "ra_deg": 151.71628,
+    "dec_deg": 14.37355,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1267",
+    "ra_deg": 49.6874,
+    "dec_deg": 41.46781,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5463",
+    "ra_deg": 211.54379,
+    "dec_deg": 9.35341,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4692",
+    "ra_deg": 191.98035,
+    "dec_deg": 27.22249,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5883",
+    "ra_deg": 228.792,
+    "dec_deg": -14.61686,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12445",
+    "ra_deg": 348.573,
+    "dec_deg": 49.79733,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02649",
+    "ra_deg": 49.40196,
+    "dec_deg": -1.8187,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC05734",
+    "ra_deg": 158.56335,
+    "dec_deg": 52.87069,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6702",
+    "ra_deg": 281.7399,
+    "dec_deg": 45.70571,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4926",
+    "ra_deg": 195.47398,
+    "dec_deg": 27.62437,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151844",
+    "ra_deg": 252.7226,
+    "dec_deg": -15.00399,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6816",
+    "ra_deg": 296.00955,
+    "dec_deg": -28.40066,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0434",
+    "ra_deg": 18.05881,
+    "dec_deg": -58.24794,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11481",
+    "ra_deg": 297.33493,
+    "dec_deg": 4.15381,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2200A",
+    "ra_deg": 112.02619,
+    "dec_deg": -62.36312,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO461-005",
+    "ra_deg": 297.76993,
+    "dec_deg": -30.7576,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025203",
+    "ra_deg": 272.73956,
+    "dec_deg": 31.11624,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "67822",
+    "ra_deg": 330.17242,
+    "dec_deg": 10.55221,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0574",
+    "ra_deg": 148.61256,
+    "dec_deg": -6.95341,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151643",
+    "ra_deg": 317.13333,
+    "dec_deg": -29.76898,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC042392",
+    "ra_deg": 189.95946,
+    "dec_deg": -41.10677,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024935",
+    "ra_deg": 23.42051,
+    "dec_deg": 44.92869,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO386-041",
+    "ra_deg": 224.25163,
+    "dec_deg": -35.88488,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC028365",
+    "ra_deg": 147.78453,
+    "dec_deg": -17.50017,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0979",
+    "ra_deg": 37.91152,
+    "dec_deg": -44.52427,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6251",
+    "ra_deg": 248.13231,
+    "dec_deg": 82.53793,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0692",
+    "ra_deg": 27.1752,
+    "dec_deg": -48.64898,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0850",
+    "ra_deg": 32.80692,
+    "dec_deg": -1.48558,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11353",
+    "ra_deg": 281.93411,
+    "dec_deg": 23.34724,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3343",
+    "ra_deg": 161.54303,
+    "dec_deg": 73.353,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6166B",
+    "ra_deg": 247.163,
+    "dec_deg": 39.55277,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC04057",
+    "ra_deg": 118.52001,
+    "dec_deg": 74.38631,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC014199",
+    "ra_deg": 59.62788,
+    "dec_deg": -61.54086,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1465",
+    "ra_deg": 58.38299,
+    "dec_deg": 32.49287,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2810",
+    "ra_deg": 140.51883,
+    "dec_deg": 71.84398,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03642",
+    "ra_deg": 106.0846,
+    "dec_deg": 64.02035,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0312",
+    "ra_deg": 14.06641,
+    "dec_deg": -52.78267,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7242",
+    "ra_deg": 333.91461,
+    "dec_deg": 37.29874,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC020792",
+    "ra_deg": 110.39253,
+    "dec_deg": 23.5488,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "33535",
+    "ra_deg": 166.41202,
+    "dec_deg": -9.92386,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2749",
+    "ra_deg": 136.33881,
+    "dec_deg": 18.31312,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO575-033",
+    "ra_deg": 194.25217,
+    "dec_deg": -20.48099,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "16513",
+    "ra_deg": 74.9709,
+    "dec_deg": -12.03669,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3598",
+    "ra_deg": 168.79869,
+    "dec_deg": 17.26276,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1324",
+    "ra_deg": 308.05127,
+    "dec_deg": -9.05596,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6454",
+    "ra_deg": 266.23611,
+    "dec_deg": 55.70463,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2329",
+    "ra_deg": 107.28321,
+    "dec_deg": 48.6156,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3842",
+    "ra_deg": 176.00905,
+    "dec_deg": 19.94982,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1730",
+    "ra_deg": 74.88282,
+    "dec_deg": -15.82369,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO511-023",
+    "ra_deg": 214.6107,
+    "dec_deg": -27.37883,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO507-045",
+    "ra_deg": 193.89873,
+    "dec_deg": -26.82509,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0164",
+    "ra_deg": 27.285,
+    "dec_deg": -3.90438,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC023545",
+    "ra_deg": 125.9018,
+    "dec_deg": -15.03605,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5292",
+    "ra_deg": 206.91704,
+    "dec_deg": -30.93959,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1024927",
+    "ra_deg": 86.44932,
+    "dec_deg": 58.70106,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "7745",
+    "ra_deg": 30.5465,
+    "dec_deg": -69.44736,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0948",
+    "ra_deg": 208.11131,
+    "dec_deg": 14.09115,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11781",
+    "ra_deg": 324.16397,
+    "dec_deg": 35.69468,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1531",
+    "ra_deg": 2.39802,
+    "dec_deg": -32.27682,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4731",
+    "ra_deg": 279.67908,
+    "dec_deg": -62.94296,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2769",
+    "ra_deg": 137.63371,
+    "dec_deg": 50.43336,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5642",
+    "ra_deg": 217.30617,
+    "dec_deg": 30.02638,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC061990",
+    "ra_deg": 277.87061,
+    "dec_deg": 16.12283,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0766",
+    "ra_deg": 29.67498,
+    "dec_deg": 8.34674,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "8370",
+    "ra_deg": 32.8104,
+    "dec_deg": 14.12069,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2496",
+    "ra_deg": 119.65562,
+    "dec_deg": 8.02967,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1209027",
+    "ra_deg": 264.28308,
+    "dec_deg": -74.38145,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6329",
+    "ra_deg": 258.5625,
+    "dec_deg": 43.68473,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1443",
+    "ra_deg": 334.76517,
+    "dec_deg": -20.93989,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1162",
+    "ra_deg": 44.73339,
+    "dec_deg": -12.39854,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO244-045",
+    "ra_deg": 24.74359,
+    "dec_deg": -46.57339,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5575",
+    "ra_deg": 215.24739,
+    "dec_deg": 6.20265,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11292",
+    "ra_deg": 278.83685,
+    "dec_deg": 52.72845,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0947",
+    "ra_deg": 208.14955,
+    "dec_deg": 0.81829,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC5362",
+    "ra_deg": 357.90301,
+    "dec_deg": -28.36507,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7778",
+    "ra_deg": 358.33197,
+    "dec_deg": 7.87091,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4422",
+    "ra_deg": 186.80035,
+    "dec_deg": -5.83087,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3704",
+    "ra_deg": 172.5197,
+    "dec_deg": -11.54617,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5619",
+    "ra_deg": 216.82613,
+    "dec_deg": 4.80289,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO286-010",
+    "ra_deg": 313.58777,
+    "dec_deg": -44.06268,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0797",
+    "ra_deg": 30.86632,
+    "dec_deg": 38.117,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0795",
+    "ra_deg": 29.95575,
+    "dec_deg": -55.82415,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0481",
+    "ra_deg": 20.30194,
+    "dec_deg": -9.21124,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2122",
+    "ra_deg": 79.75582,
+    "dec_deg": -37.08938,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4299",
+    "ra_deg": 204.19826,
+    "dec_deg": -34.06591,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0686",
+    "ra_deg": 27.23385,
+    "dec_deg": -23.79821,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1812",
+    "ra_deg": 37.38239,
+    "dec_deg": -42.81128,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3737",
+    "ra_deg": 173.90173,
+    "dec_deg": 54.94853,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1098",
+    "ra_deg": 41.22349,
+    "dec_deg": -17.65919,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025799",
+    "ra_deg": 41.93597,
+    "dec_deg": 9.3568,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC08234",
+    "ra_deg": 197.19385,
+    "dec_deg": 62.27161,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4271",
+    "ra_deg": 184.88599,
+    "dec_deg": 56.73665,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03241",
+    "ra_deg": 77.22804,
+    "dec_deg": 75.4279,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02528",
+    "ra_deg": 46.47951,
+    "dec_deg": 41.59199,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4687",
+    "ra_deg": 273.41595,
+    "dec_deg": -57.72535,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0969",
+    "ra_deg": 38.53289,
+    "dec_deg": 32.94723,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6768",
+    "ra_deg": 289.13577,
+    "dec_deg": -40.20924,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02733",
+    "ra_deg": 51.5129,
+    "dec_deg": 41.25234,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC01332",
+    "ra_deg": 28.0754,
+    "dec_deg": 48.08781,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "213292",
+    "ra_deg": 70.677,
+    "dec_deg": 18.58342,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03752",
+    "ra_deg": 108.51615,
+    "dec_deg": 35.27933,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0669",
+    "ra_deg": 26.81734,
+    "dec_deg": 35.5633,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC09518",
+    "ra_deg": 221.59064,
+    "dec_deg": 32.78009,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1273",
+    "ra_deg": 49.86137,
+    "dec_deg": 41.54059,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2179",
+    "ra_deg": 108.88466,
+    "dec_deg": 64.92621,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3822",
+    "ra_deg": 175.54616,
+    "dec_deg": 10.27773,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2783",
+    "ra_deg": 138.41455,
+    "dec_deg": 29.9928,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2796",
+    "ra_deg": 139.17439,
+    "dec_deg": 30.91532,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1156683",
+    "ra_deg": 249.62883,
+    "dec_deg": -20.92351,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4597",
+    "ra_deg": 244.41562,
+    "dec_deg": -34.36589,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "11635",
+    "ra_deg": 46.4798,
+    "dec_deg": 4.85817,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "46623",
+    "ra_deg": 200.31709,
+    "dec_deg": -15.90269,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC3073577",
+    "ra_deg": 178.58493,
+    "dec_deg": -51.78109,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025622",
+    "ra_deg": 250.28764,
+    "dec_deg": 61.32632,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC5157",
+    "ra_deg": 330.86246,
+    "dec_deg": -34.94178,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1508",
+    "ra_deg": 61.44856,
+    "dec_deg": 25.4084,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO104-007",
+    "ra_deg": 281.8251,
+    "dec_deg": -63.35949,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2819",
+    "ra_deg": 139.5388,
+    "dec_deg": 16.19797,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0621",
+    "ra_deg": 24.20437,
+    "dec_deg": 35.51224,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151313",
+    "ra_deg": 211.64783,
+    "dec_deg": -34.31154,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0623",
+    "ra_deg": 23.77662,
+    "dec_deg": -36.49022,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6688",
+    "ra_deg": 280.16717,
+    "dec_deg": 36.28963,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7485",
+    "ra_deg": 346.52029,
+    "dec_deg": 34.10773,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03094",
+    "ra_deg": 68.8908,
+    "dec_deg": 19.17167,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1142",
+    "ra_deg": 43.8009,
+    "dec_deg": -0.18358,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "141864",
+    "ra_deg": 237.44,
+    "dec_deg": -39.73899,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6722",
+    "ra_deg": 285.91824,
+    "dec_deg": -64.89449,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7396",
+    "ra_deg": 343.09415,
+    "dec_deg": 1.09258,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6364",
+    "ra_deg": 261.11386,
+    "dec_deg": 29.39011,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4895",
+    "ra_deg": 195.0748,
+    "dec_deg": 28.20228,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7214",
+    "ra_deg": 332.28204,
+    "dec_deg": -27.80945,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3172",
+    "ra_deg": 176.7997,
+    "dec_deg": 89.09327,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO565-019",
+    "ra_deg": 143.68155,
+    "dec_deg": -21.92784,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151914",
+    "ra_deg": 64.17687,
+    "dec_deg": -12.20001,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "60587",
+    "ra_deg": 264.361,
+    "dec_deg": 19.55966,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2507",
+    "ra_deg": 120.40518,
+    "dec_deg": 15.70988,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5761",
+    "ra_deg": 222.28536,
+    "dec_deg": -20.37601,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0964",
+    "ra_deg": 37.77408,
+    "dec_deg": -36.03463,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1930",
+    "ra_deg": 81.48672,
+    "dec_deg": -46.72844,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0953",
+    "ra_deg": 37.7907,
+    "dec_deg": 29.58872,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1129",
+    "ra_deg": 43.6143,
+    "dec_deg": 41.57901,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO316-034",
+    "ra_deg": 152.40945,
+    "dec_deg": -39.9377,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2910",
+    "ra_deg": 172.97792,
+    "dec_deg": -9.72513,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO139-055",
+    "ra_deg": 271.75284,
+    "dec_deg": -57.73094,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4541",
+    "ra_deg": 232.482,
+    "dec_deg": -70.58503,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1209721",
+    "ra_deg": 3.71072,
+    "dec_deg": -86.99309,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1101",
+    "ra_deg": 42.06169,
+    "dec_deg": 4.57809,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6733",
+    "ra_deg": 286.54419,
+    "dec_deg": -62.19698,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC02829",
+    "ra_deg": 55.46199,
+    "dec_deg": 8.15985,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0392",
+    "ra_deg": 17.09767,
+    "dec_deg": 33.13358,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5133",
+    "ra_deg": 201.22041,
+    "dec_deg": -4.08197,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0266",
+    "ra_deg": 43.7702,
+    "dec_deg": 42.26245,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO284-044",
+    "ra_deg": 304.1492,
+    "dec_deg": -46.96603,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC023789",
+    "ra_deg": 127.19634,
+    "dec_deg": -6.94018,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO510-053",
+    "ra_deg": 210.89879,
+    "dec_deg": -25.4279,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC01325",
+    "ra_deg": 27.90442,
+    "dec_deg": 8.25659,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1069702",
+    "ra_deg": 43.96776,
+    "dec_deg": 9.31176,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC00529",
+    "ra_deg": 13.0506,
+    "dec_deg": 29.67702,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2488",
+    "ra_deg": 120.44126,
+    "dec_deg": 56.55335,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC067181",
+    "ra_deg": 325.42221,
+    "dec_deg": -10.63566,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "63734",
+    "ra_deg": 297.72501,
+    "dec_deg": 48.0596,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6692",
+    "ra_deg": 280.42438,
+    "dec_deg": 34.84383,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3862",
+    "ra_deg": 176.27078,
+    "dec_deg": 19.60638,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7284",
+    "ra_deg": 337.14969,
+    "dec_deg": -24.84405,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5141",
+    "ra_deg": 201.21437,
+    "dec_deg": 36.37845,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6794",
+    "ra_deg": 292.01617,
+    "dec_deg": -38.91883,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO205-027",
+    "ra_deg": 92.41321,
+    "dec_deg": -47.62259,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC10579",
+    "ra_deg": 252.48282,
+    "dec_deg": 53.95384,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC00746",
+    "ra_deg": 17.89976,
+    "dec_deg": 49.12113,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "6dFJ1644021-615635",
+    "ra_deg": 251.0085,
+    "dec_deg": -61.94292,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0888",
+    "ra_deg": 34.36309,
+    "dec_deg": -59.86105,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "65987",
+    "ra_deg": 315.78803,
+    "dec_deg": -14.5246,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC2041867",
+    "ra_deg": 47.11034,
+    "dec_deg": 33.97205,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0714",
+    "ra_deg": 28.37355,
+    "dec_deg": 36.22133,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC11368",
+    "ra_deg": 282.87439,
+    "dec_deg": 26.48375,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1492",
+    "ra_deg": 352.65045,
+    "dec_deg": -3.03993,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7367",
+    "ra_deg": 341.143,
+    "dec_deg": 3.64645,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2256",
+    "ra_deg": 101.80817,
+    "dec_deg": 74.23651,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "29913",
+    "ra_deg": 153.728,
+    "dec_deg": 56.29968,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1394",
+    "ra_deg": 54.77885,
+    "dec_deg": -18.29222,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC038759",
+    "ra_deg": 182.68446,
+    "dec_deg": 38.33621,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0442",
+    "ra_deg": 99.05118,
+    "dec_deg": 82.96912,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1691",
+    "ra_deg": 73.65969,
+    "dec_deg": 3.26793,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC014822",
+    "ra_deg": 64.46754,
+    "dec_deg": -63.67533,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC12657",
+    "ra_deg": 353.18121,
+    "dec_deg": 29.4608,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5382",
+    "ra_deg": 209.56195,
+    "dec_deg": 6.25884,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "5031",
+    "ra_deg": 20.72636,
+    "dec_deg": 39.25722,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4685",
+    "ra_deg": 191.79764,
+    "dec_deg": 19.46446,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1224",
+    "ra_deg": 47.80647,
+    "dec_deg": 41.36374,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0017",
+    "ra_deg": 2.77755,
+    "dec_deg": -12.10787,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151401",
+    "ra_deg": 280.64945,
+    "dec_deg": -64.94292,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO215-021",
+    "ra_deg": 166.63574,
+    "dec_deg": -48.04243,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4255",
+    "ra_deg": 202.0005,
+    "dec_deg": -27.3543,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1609",
+    "ra_deg": 14.94425,
+    "dec_deg": -40.33355,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5232",
+    "ra_deg": 204.0343,
+    "dec_deg": -8.49777,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC3179",
+    "ra_deg": 154.48837,
+    "dec_deg": 41.11418,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO386-011",
+    "ra_deg": 220.60196,
+    "dec_deg": -36.57238,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1305",
+    "ra_deg": 50.34568,
+    "dec_deg": -2.31687,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC07224",
+    "ra_deg": 183.326,
+    "dec_deg": 21.6343,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5603",
+    "ra_deg": 215.7563,
+    "dec_deg": 40.37729,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC09650",
+    "ra_deg": 223.45659,
+    "dec_deg": 83.59055,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6932",
+    "ra_deg": 310.53564,
+    "dec_deg": -73.61938,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1069403",
+    "ra_deg": 28.87767,
+    "dec_deg": 47.95492,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0233",
+    "ra_deg": 10.90226,
+    "dec_deg": 30.58701,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6375",
+    "ra_deg": 262.341,
+    "dec_deg": 16.2065,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6632",
+    "ra_deg": 276.26288,
+    "dec_deg": 27.53537,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO280-013",
+    "ra_deg": 275.824,
+    "dec_deg": -43.14254,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO445-001",
+    "ra_deg": 204.84393,
+    "dec_deg": -32.22409,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC2471",
+    "ra_deg": 141.30072,
+    "dec_deg": -6.82991,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7225",
+    "ra_deg": 333.283,
+    "dec_deg": -26.14766,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC4912",
+    "ra_deg": 195.17903,
+    "dec_deg": 37.31533,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC01845",
+    "ra_deg": 36.03339,
+    "dec_deg": 47.96969,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0897",
+    "ra_deg": 35.27655,
+    "dec_deg": -33.72068,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC2924",
+    "ra_deg": 143.79512,
+    "dec_deg": -16.39832,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7318A",
+    "ra_deg": 338.987,
+    "dec_deg": 33.9652,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "33752",
+    "ra_deg": 167.11046,
+    "dec_deg": -10.25601,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0612",
+    "ra_deg": 23.49063,
+    "dec_deg": -36.49328,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1517",
+    "ra_deg": 359.07843,
+    "dec_deg": -0.30572,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC025555",
+    "ra_deg": 136.64174,
+    "dec_deg": -7.2409,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC002936",
+    "ra_deg": 12.61467,
+    "dec_deg": -5.85851,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC01684",
+    "ra_deg": 32.84934,
+    "dec_deg": 15.95486,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC055679",
+    "ra_deg": 234.68661,
+    "dec_deg": -3.37994,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0920",
+    "ra_deg": 206.3528,
+    "dec_deg": -12.57421,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC061374",
+    "ra_deg": 271.25256,
+    "dec_deg": 9.48115,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO527-005",
+    "ra_deg": 300.97006,
+    "dec_deg": -26.46755,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "6dFJ0949333-680055",
+    "ra_deg": 147.38882,
+    "dec_deg": -68.01541,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1025051",
+    "ra_deg": 278.48199,
+    "dec_deg": 22.8883,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1151878",
+    "ra_deg": 262.35172,
+    "dec_deg": -12.12993,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC4956",
+    "ra_deg": 302.88016,
+    "dec_deg": -45.59327,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC0997",
+    "ra_deg": 214.99681,
+    "dec_deg": -4.45123,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC7679",
+    "ra_deg": 352.19446,
+    "dec_deg": 3.51139,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1026128",
+    "ra_deg": 354.10821,
+    "dec_deg": 50.2836,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0097",
+    "ra_deg": 5.62495,
+    "dec_deg": 29.74537,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC1239",
+    "ra_deg": 47.72381,
+    "dec_deg": -2.55324,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO115-008",
+    "ra_deg": 36.09468,
+    "dec_deg": -58.39666,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0161",
+    "ra_deg": 8.89142,
+    "dec_deg": -2.84876,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC042445",
+    "ra_deg": 190.07259,
+    "dec_deg": -43.21949,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1719",
+    "ra_deg": 24.39973,
+    "dec_deg": -33.92405,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "IC1864",
+    "ra_deg": 43.41388,
+    "dec_deg": -34.19764,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5332",
+    "ra_deg": 208.0331,
+    "dec_deg": 16.96988,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1152239",
+    "ra_deg": 157.84636,
+    "dec_deg": -42.06064,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC5329",
+    "ra_deg": 208.04201,
+    "dec_deg": 2.32515,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO215-008",
+    "ra_deg": 164.27359,
+    "dec_deg": -48.66136,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC0560",
+    "ra_deg": 21.85597,
+    "dec_deg": -1.91293,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "UGC03375",
+    "ra_deg": 88.8555,
+    "dec_deg": 51.91047,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "ESO264-036",
+    "ra_deg": 160.78198,
+    "dec_deg": -46.21236,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "PGC063748",
+    "ra_deg": 297.99609,
+    "dec_deg": -30.81589,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "NGC6915",
+    "ra_deg": 306.94189,
+    "dec_deg": -3.07711,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   },
+   {
+    "name": "GLADE+1152584",
+    "ra_deg": 90.69815,
+    "dec_deg": -63.76362,
+    "coord_source": "target_galaxy_sectors_v2.csv"
+   }
+  ],
+  "regions": [],
+  "headline_result": "No kilonova found; 90% rate limit R90 < 7.77e5 Gpc^-3 yr^-1.",
+  "agent_url": null,
+  "source": "/workspace/skydex/kilonovae-tess/phase2/target_galaxy_sectors_v2.csv",
+  "footprint_precision": "exact"
+ },
+ {
+  "id": "AST-2",
+  "hunt": "self-lensing-bh-tess",
+  "short_title": "Self-lensing black holes in TESS",
+  "verdict": "NULL",
+  "data": "TESS-SPOC 200 s light curves, Gaia DR4",
+  "footprint_type": "region",
+  "points": [],
+  "regions": [
+   {
+    "description": "TESS box 1",
+    "ra_min": 272,
+    "ra_max": 288,
+    "dec_min": 34,
+    "dec_max": 46
+   },
+   {
+    "description": "TESS box 2",
+    "ra_min": 12,
+    "ra_max": 28,
+    "dec_min": -66,
+    "dec_max": -54
+   }
+  ],
+  "headline_result": "No black-hole self-lensing pulse survived; BH fraction limit < 0.13.",
+  "agent_url": "https://cursor.com/agents/bc-f40c948d-6284-5221-b800-008bdc3925ae",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "exact"
+ },
+ {
+  "id": "AST-3",
+  "hunt": "gaia-dr4-known-exoplanet-astrometry",
+  "short_title": "Imaged exoplanet hosts in Gaia DR4 astrometry",
+  "verdict": "NULL",
+  "data": "Gaia DR4 epoch astrometry",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "HD 206893",
+    "ra_deg": 326.34127,
+    "dec_deg": -12.78335,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "LP 768-113",
+    "ra_deg": 23.49167,
+    "dec_deg": -17.63995,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "AB Pic",
+    "ra_deg": 94.8038,
+    "dec_deg": -58.05431,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "HIP 99770",
+    "ra_deg": 303.47248,
+    "dec_deg": -45.16402,
+    "coord_source": "SIMBAD/Sesame (HD 191849)"
+   }
+  ],
+  "regions": [
+   {
+    "description": "18 directly imaged hosts within 100 pc, G>=6, spread over the sky (individual positions not listed in the report)"
+   }
+  ],
+  "headline_result": "Known signals recovered (LP 768-113, HD 206893 c); no new companion survived vetting.",
+  "agent_url": "https://cursor.com/agents/bc-f407798f-c71b-57d8-a28d-90cef6a59ebb",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "partial (named hosts only)"
+ },
+ {
+  "id": "AST-4",
+  "hunt": "hi-dark-galaxies",
+  "short_title": "Dark (starless) hydrogen galaxies",
+  "verdict": "NULL",
+  "data": "FASHI DR1 HI x Euclid DR1 MER",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Coma P",
+    "ra_deg": 188.04292,
+    "dec_deg": 20.42333,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "212 FASHI DR1 HI sources inside the Euclid DR1 MER footprint (Euclid Deep Fields / Wide tiles); positions not listed in report"
+   }
+  ],
+  "headline_result": "Benchmarks behaved (Coma P seen, Cloud-9 dark) but no new dark HI galaxy survived.",
+  "agent_url": "https://cursor.com/agents/bc-bced6a95-8290-5fa1-8efe-478e15d4f9e9",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "partial"
+ },
+ {
+  "id": "AST-5",
+  "hunt": "atypical-chemical-abundances",
+  "short_title": "Przybylski's Star look-alikes",
+  "verdict": "MARGINAL",
+  "data": "Gaia XP spectra, TESS",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Przybylski's Star (HD 101065)",
+    "ra_deg": 174.40434,
+    "dec_deg": -46.70969,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "HD 279911",
+    "ra_deg": 67.51394,
+    "dec_deg": 34.57832,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 8718-142-1",
+    "ra_deg": 242.54149,
+    "dec_deg": -57.7411,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 9248-923-1",
+    "ra_deg": 212.13052,
+    "dec_deg": -71.16845,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 3307-1083-1",
+    "ra_deg": 37.74879,
+    "dec_deg": 50.93203,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 6568-1590-1",
+    "ra_deg": 124.54997,
+    "dec_deg": -29.17827,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "HD 40172",
+    "ra_deg": 89.08963,
+    "dec_deg": -21.65598,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 2662-32-1",
+    "ra_deg": 292.47753,
+    "dec_deg": 33.93529,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "CD-35 7277",
+    "ra_deg": 173.18276,
+    "dec_deg": -35.70015,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "BD-18 4036",
+    "ra_deg": 230.0419,
+    "dec_deg": -19.10375,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "all-sky Gaia XP stars"
+   }
+  ],
+  "headline_result": "13 weak candidates, none with a measured rare-earth spectrum; 5 priority targets need high-resolution spectra.",
+  "agent_url": "https://cursor.com/agents/bc-c4a8e868-29e3-5696-b649-6c42fb5fbd9f",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "exact",
+  "thumb": "thumbs/Przybylski_s_Star_HD_101065.jpg",
+  "thumb_target": "Przybylski's Star (HD 101065)",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-6",
+  "hunt": "milky-way-satellites",
+  "short_title": "New Milky Way satellite galaxies",
+  "verdict": "NULL",
+  "data": "Pan-STARRS1 DR2 x Gaia DR4",
+  "footprint_type": "region",
+  "points": [
+   {
+    "name": "Draco II",
+    "ra_deg": 238.19833,
+    "dec_deg": 64.56528,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "Pan-STARRS1 box (15.1 deg2, b~+43)",
+    "ra_min": 233.8,
+    "ra_max": 242.6,
+    "dec_min": 62.6,
+    "dec_max": 66.6
+   }
+  ],
+  "headline_result": "Recovered Draco II blind; the only new peak died on Gaia kinematics.",
+  "agent_url": "https://cursor.com/agents/bc-9f10ebbc-8eda-5c5b-9918-b6f353dbd566",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "exact",
+  "thumb": "thumbs/Draco_II.jpg",
+  "thumb_target": "Draco II",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-7",
+  "hunt": "semi-relativistic-hvs",
+  "short_title": "Ultra-fast stars in SDSS spectra",
+  "verdict": "NULL",
+  "data": "SDSS spectra, Gaia DR4",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "NGC 3396",
+    "ra_deg": 162.48308,
+    "dec_deg": 32.99068,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "UGC 9588",
+    "ra_deg": 223.54895,
+    "dec_deg": 30.20935,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "SDSS spectroscopic footprint (all receding spectra +1501..+2764 km/s)"
+   }
+  ],
+  "headline_result": "All 21 very fast spectra were galaxies or galaxy knots, not stars.",
+  "agent_url": "https://cursor.com/agents/bc-32c764c1-4a9b-5d6b-8202-216b1b99310c",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "partial",
+  "thumb": "thumbs/NGC_3396.jpg",
+  "thumb_target": "NGC 3396",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-8",
+  "hunt": "gaia-stellar-common-origins",
+  "short_title": "Sibling stars born together",
+  "verdict": "NULL",
+  "data": "GALAH DR4 x Gaia",
+  "footprint_type": "allsky",
+  "points": [
+   {
+    "name": "Collinder 69",
+    "ra_deg": 83.79208,
+    "dec_deg": 9.81306,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "NGC 2232",
+    "ra_deg": 96.88792,
+    "dec_deg": -4.74889,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "GALAH DR4 southern-sky stars within a few hundred pc; clustering in velocity/chemistry, no sky cut"
+   }
+  ],
+  "headline_result": "Detector recovered all 7 known groups; every new group died.",
+  "agent_url": "https://cursor.com/agents/bc-0bb72dc0-1aba-5bf6-9dbb-23d320022abe",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "survey-level",
+  "extra_points": [
+   {
+    "name": "Label 2 group (died)",
+    "ra_deg": 90.369,
+    "dec_deg": 6.327,
+    "coord_source": "agent final report (cloud-agent transcript)"
+   }
+  ]
+ },
+ {
+  "id": "AST-9",
+  "hunt": "public-igwn-missed-bbh-mergers",
+  "short_title": "Missed black-hole mergers in LIGO data",
+  "verdict": "NULL",
+  "data": "LIGO O4a H1+L1 strain",
+  "footprint_type": "non-sky",
+  "points": [],
+  "regions": [],
+  "headline_result": "Recovered GW231123; nothing new above the time-slide background (FAR < 0.76/yr).",
+  "agent_url": "https://cursor.com/agents/bc-2691475a-dc8b-5c9e-b750-a2251713a305",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "n/a (gravitational-wave search, no pointing)"
+ },
+ {
+  "id": "AST-10",
+  "hunt": "hot-jupiter-outer-giant-companions",
+  "short_title": "Hidden giant planets beside hot Jupiters",
+  "verdict": "NULL",
+  "data": "DACE radial velocities, NASA Exoplanet Archive",
+  "footprint_type": "allsky",
+  "points": [],
+  "regions": [
+   {
+    "description": "726 hot-Jupiter hosts + 120 controls across the sky"
+   }
+  ],
+  "headline_result": "Known outer companions recovered; no unpublished one survived.",
+  "agent_url": "https://cursor.com/agents/bc-527bedc2-51c8-5e03-9f18-2eab702c24c2",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "survey-level"
+ },
+ {
+  "id": "AST-11",
+  "hunt": "high-z-lyman-continuum-leakers",
+  "short_title": "Galaxies leaking ionizing light (MACS J1149)",
+  "verdict": "MARGINAL",
+  "data": "HST WFC3/UVIS F275W/F336W (HFF-DeepSpace)",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "MACS J1149.5+2223",
+    "ra_deg": 177.39917,
+    "dec_deg": 22.39861,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [],
+  "headline_result": "No leaker found, but the field is too small/shallow to close.",
+  "agent_url": "https://cursor.com/agents/bc-53b1ac4d-d618-5f5c-b45d-13e6d7158e8a",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "exact",
+  "thumb": "thumbs/MACS_J1149_5_2223.jpg",
+  "thumb_target": "MACS J1149.5+2223",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-12",
+  "hunt": "multiwavelength-galaxy-connections",
+  "short_title": "UV-optical vs 3 GHz radio galaxies",
+  "verdict": "NULL",
+  "data": "GALEX, SDSS DR17, VLASS",
+  "footprint_type": "region",
+  "points": [],
+  "regions": [
+   {
+    "description": "SDSS DR17 galaxies 0.02<=z<=0.12, N=23,623",
+    "ra_min": 140,
+    "ra_max": 170,
+    "dec_min": 20,
+    "dec_max": 40
+   }
+  ],
+  "headline_result": "UV/optical add no information about VLASS radio beyond mass and SFR.",
+  "agent_url": "https://cursor.com/agents/bc-798a304c-94e4-57f8-b9c9-68a32455ecb8",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "exact"
+ },
+ {
+  "id": "AST-13",
+  "hunt": "low-z-little-red-dots",
+  "short_title": "Nearby \"little red dots\"",
+  "verdict": "NULL",
+  "data": "Legacy Surveys DR10, WISE, GALEX, eROSITA",
+  "footprint_type": "allsky",
+  "points": [
+   {
+    "name": "J1025+1402",
+    "ra_deg": 156.37622,
+    "dec_deg": 14.03539,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "J1047+0739",
+    "ra_deg": 161.98302,
+    "dec_deg": 7.66423,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "Legacy Surveys DR10 footprint"
+   }
+  ],
+  "headline_result": "Colour cuts recovered 0/3 known analogs; no candidate survived.",
+  "agent_url": "https://cursor.com/agents/bc-81cbc19f-9505-5063-b6af-df6d01b3ce11",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "survey-level"
+ },
+ {
+  "id": "AST-14",
+  "hunt": "lsb-dwarf-galaxies",
+  "short_title": "Faint dwarf galaxies in Euclid Deep Field North",
+  "verdict": "NULL",
+  "data": "Euclid DR1 VIS (EDF-N tiles 101832244, 101832246)",
+  "footprint_type": "region",
+  "points": [],
+  "regions": [
+   {
+    "description": "Euclid Deep Field North, 2 VIS tiles, 0.161 deg2 (centre not given in report; EDF-N is near the north ecliptic pole ~RA 269.7, Dec +66.0 per Euclid docs)"
+   }
+  ],
+  "headline_result": "Benchmark missed and nulls matched the science maps; no new dwarf.",
+  "agent_url": "https://cursor.com/agents/bc-4a698917-7ebf-5f2a-83ef-0b470a8ef09a",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "approximate"
+ },
+ {
+  "id": "AST-15",
+  "hunt": "redshift-frontier-z14",
+  "short_title": "Galaxies beyond z~14",
+  "verdict": "NULL",
+  "data": "JWST BEACON DR2 pure-parallel fields",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "JADES-GS-z14-1",
+    "ra_deg": 53.07427,
+    "dec_deg": -27.88593,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "JADES-GS-z14-0",
+    "ra_deg": 53.08294,
+    "dec_deg": -27.85563,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "BEACON DR2 pure-parallel fields scattered over the sky (positions not on box)"
+   }
+  ],
+  "headline_result": "Recovered GS-z14-1; all survivors died on coverage gaps or a diffraction spike.",
+  "agent_url": "https://cursor.com/agents/bc-7a243af7-0c77-5dd2-8c3f-06a8e2532409",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "partial"
+ },
+ {
+  "id": "AST-16",
+  "hunt": "einstein-spirals-multiply-lensed",
+  "short_title": "Second lensed rings in SLACS lenses",
+  "verdict": "NULL",
+  "data": "HST SLACS grade-A lenses (68)",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Jackpot lens (SDSS J0946+1006)",
+    "ra_deg": 146.73617,
+    "dec_deg": 10.1147,
+    "coord_source": "SIMBAD/Sesame (SDSS J094656.68+100652.8)"
+   }
+  ],
+  "regions": [
+   {
+    "description": "68 SLACS lenses in the SDSS footprint"
+   }
+  ],
+  "headline_result": "No new second ring; the known Jackpot double ring was missed.",
+  "agent_url": "https://cursor.com/agents/bc-ea885179-2bdb-5c16-8552-1a34d4a2eb3b",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "partial"
+ },
+ {
+  "id": "AST-17",
+  "hunt": "tidal-stream-kinks",
+  "short_title": "Gaps and spurs in the NGC 1851 stream",
+  "verdict": "NULL",
+  "data": "Gaia DR4",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "NGC 1851",
+    "ra_deg": 78.52817,
+    "dec_deg": -40.04656,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "NGC 1851 stream around the cluster",
+    "center_ra": 78.53,
+    "center_dec": -40.05,
+    "radius_deg": null
+   }
+  ],
+  "headline_result": "Stream not seen outside the cluster; GD-1 gaps not recovered; nulls fired 84%.",
+  "agent_url": "https://cursor.com/agents/bc-da7519d0-f197-51a1-b4c5-5d9584cd241f",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "approximate",
+  "thumb": "thumbs/NGC_1851.jpg",
+  "thumb_target": "NGC 1851",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-18",
+  "hunt": "extragalactic-origin-host-planets",
+  "short_title": "Planets around stars from other galaxies",
+  "verdict": "NULL",
+  "data": "GALAH x K2",
+  "footprint_type": "points",
+  "points": [],
+  "regions": [
+   {
+    "description": "K2 campaign fields along the ecliptic"
+   }
+  ],
+  "headline_result": "Only one accreted-chemistry host found and its signal died.",
+  "agent_url": "https://cursor.com/agents/bc-e3dfcf85-f043-5654-a8b3-7da70f3f708d",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "partial"
+ },
+ {
+  "id": "AST-19",
+  "hunt": "resolve-hubble-tension",
+  "short_title": "Hubble tension in supernovae",
+  "verdict": "MARGINAL",
+  "data": "Pantheon+/SH0ES",
+  "footprint_type": "allsky",
+  "points": [],
+  "regions": [
+   {
+    "description": "Pantheon+ SNe over the whole sky"
+   }
+  ],
+  "headline_result": "H0 = 73.53, consistent with SH0ES; nothing new.",
+  "agent_url": "https://cursor.com/agents/bc-be298e2b-aef3-52dd-9b0d-7a6fc9fd7308",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "survey-level"
+ },
+ {
+  "id": "AST-20",
+  "hunt": "extragalactic-tidal-features",
+  "short_title": "Tidal shells and streams around galaxies",
+  "verdict": "NULL",
+  "data": "Legacy Surveys DR10",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "NGC 3610",
+    "ra_deg": 169.60534,
+    "dec_deg": 58.78623,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "NGC 4013",
+    "ra_deg": 179.6309,
+    "dec_deg": 43.94702,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "40 northern host galaxies (positions not on box)"
+   }
+  ],
+  "headline_result": "No new tidal feature survived.",
+  "agent_url": "https://cursor.com/agents/bc-c55fe1e3-4748-56a4-9162-e7912a713ea0",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "partial",
+  "thumb": "thumbs/NGC_3610.jpg",
+  "thumb_target": "NGC 3610",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-21",
+  "hunt": "nearby-ultrafaint-resolved-galaxies",
+  "short_title": "Ultra-faint galaxies near Aquarius",
+  "verdict": "NULL",
+  "data": "resolved-star imaging",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Aquarius dwarf (DDO 210)",
+    "ra_deg": 311.71542,
+    "dec_deg": -12.84833,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "Cetus dwarf",
+    "ra_deg": 6.545,
+    "dec_deg": -11.05389,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "M72 (top peak, a known globular cluster)",
+    "ra_deg": 313.36542,
+    "dec_deg": -12.53731,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [],
+  "headline_result": "Top peak was the known cluster M72; nothing new.",
+  "agent_url": "https://cursor.com/agents/bc-ba6af9e1-df8a-5a2f-aa7b-6c2d8a4030dd",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "approximate",
+  "thumb": "thumbs/Aquarius_dwarf_DDO_210.jpg",
+  "thumb_target": "Aquarius dwarf (DDO 210)",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-22",
+  "hunt": "episodic-mass-ejections-massive-stars",
+  "short_title": "Outbursts before massive-star supernovae",
+  "verdict": "MARGINAL",
+  "data": "ZTF difference images",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "SN 2023vbg",
+    "ra_deg": 115.93242,
+    "dec_deg": 34.37502,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "SN 2023fyq",
+    "ra_deg": 186.44114,
+    "dec_deg": 12.66357,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "SN 2022prr",
+    "ra_deg": 285.42457,
+    "dec_deg": 40.75102,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "SN 2024hpj",
+    "ra_deg": 267.199,
+    "dec_deg": 37.21722,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "83 nearby Type IIn/Ibn SN positions in the ZTF sky (Dec > -30)"
+   }
+  ],
+  "headline_result": "Recovered 4 known precursors; injection recovery only 22%.",
+  "agent_url": "https://cursor.com/agents/bc-bb58f549-a54a-5588-a301-1e3f4e4250f3",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "partial",
+  "thumb": "thumbs/SN_2023fyq.jpg",
+  "thumb_target": "SN 2023fyq",
+  "thumb_credit": "DSS2 colour via CDS hips2fits"
+ },
+ {
+  "id": "AST-23",
+  "hunt": "new-stellar-streams",
+  "short_title": "New star streams in the halo",
+  "verdict": "NULL",
+  "data": "Gaia DR4 (2,989,818 stars)",
+  "footprint_type": "region",
+  "points": [
+   {
+    "name": "NGC 5466",
+    "ra_deg": 211.36371,
+    "dec_deg": 28.53444,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [
+   {
+    "description": "Gaia DR4 north, galactic cut",
+    "cut": "Dec>=0, |b|>=30"
+   }
+  ],
+  "headline_result": "Recovered GD-1 and ATLAS; the one unmatched chain died against nulls.",
+  "agent_url": "https://cursor.com/agents/bc-e582f6d9-52e2-565f-8968-a0bcb05824bf",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "exact (cut)",
+  "extra_points": [
+   {
+    "name": "Unmatched 39.8 deg chain (died)",
+    "ra_deg": 237.71,
+    "dec_deg": 48.66,
+    "coord_source": "agent report via parent"
+   }
+  ]
+ },
+ {
+  "id": "AST-24",
+  "hunt": "high-z-lyman-continuum-leakers",
+  "short_title": "Ionizing-light leakers in GOODS (deep)",
+  "verdict": "MARGINAL",
+  "data": "HST HDUV F275W",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "GOODS-North (HDF-N)",
+    "ra_deg": 189.20625,
+    "dec_deg": 62.21611,
+    "coord_source": "SIMBAD/Sesame (HDF)"
+   },
+   {
+    "name": "GOODS-South (CDF-S)",
+    "ra_deg": 53.11667,
+    "dec_deg": -27.80833,
+    "coord_source": "SIMBAD/Sesame (CDFS)"
+   }
+  ],
+  "regions": [],
+  "headline_result": "13 raw hits, all killed; archive too shallow.",
+  "agent_url": "https://cursor.com/agents/bc-fac3d800-5484-58bd-9ea3-925db2098bc4",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "approximate (field centres)"
+ },
+ {
+  "id": "AST-25",
+  "hunt": "multiwavelength-galaxy-connections",
+  "short_title": "UV-radio link in LoTSS galaxies (deep)",
+  "verdict": "MARGINAL",
+  "data": "LoTSS DR2 144 MHz, GALEX, WISE",
+  "footprint_type": "region",
+  "points": [],
+  "regions": [
+   {
+    "description": "LoTSS DR2 footprint (~27% of northern sky, two regions around RA 13h and 1h, Dec > ~+15); 185,328 galaxies; boundaries not taken from data"
+   }
+  ],
+  "headline_result": "UV adds radio information but it is the known star-formation tracer.",
+  "agent_url": "https://cursor.com/agents/bc-42448815-b74f-5c5f-b962-ba8a9c59e3dc",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "approximate"
+ },
+ {
+  "id": "AST-26",
+  "hunt": "galactic-centre-cluster-hvs",
+  "short_title": "Stars ejected from the Galactic Centre or clusters",
+  "verdict": "NULL",
+  "data": "Gaia DR4",
+  "footprint_type": "allsky",
+  "points": [
+   {
+    "name": "Sgr A*",
+    "ra_deg": 266.41682,
+    "dec_deg": -29.00782,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [],
+  "headline_result": "Still running.",
+  "agent_url": "https://cursor.com/agents/bc-c1df385f-e67d-5750-a60f-c91aad6a4d60",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "planned",
+  "agent": "bc-c1df385f-e67d-5750-a60f-c91aad6a4d60",
+  "branch": "cursor/lamost-dr12-cluster-hvs-4d60",
+  "summary": "LAMOST DR12 x Gaia DR4, 13,358 stars, 3,320 >=250 km/s. Backward 821 OC/16 GC/0 SgrA*/LMC pairs; forward 1,254 OC/14 GC, so chance. Benchmarks AE Aur, mu Col, J0731+3717, S5-HVS1 recovered."
+ },
+ {
+  "id": "AST-27",
+  "hunt": "symbolic-regression-laws",
+  "short_title": "New galaxy laws by symbolic regression",
+  "verdict": "NULL",
+  "data": "SPARC rotation curves (149 galaxies)",
+  "footprint_type": "non-sky",
+  "points": [],
+  "regions": [],
+  "headline_result": "Rediscovered the baryonic Tully-Fisher and radial acceleration relations; no new law.",
+  "agent_url": "https://cursor.com/agents/bc-062a6f60-180d-558e-94db-51dda94ab04b",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "n/a"
+ },
+ {
+  "id": "AST-28",
+  "hunt": "ellipsoidal-compact-companions",
+  "short_title": "Dark companions in ellipsoidal binaries",
+  "verdict": "MARGINAL",
+  "data": "TESS/Gaia",
+  "footprint_type": "allsky",
+  "points": [],
+  "regions": [],
+  "headline_result": "Still running.",
+  "agent_url": "https://cursor.com/agents/bc-1cf2efe5-8e46-5ef4-ba8f-6e8b76520c1d",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "planned",
+  "agent": "bc-1cf2efe5-8e46-5ef4-ba8f-6e8b76520c1d",
+  "branch": "cursor/southern-longperiod-ellipsoidal-0c1d",
+  "summary": "239 southern Gaia DR4 SB1, P 40-90 d. Gaia BH4 recovered. Lead already catalogued ELL/LPV/SB*; needs spectra.",
+  "objects": [
+   {
+    "name": "Gaia DR4 4036861996667701760",
+    "note": "P=59.65 d, M2_min=1.77 Msun, weak lead"
+   }
+  ]
+ },
+ {
+  "id": "AST-29",
+  "hunt": "strong-lenses-roman",
+  "short_title": "Group-scale lenses in Roman imaging",
+  "verdict": "NULL",
+  "data": "Roman PID 1020 (48 skycells, ~0.26 deg2)",
+  "footprint_type": "points",
+  "points": [],
+  "regions": [],
+  "headline_result": "Recovered two known lenses; top flags were stars and galaxy pairs.",
+  "agent_url": "https://cursor.com/agents/bc-e183c8b6-59b2-5207-b631-c949ea41eb9e",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "partial"
+ },
+ {
+  "id": "AST-30",
+  "hunt": "episodic-mass-ejections-massive-stars",
+  "short_title": "Supernova precursors, deep rerun",
+  "verdict": "NULL",
+  "data": "ZTF + ATLAS stacks",
+  "footprint_type": "points",
+  "points": [],
+  "regions": [],
+  "headline_result": "Still running.",
+  "agent_url": "https://cursor.com/agents/bc-b26c23c4-3c2f-5ab2-b922-27fdbe91084f",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "planned (same SN positions as AST-22)",
+  "agent": "bc-b26c23c4-3c2f-5ab2-b922-27fdbe91084f",
+  "branch": "cursor/iin-precursor-deep-pass-084f",
+  "summary": "IIn precursors in public ZTF r cutouts, 33/135 measured. Recovered published SN 2022prr Event A; SN 2024agfq = Arp 299 nuclear residual. Injection M=-13 2/33. Needs ZTF/ATLAS forced photometry.",
+  "objects": [
+   {
+    "name": "SN 2022prr",
+    "note": "published precursor recovered, SNR 12.89, M=-14.24, 35 d pre-discovery"
+   },
+   {
+    "name": "SN 2024agfq",
+    "note": "false trigger, subtraction residual 1.6 arcsec from Arp 299 B2"
+   }
+  ]
+ },
+ {
+  "id": "AST-31",
+  "hunt": "atypical-chemical-abundances",
+  "short_title": "Przybylski look-alikes follow-up",
+  "verdict": "MARGINAL",
+  "data": "archival spectra, TESS",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "HD 279911",
+    "ra_deg": 67.51394,
+    "dec_deg": 34.57832,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 8718-142-1",
+    "ra_deg": 242.54149,
+    "dec_deg": -57.7411,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 9248-923-1",
+    "ra_deg": 212.13052,
+    "dec_deg": -71.16845,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 3307-1083-1",
+    "ra_deg": 37.74879,
+    "dec_deg": 50.93203,
+    "coord_source": "SIMBAD/Sesame"
+   },
+   {
+    "name": "TYC 6568-1590-1",
+    "ra_deg": 124.54997,
+    "dec_deg": -29.17827,
+    "coord_source": "SIMBAD/Sesame"
+   }
+  ],
+  "regions": [],
+  "headline_result": "Still running.",
+  "agent_url": "https://cursor.com/agents/bc-e7fa9b01-8e9c-5e14-9e86-7036b2c7bc6e",
+  "source": "agent final report (cloud-agent transcript)",
+  "footprint_precision": "exact (targets)",
+  "agent": "bc-e7fa9b01-8e9c-5e14-9e86-7036b2c7bc6e",
+  "branch": "cursor/przybylski-analog-vetting-bc6e",
+  "summary": "HD 101065 recovered. HD 279911, TYC 6568-1590-1 false positives; TYC 8718-142-1, TYC 9248-923-1, TYC 3307-1083-1 only XP hints; needs high-res spectra.",
+  "objects": [
+   {
+    "name": "TYC 8718-142-1",
+    "note": "Gaia XP hint only"
+   },
+   {
+    "name": "TYC 9248-923-1",
+    "note": "Gaia XP hint only"
+   },
+   {
+    "name": "TYC 3307-1083-1",
+    "note": "Gaia XP hint only"
+   }
+  ]
+ },
+ {
+  "id": "AST-32",
+  "hunt": "dark-matter-deficient-dwarfs",
+  "short_title": "Dwarf galaxies lacking dark matter",
+  "verdict": "NULL",
+  "data": "HI surveys, globular cluster counts",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "NGC 1052-DF2",
+    "ra_deg": 40.445,
+    "dec_deg": -8.40258,
+    "coord_source": "SIMBAD/Sesame ([KKS2000] 04)"
+   },
+   {
+    "name": "NGC 1052-DF4",
+    "ra_deg": 39.81296,
+    "dec_deg": -8.11628,
+    "coord_source": "van Dokkum et al. 2019, ApJL 874, L5, Table 1 (02h39m15.11s, -08d06m58.6s)"
+   }
+  ],
+  "regions": [],
+  "headline_result": "Still running.",
+  "agent_url": "https://cursor.com/agents/bc-9c15678c-06d8-5ac8-9d48-0e752fa429e7",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "planned (benchmarks)",
+  "agent": "bc-9c15678c-06d8-5ac8-9d48-0e752fa429e7",
+  "branch": "cursor/lsb-gc-dwarf-scout-29e7",
+  "summary": "Legacy DR10 LSB+GC dwarfs. DF2 missed, DF4 GC cut failed. 4 flags all contaminants.",
+  "objects": [
+   {
+    "name": "C1",
+    "ra_deg": 190.52125,
+    "dec_deg": 2.87663,
+    "note": "rejected"
+   },
+   {
+    "name": "C2",
+    "ra_deg": 190.73224,
+    "dec_deg": 2.52169,
+    "note": "rejected, MATLAS 1436"
+   },
+   {
+    "name": "C3",
+    "ra_deg": 190.8217,
+    "dec_deg": 2.54168,
+    "note": "rejected, star field"
+   },
+   {
+    "name": "C4",
+    "ra_deg": 54.93415,
+    "dec_deg": -18.50419,
+    "note": "rejected"
+   }
+  ]
+ },
+ {
+  "id": "AST-33",
+  "hunt": "self-lensing-bh-tess",
+  "short_title": "Self-lensing BHs predicted from Gaia binaries",
+  "verdict": "NULL",
+  "data": "Gaia DR4 + TESS",
+  "footprint_type": "allsky",
+  "points": [],
+  "regions": [],
+  "headline_result": "Still running.",
+  "agent_url": "https://cursor.com/agents/bc-af0a4dd8-3620-537c-a92e-1d8e3aab9ee5",
+  "source": "hunt description/parent summary; approximate",
+  "footprint_precision": "planned",
+  "agent": "bc-af0a4dd8-3620-537c-a92e-1d8e3aab9ee5",
+  "branch": "cursor/self-lensing-bh-tess-9ee5",
+  "summary": "Gaia DR4 wide binaries M2>=3, 15 TESS windows, 0 triggers. SLB6 recovered 292 vs 302 ppm.",
+  "objects": [
+   {
+    "name": "Gaia DR4 538528567517463680",
+    "note": "S85 predicted 4879 ppm pulse not seen, i=80.1"
+   },
+   {
+    "name": "Gaia DR4 2898663433685425024",
+    "note": "dwarf, predicted ~45000 ppm; conjunctions 2021-01-24, 2025-12-19 unobserved; next 2030-11-14"
+   }
+  ]
+ }
+]

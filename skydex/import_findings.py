@@ -223,8 +223,10 @@ def assert_safe_base_url(base_url: str, allow_remote: bool) -> None:
         raise SystemExit("Refusing base URL with an invalid host or port.") from None
     if parsed.username or parsed.password:
         raise SystemExit("Refusing base URL with credentials.")
-    if parsed.query or parsed.fragment:
+    if "?" in base_url or "#" in base_url:
         raise SystemExit("Refusing base URL with a query string or fragment.")
+    if parsed.netloc.endswith(":"):
+        raise SystemExit("Refusing base URL with an invalid port.")
     if port is not None and not 1 <= port <= 65535:
         raise SystemExit("Refusing base URL with an invalid port.")
     host = (parsed.hostname or "").lower()

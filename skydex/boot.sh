@@ -26,9 +26,18 @@ done
 
 host="${BASE_URL#*://}"
 host="${host%%/*}"
-host="${host%%:*}"
-host="${host#[}"
-host="${host%]}"
+# Bracketed IPv6 must be unwrapped before a port is stripped, or [::1]:5000
+# collapses to "[" and the loopback guard rejects a local URL.
+case "$host" in
+  \[*\]*)
+    host="${host#\[}"
+    host="${host%%\]*}"
+    ;;
+  *)
+    host="${host%%:*}"
+    ;;
+esac
+host="${host,,}"
 local_host=0
 case "$host" in
   127.0.0.1|localhost|::1) local_host=1 ;;

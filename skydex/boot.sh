@@ -24,20 +24,71 @@ for ((i = 0; i < ${#args[@]}; i++)); do
   esac
 done
 
-host="${BASE_URL#*://}"
-host="${host%%/*}"
-# Bracketed IPv6 must be unwrapped before a port is stripped, or [::1]:5000
-# collapses to "[" and the loopback guard rejects a local URL.
-case "$host" in
-  \[*\]*)
-    host="${host#\[}"
+refuse_url() {
+  echo "Refusing base URL ${BASE_URL}: $1"
+  exit 1
+}
+
+case "$BASE_URL" in
+  http://*|https://*) ;;
+  *) refuse_url "URL must start with http:// or https://." ;;
+esac
+
+# Parse only the authority. curl treats text before @ as userinfo and connects
+# to the host after it, so a local-looking prefix must not pass the guard.
+authority="${BASE_URL#*://}"
+authority="${authority%%/*}"
+authority="${authority%%\?*}"
+authority="${authority%%#*}"
+if [ -z "$authority" ]; then
+  refuse_url "missing host."
+fi
+case "$authority" in
+  *@*) refuse_url "userinfo is not allowed." ;;
+esac
+
+port=""
+case "$authority" in
+  \[*\])
+    host="${authority#\[}"
+    host="${host%\]}"
+    ;;
+  \[*\]:*)
+    host="${authority#\[}"
     host="${host%%\]*}"
+    port="${authority##*:}"
+    suffix="${authority#*\]}"
+    if [ "$suffix" != ":${port}" ]; then
+      refuse_url "invalid IPv6 host."
+    fi
+    ;;
+  \[*)
+    refuse_url "invalid IPv6 host."
+    ;;
+  *:*)
+    host="${authority%%:*}"
+    port="${authority##*:}"
+    case "$host" in
+      *:*) refuse_url "IPv6 hosts must be bracketed." ;;
+    esac
     ;;
   *)
-    host="${host%%:*}"
+    host="$authority"
     ;;
 esac
-host="${host,,}"
+if [ -z "$host" ]; then
+  refuse_url "missing host."
+fi
+case "$authority" in
+  *:) refuse_url "invalid port." ;;
+esac
+if [ -n "$port" ]; then
+  case "$port" in
+    *[!0-9]*) refuse_url "invalid port." ;;
+  esac
+fi
+# tr, not ${host,,}, so the guard also runs on Bash 3.2.
+host="$(printf '%s' "$host" | tr '[:upper:]' '[:lower:]')"
 local_host=0
 case "$host" in
   127.0.0.1|localhost|::1) local_host=1 ;;

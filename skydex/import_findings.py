@@ -216,10 +216,21 @@ def is_local_url(base_url: str) -> bool:
 
 
 def assert_safe_base_url(base_url: str, allow_remote: bool) -> None:
-    parsed = urlparse(base_url)
+    try:
+        parsed = urlparse(base_url)
+        port = parsed.port
+    except ValueError:
+        raise SystemExit("Refusing base URL with an invalid host or port.") from None
+    if parsed.username or parsed.password:
+        raise SystemExit("Refusing base URL with credentials.")
+    if parsed.query or parsed.fragment:
+        raise SystemExit("Refusing base URL with a query string or fragment.")
+    if port is not None and not 1 <= port <= 65535:
+        raise SystemExit("Refusing base URL with an invalid port.")
     host = (parsed.hostname or "").lower()
     if host in LOCAL_HOSTS:
         return
+    # The URL is safe to print only after credentials have been rejected.
     if not allow_remote:
         raise SystemExit(
             f"Refusing non-local base URL {base_url!r}. "

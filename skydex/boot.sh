@@ -25,7 +25,8 @@ for ((i = 0; i < ${#args[@]}; i++)); do
 done
 
 refuse_url() {
-  echo "Refusing base URL ${BASE_URL}: $1"
+  # Do not echo the URL. A rejected value may contain a password.
+  echo "Refusing base URL: $1"
   exit 1
 }
 
@@ -33,18 +34,23 @@ case "$BASE_URL" in
   http://*|https://*) ;;
   *) refuse_url "URL must start with http:// or https://." ;;
 esac
+case "$BASE_URL" in
+  *\?*|*\#*) refuse_url "query strings and fragments are not allowed." ;;
+esac
 
 # Parse only the authority. curl treats text before @ as userinfo and connects
 # to the host after it, so a local-looking prefix must not pass the guard.
 authority="${BASE_URL#*://}"
 authority="${authority%%/*}"
-authority="${authority%%\?*}"
-authority="${authority%%#*}"
 if [ -z "$authority" ]; then
   refuse_url "missing host."
 fi
 case "$authority" in
   *@*) refuse_url "userinfo is not allowed." ;;
+esac
+case "$authority" in
+  \[*) ;;
+  *:*:*) refuse_url "invalid host." ;;
 esac
 
 port=""
@@ -84,8 +90,11 @@ case "$authority" in
 esac
 if [ -n "$port" ]; then
   case "$port" in
-    *[!0-9]*) refuse_url "invalid port." ;;
+    *[!0-9]*|0*) refuse_url "invalid port." ;;
   esac
+  if [ "${#port}" -gt 5 ] || [ "$port" -gt 65535 ]; then
+    refuse_url "invalid port."
+  fi
 fi
 # tr, not ${host,,}, so the guard also runs on Bash 3.2.
 host="$(printf '%s' "$host" | tr '[:upper:]' '[:lower:]')"

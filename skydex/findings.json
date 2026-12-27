@@ -5615,5 +5615,219 @@
     "note": "dwarf, predicted ~45000 ppm; conjunctions 2021-01-24, 2025-12-19 unobserved; next 2030-11-14"
    }
   ]
+ },
+ {
+  "id": "X-gaia-dr4-binary-4036861996667701760-follow-up-gaia-epochs-tess-later-atlas",
+  "label": "Gaia DR4 binary 4036861996667701760 follow-up (Gaia epochs, TESS, later ATLAS)",
+  "date": "2026-12-23",
+  "hunt": "ellipsoidal-compact-companions",
+  "short_title": "Follow-up of the 59.65-day Gaia DR4 binary",
+  "verdict": "MARGINAL",
+  "data": "Gaia DR4 epoch photometry and epoch RVs, TESS QLP light curves; ATLAS forced photometry added 2026-12-26",
+  "headline_result": "The binary is real and unpublished, but the amplitude fits a stripped giant with a companion of about 1.35-1.6 solar masses, which an ordinary hidden star could explain. Does not clear the Skydex bar without a spectrum.",
+  "summary": "Follow-up of the AST-28 lead. Gaia G dips twice per orbit in step with the RV orbit; TESS shows no eclipse and no self-lensing pulse. ATLAS forced photometry on 26 Dec independently detects the ellipsoidal modulation at P/2 = 29.82 d, in phase with Gaia (permutation p < 0.0005), with no eclipse. Consistent with the stripped-giant reading; a high-resolution spectrum would settle it.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Gaia DR4 4036861996667701760",
+    "ra_deg": 268.1072518,
+    "dec_deg": -38.031303,
+    "coord_source": "ATLAS forced-photometry request quoted in chat (23 Dec); ATLAS file header gives 268.10725, -38.03130"
+   }
+  ],
+  "related_prior_search": "AST-28",
+  "files": [
+   "/workspace/skydex/dr4-binary-4036861996667701760/analysis_summary.json",
+   "/workspace/skydex/atlas-fp/analysis/results.md"
+  ]
+ },
+ {
+  "id": "X-orcus-group-triage-26-dec-morning",
+  "label": "Orcus group triage, 26 Dec morning",
+  "date": "2026-12-26",
+  "hunt": null,
+  "short_title": "First triage of Tom's Orcus groups",
+  "verdict": "TRIAGE",
+  "data": "Orcus (SkyPortal, UMN) sources saved since 5 Dec 2026 in Supernovae, TDE, Orphan Afterglows, Small telescope follow-up, Cataclysmic Variables and Sitewide",
+  "headline_result": "Standout AT 2026apax near IC 1613; other picks SN 2026apxg (precursor target, ~14 Mpc), AT 2026aodx (fast riser), AT 2026apru, SN 2026alof, AT 2026angv. Screening flags, not discoveries.",
+  "summary": "Read-only pull. Three cloud agents were then launched on AT 2026apax, SN 2026apxg and AT 2026aodx. Nothing commented, classified or submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026apax (ZTF26acolszy)",
+    "ra_deg": 16.2898847,
+    "dec_deg": 2.2320576,
+    "coord_source": "orcus/pull-2026-12-26/details/ZTF26acolszy.json"
+   },
+   {
+    "name": "SN 2026apxg",
+    "ra_deg": 183.450292,
+    "dec_deg": 24.267306,
+    "coord_source": "orcus/summary-2026-12-26.csv"
+   },
+   {
+    "name": "AT 2026aodx (ZTF26acnowgx)",
+    "ra_deg": 102.99444,
+    "dec_deg": 27.5779015,
+    "coord_source": "orcus/pull-2026-12-26/details/ZTF26acnowgx.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-26.md"
+  ]
+ },
+ {
+  "id": "X-at-2026apax-vetting-cloud-agent-and-atlas-forced-photometry",
+  "label": "AT 2026apax vetting (cloud agent) and ATLAS forced photometry",
+  "date": "2026-12-26",
+  "hunt": null,
+  "short_title": "AT 2026apax near IC 1613",
+  "verdict": "UNDETERMINED",
+  "data": "Public ZTF/ATLAS/TNS reports; ATLAS forced photometry MJD 57246-61399.8",
+  "headline_result": "Real fast-rising transient coincident (0.14 arcsec) with the carbon Mira [MWF2015] 1147. The ~9-year ATLAS baseline is flat with no earlier outburst; it peaked at o = 16.63 on 24 Dec and faded 0.49 mag in 0.76 d. Nova-like; symbiotic or rare dwarf-nova outburst not excluded without a spectrum.",
+  "summary": "Cloud agent on public data: undetermined between a nova in IC 1613 and a foreground dwarf nova. ATLAS forced photometry: flat baseline, no significant period (scrambled p = 0.95 c, 0.62 o), turnover after 25 Dec 01:34 UT. If in IC 1613 (mu = 24.3 assumed), peak M_o = -7.73. Tom posted an Orcus comment asking for a spectrum on 26 Dec; the ATel draft is held until a credentialed Orcus co-author approves it. As of 27 Dec 08:27 Paris: still fading (g 18.06), no reply, no spectrum.",
+  "agent_url": "https://cursor.com/agents/bc-df4b636e-57a7-58eb-993a-8f5f72e58443",
+  "branch": "cursor/vet-at-2026apax-8443",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026apax (ZTF26acolszy)",
+    "ra_deg": 16.2898847,
+    "dec_deg": 2.2320576,
+    "coord_source": "orcus/pull-2026-12-26/details/ZTF26acolszy.json; ATel draft"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/at2026apax/ATel_draft.md",
+   "/workspace/skydex/at2026apax/orcus_comment.md",
+   "/workspace/skydex/atlas-fp/analysis/results.md"
+  ]
+ },
+ {
+  "id": "X-sn-2026apxg-precursor-search-cloud-agent-and-atlas-forced-photometry",
+  "label": "SN 2026apxg precursor search (cloud agent) and ATLAS forced photometry",
+  "date": "2026-12-26",
+  "hunt": "episodic-mass-ejections-massive-stars",
+  "short_title": "Pre-explosion outbursts at SN 2026apxg",
+  "verdict": "DATA INSUFFICIENT",
+  "data": "Public ZTF difference images; ATLAS forced photometry MJD 57402-61398.55",
+  "headline_result": "No pre-explosion outburst found. Public ZTF data were too thin for a limit; ATLAS adds 113 nights in the year before discovery with nightly limits near M -10.7 to -11.1 and no precursor.",
+  "summary": "SN II in UGC 07236 at z = 0.003162 (~14 Mpc). Cloud agent: last usable public difference image MJD 61337.54, random-position controls 0 false alarms in 23, injected -13 mag outbursts recovered 0/8. ATLAS: baseline flat; only detection is a marginal 4.0-sigma o point on the discovery night (MJD 61398.549). No open Skydex hunt matched per the agent; nothing submitted.",
+  "agent_url": "https://cursor.com/agents/bc-abd76a35-c35d-5349-9534-ef1c7be7d924",
+  "branch": "cursor/sn2026apxg-precursor-d924",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "SN 2026apxg",
+    "ra_deg": 183.450292,
+    "dec_deg": 24.267306,
+    "coord_source": "orcus/summary-2026-12-26.csv"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/atlas-fp/analysis/results.md"
+  ]
+ },
+ {
+  "id": "X-at-2026aodx-vetting-cloud-agent-and-atlas-forced-photometry",
+  "label": "AT 2026aodx vetting (cloud agent) and ATLAS forced photometry",
+  "date": "2026-12-26",
+  "hunt": null,
+  "short_title": "AT 2026aodx fast riser",
+  "verdict": "LIKELY YOUNG SUPERNOVA",
+  "data": "Public ZTF/ATLAS/GOTO reports; ATLAS forced photometry",
+  "headline_result": "Most likely a young supernova caught on the rise in NSA 134382 (z = 0.040555), moderate confidence, still unclassified. ATLAS has nothing after 20 Dec, so peak and fade are unknown.",
+  "summary": "ZTF rose ~1.5 mag/day in g and r and stayed blue; last public point ATLAS o = 18.06 on MJD 61394.416, already M_g ~ -18.6. 2.49 arcsec from the host nucleus; no GRB or Einstein Probe transient consistent. Nothing submitted.",
+  "agent_url": "https://cursor.com/agents/bc-ffe9dc6c-c168-52b3-b231-0cdddc885900",
+  "branch": "cursor/vet-at-2026aodx-5900",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026aodx (ZTF26acnowgx)",
+    "ra_deg": 102.99444,
+    "dec_deg": 27.5779015,
+    "coord_source": "orcus/pull-2026-12-26/details/ZTF26acnowgx.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/atlas-fp/analysis/results.md"
+  ]
+ },
+ {
+  "id": "X-fresh-transient-triage-26-dec-afternoon-with-atlas-forced-photometry",
+  "label": "Fresh-transient triage, 26 Dec afternoon, with ATLAS forced photometry",
+  "date": "2026-12-26",
+  "hunt": null,
+  "short_title": "AT 2026aqkt and AT 2026aqko",
+  "verdict": "LIKELY DWARF NOVA (aqkt); UNRESOLVED (aqko)",
+  "data": "Orcus Sitewide saves, public TNS reports, Fink/Lasair LSST, ATLAS forced photometry",
+  "headline_result": "AT 2026aqkt: ATLAS precovery on 17 Dec, 9 days before the Rubin report, and an earlier outburst around 14 Mar 2022, so likely a dwarf nova superoutburst. AT 2026aqko: nothing in ATLAS, data stop in September; unresolved.",
+  "summary": "Inline analysis, no cloud agent. aqkt peaked near 17.3 on 18 Dec and faded to 18.45 on 26 Dec. The offer to share the precovery (Orcus or TNS comment) was not answered; nothing posted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026aqkt",
+    "ra_deg": 123.787542,
+    "dec_deg": -64.916861,
+    "coord_source": "orcus/pull-2026-12-26-pm/atlas_requests.csv"
+   },
+   {
+    "name": "AT 2026aqko",
+    "ra_deg": 199.371292,
+    "dec_deg": -51.720417,
+    "coord_source": "orcus/pull-2026-12-26-pm/atlas_requests.csv"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/pull-2026-12-26-pm/triage-2026-12-26-pm.md",
+   "/workspace/skydex/orcus/chased.csv"
+  ]
+ },
+ {
+  "id": "X-daily-orcus-triage-27-dec",
+  "label": "Daily Orcus triage, 27 Dec",
+  "date": "2026-12-27",
+  "hunt": null,
+  "short_title": "Daily Orcus triage",
+  "verdict": "TRIAGE",
+  "data": "Orcus sources saved or candidates started after 2026-12-26 07:00 UTC",
+  "headline_result": "Nothing cleared the bar; no cloud agent launched. Closest call AT 2026apsn, a jump to g 16.3 on a galaxy nucleus with a persistent ~16.8 mag source, likely nuclear variability.",
+  "summary": "New saves: 3 Supernovae, 3 TDE (one shared), 10 CV, 9 Orphan Afterglow candidates, 216 Sitewide. AT 2026apax still fading, no reply.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026apsn (ZTF24abchgxv)",
+    "ra_deg": 46.4508652,
+    "dec_deg": -0.1767263,
+    "coord_source": "orcus/pull-2026-12-27/details/ZTF24abchgxv.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-27.md"
+  ]
+ },
+ {
+  "id": "X-gaia-dr4-hunt-ellipsoidal-compact-companions-cloud-agent",
+  "label": "Gaia DR4 hunt ellipsoidal-compact-companions (cloud agent)",
+  "date": "2026-12-27",
+  "hunt": "ellipsoidal-compact-companions",
+  "short_title": "Dark companions from Gaia DR4 epoch photometry and epoch RVs",
+  "verdict": "RUNNING",
+  "data": "Gaia DR4 epoch photometry G/BP/RP, epoch RVs, NSS orbits; ATLAS forced photometry planned for the shortlist",
+  "headline_result": "Still running as of 27 Dec afternoon (Paris). No result yet.",
+  "summary": "Launched 27 Dec 07:12 Paris. Joint ellipsoidal test on DR4 epoch data, frozen cuts, null controls and injection recovery; shortlist to be checked with ATLAS forced photometry.",
+  "agent_url": "https://cursor.com/agents/bc-21bf089c-b65b-57d9-af21-4c731768b22e",
+  "branch": null,
+  "footprint_type": "allsky",
+  "points": [],
+  "files": []
  }
 ]

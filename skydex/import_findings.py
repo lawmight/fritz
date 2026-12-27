@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import fcntl
+import hashlib
 import json
 import os
 import re
@@ -150,13 +151,29 @@ def search_prefix(search_id: str) -> str:
     return search_id.replace("-", "")
 
 
-def stable_search_id(search: dict[str, Any], used: set[str] | None = None) -> str:
+def search_fingerprint(search: dict[str, Any]) -> str:
+    blob = "|".join(
+        str(search.get(key) or "")
+        for key in ("label", "date", "short_title", "headline_result", "summary")
+    )
+    return hashlib.sha1(blob.encode()).hexdigest()[:8]
+
+
+def stable_search_id(
+    search: dict[str, Any],
+    used: set[str] | None = None,
+    *,
+    colliding_slugs: set[str] | None = None,
+) -> str:
     existing = search.get("id")
     if existing:
         search_id = str(existing)
     else:
         label = str(search.get("label") or search.get("short_title") or "unnamed")
-        search_id = f"X-{slugify(label)}"
+        slug = slugify(label)
+        search_id = f"X-{slug}"
+        if colliding_slugs and slug in colliding_slugs:
+            search_id = f"{search_id}-{search_fingerprint(search)}"
     if used is None:
         return search_id
     candidate = search_id
@@ -171,16 +188,22 @@ def stable_search_id(search: dict[str, Any], used: set[str] | None = None) -> st
 def normalize_findings(findings: list[dict[str, Any]]) -> list[dict[str, Any]]:
     used: set[str] = set()
     normalized: list[dict[str, Any]] = []
+    slug_counts: dict[str, int] = {}
     for raw in findings:
         search = dict(raw)
         if search.get("id"):
             used.add(str(search["id"]))
+        else:
+            label = str(search.get("label") or search.get("short_title") or "unnamed")
+            slug = slugify(label)
+            slug_counts[slug] = slug_counts.get(slug, 0) + 1
         normalized.append(search)
+    colliding = {slug for slug, count in slug_counts.items() if count > 1}
     for search in normalized:
         if search.get("id"):
             search["id"] = str(search["id"])
             continue
-        search["id"] = stable_search_id(search, used)
+        search["id"] = stable_search_id(search, used, colliding_slugs=colliding)
     return normalized
 
 
@@ -215,7 +238,7 @@ def object_clause_verdict(search_verdict: str, item: dict[str, Any]) -> str | No
         match = re.search(r"\(([^)]+)\)\s*$", clause)
         token = (match.group(1) if match else "").strip().lower()
         label = re.sub(r"\s*\([^)]*\)\s*$", "", clause).strip()
-        if token and token in name:
+        if token and name.endswith(token):
             return map_verdict(label)
         if label and label.lower() in name:
             return map_verdict(label)
@@ -392,6 +415,8 @@ def object_verdict(search: dict[str, Any], item: dict[str, Any]) -> str:
         and int(counted.group(1)) == len(points)
     ):
         return "benchmark recovered"
+    if ";" in str(search.get("verdict") or ""):
+        return "NULL"
     return map_verdict(search.get("verdict"))
 
 
@@ -848,6 +873,19 @@ def list_group_sources(api: SkyPortal, group_id: int) -> list[dict[str, Any]]:
         page += 1
 
 
+def importer_owned_stale_source(source: dict[str, Any], keep_ids: set[str]) -> bool:
+    obj_id = str(source.get("id") or "")
+    if not obj_id or obj_id in keep_ids:
+        return False
+    if not re.match(r"^(AST\d+|X)-", obj_id):
+        return False
+    if obj_id.startswith("X-") and not str(source.get("origin") or "").startswith(
+        "skydex:"
+    ):
+        return False
+    return True
+
+
 def unsave_stale_sources(
     api: SkyPortal, group_ids: list[int], keep_ids: set[str]
 ) -> int:
@@ -856,9 +894,7 @@ def unsave_stale_sources(
     for group_id in group_ids:
         for source in list_group_sources(api, group_id):
             obj_id = str(source.get("id") or "")
-            if not obj_id or obj_id in keep_ids or obj_id in seen:
-                continue
-            if not re.match(r"^(AST\d+|X)-", obj_id):
+            if obj_id in seen or not importer_owned_stale_source(source, keep_ids):
                 continue
             seen.add(obj_id)
             for gid in group_ids:

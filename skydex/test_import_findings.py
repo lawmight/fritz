@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from import_findings import (  # noqa: E402
+    importer_owned_stale_source,
     map_verdict,
     normalize_findings,
     object_verdict,
@@ -31,18 +32,32 @@ def test_existing_ast_id_is_preserved():
 
 
 def test_normalize_findings_assigns_unique_ids():
-    findings = normalize_findings(
-        [
-            {"id": "AST-1", "label": "old"},
-            {"id": None, "label": "Daily Orcus triage, 27 Dec"},
-            {"id": None, "label": "Daily Orcus triage, 27 Dec"},
-        ]
+    first = {
+        "id": None,
+        "label": "Daily Orcus triage, 27 Dec",
+        "date": "2026-12-27",
+        "short_title": "morning",
+    }
+    second = {
+        "id": None,
+        "label": "Daily Orcus triage, 27 Dec",
+        "date": "2026-12-27",
+        "short_title": "evening",
+    }
+    findings = normalize_findings([{"id": "AST-1", "label": "old"}, first, second])
+    reversed_findings = normalize_findings(
+        [{"id": "AST-1", "label": "old"}, second, first]
     )
-    assert [item["id"] for item in findings] == [
-        "AST-1",
-        "X-daily-orcus-triage-27-dec",
-        "X-daily-orcus-triage-27-dec-2",
-    ]
+    ids = {item["short_title"]: item["id"] for item in findings if item.get("short_title")}
+    reversed_ids = {
+        item["short_title"]: item["id"]
+        for item in reversed_findings
+        if item.get("short_title")
+    }
+    assert ids == reversed_ids
+    assert ids["morning"] != ids["evening"]
+    assert ids["morning"].startswith("X-daily-orcus-triage-27-dec-")
+    assert ids["evening"].startswith("X-daily-orcus-triage-27-dec-")
 
 
 def test_original_four_verdicts_are_unchanged():
@@ -75,6 +90,14 @@ def test_mixed_object_verdicts_are_mapped_per_source():
     }
     assert object_verdict(search, {"name": "AT 2026aqkt"}) == "MARGINAL"
     assert object_verdict(search, {"name": "AT 2026aqko"}) == "NULL"
+    assert object_verdict(search, {"name": "AT 2026aqkz"}) == "NULL"
+    shorter = {
+        "verdict": "LIKELY DWARF NOVA (aqk); UNRESOLVED (aqko)",
+        "headline_result": "",
+        "summary": "",
+        "points": [],
+    }
+    assert object_verdict(shorter, {"name": "AT 2026aqko"}) == "NULL"
 
 
 def test_ast_source_ids_keep_compact_prefix():
@@ -83,3 +106,15 @@ def test_ast_source_ids_keep_compact_prefix():
     assert unique_obj_id("X-daily-orcus-triage-27-dec", "AT 2026apsn", used) == (
         "X-daily-orcus-triage-27-dec-at-2026apsn"
     )
+
+
+def test_stale_cleanup_requires_skydex_origin_for_x_sources():
+    keep: set[str] = set()
+    assert importer_owned_stale_source(
+        {"id": "X-external", "origin": "manual"}, keep
+    ) is False
+    assert importer_owned_stale_source(
+        {"id": "X-daily-orcus-triage-27-dec-at-2026apsn", "origin": "skydex:X-daily"},
+        keep,
+    ) is True
+    assert importer_owned_stale_source({"id": "AST33-gaia-dr4-1"}, keep) is True

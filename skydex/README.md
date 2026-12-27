@@ -9,12 +9,13 @@ them.
 
 ## Work since 23 Dec
 
-`findings.json` now also holds the follow-up recorded after 23 Dec 2026: the
+`findings.json` now also holds the follow-up recorded on and after 23 Dec 2026: the
 Gaia DR4 binary AST-28 follow-up, Orcus/ATLAS triage of fresh transients
 (including AT 2026apax), and the Gaia DR4 hunt that was still running on 27 Dec.
 Those later entries keep a human `label`. When `id` is null, the importer
-assigns a stable id `X-<label-slug>`. Searches with no hunt stay in the parent
-`Skydex` group only.
+assigns a stable id `X-<label-slug>`. If two null-id labels share a slug, each
+id also includes a short content fingerprint so the assignment does not depend
+on list order. Searches with no hunt stay in the parent `Skydex` group only.
 
 ## What gets loaded
 

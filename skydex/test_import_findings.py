@@ -151,8 +151,8 @@ def test_atlas_shortlist_mixed_verdict_stays_null_for_each_source():
 
 
 def test_logbook_records_27_28_dec_batch_and_finished_gaia_hunt():
-    findings = json.loads(
-        (Path(__file__).resolve().parent / "findings.json").read_text()
+    findings = normalize_findings(
+        json.loads((Path(__file__).resolve().parent / "findings.json").read_text())
     )
     by_id = {item["id"]: item for item in findings}
     ids = [item["id"] for item in findings]

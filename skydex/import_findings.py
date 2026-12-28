@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import fcntl
+import hashlib
 import json
 import os
 import re
@@ -29,6 +30,24 @@ TAG_FOR_VERDICT = {
     "MARGINAL": "SkydexMARGINAL",
     "rejected": "SkydexRejected",
     "benchmark recovered": "SkydexBenchmarkRecovered",
+}
+# SkyPortal rejects taxonomy hierarchy edits, so later verdict strings map
+# onto the original four classes. Original wording stays on comments.
+VERDICT_ALIASES = {
+    "null": "NULL",
+    "marginal": "MARGINAL",
+    "rejected": "rejected",
+    "benchmark recovered": "benchmark recovered",
+    "triage": "NULL",
+    "undetermined": "MARGINAL",
+    "data insufficient": "NULL",
+    "likely young supernova": "MARGINAL",
+    "likely dwarf nova": "MARGINAL",
+    "unresolved": "NULL",
+    "running": "NULL",
+    "pending": "NULL",
+    "classified": "MARGINAL",
+    "identified": "MARGINAL",
 }
 DEFAULT_FINDINGS = Path(__file__).resolve().parent / "findings.json"
 LOCAL_HOSTS = {"127.0.0.1", "localhost", "::1"}
@@ -130,6 +149,100 @@ def slugify(value: str) -> str:
 
 def search_prefix(search_id: str) -> str:
     return search_id.replace("-", "")
+
+
+def search_fingerprint(search: dict[str, Any]) -> str:
+    blob = "|".join(
+        str(search.get(key) or "")
+        for key in ("label", "date", "short_title", "headline_result", "summary")
+    )
+    return hashlib.sha1(blob.encode()).hexdigest()[:8]
+
+
+def stable_search_id(
+    search: dict[str, Any],
+    used: set[str] | None = None,
+    *,
+    colliding_slugs: set[str] | None = None,
+) -> str:
+    existing = search.get("id")
+    if existing:
+        search_id = str(existing)
+    else:
+        label = str(search.get("label") or search.get("short_title") or "unnamed")
+        slug = slugify(label)
+        search_id = f"X-{slug}"
+        if colliding_slugs and slug in colliding_slugs:
+            search_id = f"{search_id}-{search_fingerprint(search)}"
+    if used is None:
+        return search_id
+    candidate = search_id
+    n = 2
+    while candidate in used:
+        candidate = f"{search_id}-{n}"
+        n += 1
+    used.add(candidate)
+    return candidate
+
+
+def normalize_findings(findings: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    used: set[str] = set()
+    normalized: list[dict[str, Any]] = []
+    slug_counts: dict[str, int] = {}
+    for raw in findings:
+        search = dict(raw)
+        if search.get("id"):
+            used.add(str(search["id"]))
+        else:
+            label = str(search.get("label") or search.get("short_title") or "unnamed")
+            slug = slugify(label)
+            slug_counts[slug] = slug_counts.get(slug, 0) + 1
+        normalized.append(search)
+    colliding = {slug for slug, count in slug_counts.items() if count > 1}
+    for search in normalized:
+        if search.get("id"):
+            search["id"] = str(search["id"])
+            continue
+        search["id"] = stable_search_id(search, used, colliding_slugs=colliding)
+    return normalized
+
+
+def map_verdict(verdict: Any) -> str:
+    raw = str(verdict or "NULL").strip()
+    if raw in VERDICTS:
+        return raw
+    mapped = VERDICT_ALIASES.get(raw.lower())
+    if mapped:
+        return mapped
+    clauses = [part.strip() for part in raw.split(";") if part.strip()]
+    if len(clauses) > 1:
+        mapped_clauses = [
+            map_verdict(re.sub(r"\s*\([^)]*\)\s*$", "", clause)) for clause in clauses
+        ]
+        if "rejected" in mapped_clauses:
+            return "rejected"
+        if "benchmark recovered" in mapped_clauses:
+            return "benchmark recovered"
+        if "MARGINAL" in mapped_clauses:
+            return "MARGINAL"
+        return "NULL"
+    return "NULL"
+
+
+def object_clause_verdict(search_verdict: str, item: dict[str, Any]) -> str | None:
+    name = str(item.get("name") or "").strip().lower()
+    if not name or ";" not in search_verdict:
+        return None
+    for clause in search_verdict.split(";"):
+        clause = clause.strip()
+        match = re.search(r"\(([^)]+)\)\s*$", clause)
+        token = (match.group(1) if match else "").strip().lower()
+        label = re.sub(r"\s*\([^)]*\)\s*$", "", clause).strip()
+        if token and name.endswith(token):
+            return map_verdict(label)
+        if label and label.lower() in name:
+            return map_verdict(label)
+    return None
 
 
 def hunt_group_name(hunt: str) -> str:
@@ -276,6 +389,9 @@ def object_verdict(search: dict[str, Any], item: dict[str, Any]) -> str:
         return "rejected"
     if "recovered" in note:
         return "benchmark recovered"
+    clause = object_clause_verdict(str(search.get("verdict") or ""), item)
+    if clause:
+        return clause
     name = str(item.get("name") or "").strip()
     blob = f"{search.get('headline_result') or ''} {search.get('summary') or ''}"
     for sentence in re.split(r"[.;]", blob):
@@ -284,7 +400,7 @@ def object_verdict(search: dict[str, Any], item: dict[str, Any]) -> str:
             continue
         if any(word in sentence_l for word in ("false positive", "false trigger", "died", "rejected")):
             return "rejected"
-        if "recover" in sentence_l or re.search(r"\bseen\b", sentence_l):
+        if re.search(r"\brecover", sentence_l) or re.search(r"\bseen\b", sentence_l):
             return "benchmark recovered"
     points = [
         p
@@ -299,8 +415,9 @@ def object_verdict(search: dict[str, Any], item: dict[str, Any]) -> str:
         and int(counted.group(1)) == len(points)
     ):
         return "benchmark recovered"
-    verdict = str(search.get("verdict") or "NULL")
-    return verdict if verdict in VERDICTS else "NULL"
+    if ";" in str(search.get("verdict") or ""):
+        return "NULL"
+    return map_verdict(search.get("verdict"))
 
 
 def collect_coord_items(search: dict[str, Any]) -> list[dict[str, Any]]:
@@ -371,11 +488,17 @@ def comment_text(
     lines = [
         marker,
         f"Search: {search['id']} {search.get('short_title') or ''}".strip(),
-        f"Hunt: {search.get('hunt')}",
+        f"Hunt: {search.get('hunt') or 'n/a'}",
         f"Verdict: {search.get('verdict')}",
         f"Result: {one_line_result(search)}",
         f"Data: {search.get('data') or 'n/a'}",
     ]
+    if search.get("label"):
+        lines.insert(2, f"Label: {search['label']}")
+    if search.get("date"):
+        lines.insert(3 if search.get("label") else 2, f"Date: {search['date']}")
+    if search.get("related_prior_search"):
+        lines.append(f"Related search: {search['related_prior_search']}")
     link = agent_link(search)
     if link:
         lines.append(f"Agent: {link}")
@@ -675,7 +798,8 @@ def reconcile_verdict_tags(
 
 
 def unique_obj_id(search_id: str, name: str, used: set[str]) -> str:
-    base = f"{search_prefix(search_id)}-{slugify(name)}"
+    prefix = search_prefix(search_id) if search_id.startswith("AST-") else search_id
+    base = f"{prefix}-{slugify(name)}"
     candidate = base
     n = 2
     while candidate in used:
@@ -688,7 +812,7 @@ def unique_obj_id(search_id: str, name: str, used: set[str]) -> str:
 def parent_description(searches: list[dict[str, Any]], unlocated: dict[str, list[str]]) -> str:
     lines = [
         "Skydex research logbook. Sources are rebuilt from skydex/findings.json.",
-        f"{len(searches)} searches (AST-1 through AST-33).",
+        f"{len(searches)} searches (AST-1 through AST-33, plus later follow-up).",
         "",
         "Searches or objects without sky coordinates:",
     ]
@@ -749,6 +873,19 @@ def list_group_sources(api: SkyPortal, group_id: int) -> list[dict[str, Any]]:
         page += 1
 
 
+def importer_owned_stale_source(source: dict[str, Any], keep_ids: set[str]) -> bool:
+    obj_id = str(source.get("id") or "")
+    if not obj_id or obj_id in keep_ids:
+        return False
+    if not re.match(r"^(AST\d+|X)-", obj_id):
+        return False
+    if obj_id.startswith("X-") and not str(source.get("origin") or "").startswith(
+        "skydex:"
+    ):
+        return False
+    return True
+
+
 def unsave_stale_sources(
     api: SkyPortal, group_ids: list[int], keep_ids: set[str]
 ) -> int:
@@ -757,9 +894,7 @@ def unsave_stale_sources(
     for group_id in group_ids:
         for source in list_group_sources(api, group_id):
             obj_id = str(source.get("id") or "")
-            if not obj_id or obj_id in keep_ids or obj_id in seen:
-                continue
-            if not re.match(r"^AST\d+-", obj_id):
+            if obj_id in seen or not importer_owned_stale_source(source, keep_ids):
                 continue
             seen.add(obj_id)
             for gid in group_ids:
@@ -816,8 +951,10 @@ def import_findings(
     used_ids: set[str] = set()
     jobs: list[dict[str, Any]] = []
     for search in findings:
-        hunt = str(search.get("hunt") or "unknown")
-        group_ids = [parent_id, hunt_ids[hunt]]
+        hunt = search.get("hunt")
+        group_ids = [parent_id]
+        if hunt:
+            group_ids.append(hunt_ids[str(hunt)])
         extra = unlocated.get(search["id"]) or []
         items = collect_coord_items(search)
         for item in items:
@@ -941,6 +1078,7 @@ def main(argv: list[str] | None = None) -> int:
     findings = json.loads(Path(args.findings).read_text())
     if not isinstance(findings, list):
         raise SystemExit("findings.json must be a list of searches")
+    findings = normalize_findings(findings)
     lock_path = Path("/tmp/skydex-import.lock")
     with lock_path.open("w") as lock_file:
         fcntl.flock(lock_file.fileno(), fcntl.LOCK_EX)

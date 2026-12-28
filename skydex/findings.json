@@ -5820,14 +5820,255 @@
   "date": "2026-12-27",
   "hunt": "ellipsoidal-compact-companions",
   "short_title": "Dark companions from Gaia DR4 epoch photometry and epoch RVs",
-  "verdict": "RUNNING",
-  "data": "Gaia DR4 epoch photometry G/BP/RP, epoch RVs, NSS orbits; ATLAS forced photometry planned for the shortlist",
-  "headline_result": "Still running as of 27 Dec afternoon (Paris). No result yet.",
-  "summary": "Launched 27 Dec 07:12 Paris. Joint ellipsoidal test on DR4 epoch data, frozen cuts, null controls and injection recovery; shortlist to be checked with ATLAS forced photometry.",
+  "verdict": "NULL",
+  "data": "Gaia DR4 NSS SB1 and AstroSpectroSB1 orbits, DR4 epoch photometry; ZTF DR24 epochs where available",
+  "headline_result": "Null. The frozen rule did not clear a candidate list. 10 provisional shortlist targets were kept for an ATLAS forced-photometry check; where ZTF DR24 epochs exist, the fold on the NSS period is flat.",
+  "summary": "Reported 27 Dec evening (Paris). The parent NSS query returned 67,355 SB1 and AstroSpectroSB1 orbits; the 2,000 with the largest mass functions were tested and 643 passed the photometric gate. Shuffled epochs hit 0 of 180, random periods 1 of 180, matched field stars 0 of 148 (two short of the frozen minimum of 150). Gaia BH4 was recovered; 20 mmag injection recovery was 45 of 80. After removing prior Skydex IDs, the DR4 dormant-BH table and BH4, 439 numerical survivors remained, and the shortlist kept 10 provisional targets. SIMBAD was unreachable, so the known-object veto is incomplete. Nothing was submitted to Skydex.",
   "agent_url": "https://cursor.com/agents/bc-21bf089c-b65b-57d9-af21-4c731768b22e",
+  "branch": "cursor/ellipsoidal-dr4-epoch-hunt-b22e",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Gaia DR4 5594541008687434112",
+    "ra_deg": 119.234316,
+    "dec_deg": -32.065958,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2935020056974805760",
+    "ra_deg": 107.36579,
+    "dec_deg": -17.031539,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2211595007085527552",
+    "ra_deg": 341.097325,
+    "dec_deg": 64.924716,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 4311761928142146432",
+    "ra_deg": 283.872289,
+    "dec_deg": 10.491674,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 5647452707967716096",
+    "ra_deg": 129.171116,
+    "dec_deg": -25.408763,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 508677101706591872",
+    "ra_deg": 30.408438,
+    "dec_deg": 62.028056,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2932622159553354624",
+    "ra_deg": 105.692351,
+    "dec_deg": -19.670161,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 4273834755542984448",
+    "ra_deg": 278.602558,
+    "dec_deg": 1.814753,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 3125117852110199040",
+    "ra_deg": 96.697886,
+    "dec_deg": 3.462282,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 5712824206161491712",
+    "ra_deg": 120.879116,
+    "dec_deg": -21.771424,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   }
+  ],
+  "files": []
+ },
+ {
+  "id": "X-daily-orcus-triage-27-dec-evening-addendum",
+  "label": "Daily Orcus triage, 27 Dec evening addendum",
+  "date": "2026-12-27",
+  "hunt": null,
+  "short_title": "Late check of ZTF26acpabrx",
+  "verdict": "TRIAGE",
+  "data": "Orcus alert mail and Orcus/ALeRCE photometry for ZTF26acpabrx",
+  "headline_result": "ZTF26acpabrx (later AT 2026arxx) was skipped: low-confidence automatic IIn label (0.36), faint and slow (g about 19.6, i 18.8, 15 d span). No agent launched.",
+  "summary": "Addendum written at 17:07 Paris on 27 Dec, after the 27 Dec triage entry was recorded. Nothing commented, classified or submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "ZTF26acpabrx (AT 2026arxx)",
+    "ra_deg": 134.9112102,
+    "dec_deg": -19.373595,
+    "coord_source": "orcus/pull-2026-12-28/details/ZTF26acpabrx.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-27.md"
+  ]
+ },
+ {
+  "id": "X-atlas-forced-photometry-of-the-10-gaia-dr4-ellipsoidal-shortlist-candidates",
+  "label": "ATLAS forced photometry of the 10 Gaia DR4 ellipsoidal shortlist candidates",
+  "date": "2026-12-28",
+  "hunt": "ellipsoidal-compact-companions",
+  "short_title": "ATLAS check of the Gaia DR4 ellipsoidal shortlist",
+  "verdict": "MIXED; hunt remains NULL",
+  "data": "ATLAS forced photometry, about MJD 57230-61401, c and o bands, for 10 shortlist targets",
+  "headline_result": "The priority target 5594541008687434112 is not confirmed: no double wave in ATLAS, c-band 95% upper limit about 3 mmag against the ~15 mmag Gaia double wave. Four other targets show a stable double wave at P/2 in phase with t0 (4273834755542984448, the clearest; 3125117852110199040; 2211595007085527552; 4311761928142146432). That shows a tidally distorted star in a binary, not a compact companion. Three targets are null, two marginal or unstable, and one likely but not clean.",
+  "summary": "Finished about 00:15 Paris on 28 Dec. Per-target verdicts: 5594541008687434112 NULL; 4273834755542984448 DETECTED; 3125117852110199040 DETECTED; 2211595007085527552 DETECTED; 4311761928142146432 DETECTED in c (minima about 8 d from t0; VSX semi-regular ASASSN-V J185529.98+102923.2 with P 60 d lies 11.6 arcsec away, so blending should be checked); 5647452707967716096 LIKELY, not clean (periodogram peak at P, large P term); 2935020056974805760 MARGINAL (only o significant); 508677101706591872 MARGINAL/UNSTABLE (signal only in the second half); 2932622159553354624 NULL; 5712824206161491712 NULL. The mmag scale is approximate. SIMBAD veto still incomplete. Next check for the four detections would compare wave amplitude with the orbital mass function. Nothing submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Gaia DR4 5594541008687434112",
+    "ra_deg": 119.234316,
+    "dec_deg": -32.065958,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2935020056974805760",
+    "ra_deg": 107.36579,
+    "dec_deg": -17.031539,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2211595007085527552",
+    "ra_deg": 341.097325,
+    "dec_deg": 64.924716,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 4311761928142146432",
+    "ra_deg": 283.872289,
+    "dec_deg": 10.491674,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 5647452707967716096",
+    "ra_deg": 129.171116,
+    "dec_deg": -25.408763,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 508677101706591872",
+    "ra_deg": 30.408438,
+    "dec_deg": 62.028056,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2932622159553354624",
+    "ra_deg": 105.692351,
+    "dec_deg": -19.670161,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 4273834755542984448",
+    "ra_deg": 278.602558,
+    "dec_deg": 1.814753,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 3125117852110199040",
+    "ra_deg": 96.697886,
+    "dec_deg": 3.462282,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 5712824206161491712",
+    "ra_deg": 120.879116,
+    "dec_deg": -21.771424,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/atlas-fp/gaia-dr4-shortlist/REPORT.md",
+   "/workspace/skydex/atlas-fp/gaia-dr4-shortlist/results.json"
+  ]
+ },
+ {
+  "id": "X-ztf26acpcwkz-vetting-cloud-agent-young-nuclear-tde-candidate",
+  "label": "ZTF26acpcwkz vetting (cloud agent), young nuclear TDE candidate",
+  "date": "2026-12-28",
+  "hunt": null,
+  "short_title": "ZTF26acpcwkz nuclear brightening",
+  "verdict": "UNDETERMINED",
+  "data": "Public ALeRCE and Lasair alerts, DESI DR1 host spectrum, WISE/NEOWISE, X-ray and radio catalogues, Legacy cutout",
+  "headline_result": "Unclear nuclear brightening, weaker than the alert suggested. Host is a DESI galaxy at z = 0.0463, so the event is about M -16.7, faint for a TDE. Only two detections, both on 28 Dec (g 20.19, r 20.15), each slightly fainter than its own 5-sigma limit; the earlier epoch is a non-detection, so the reported ~0.6 mag/day rise is unverified.",
+  "summary": "Chased from the Orcus TDE group on 28 Dec (FLEET TDE 0.74, AppleCiDEr 0.94; 0.44 arcsec from the nucleus). Agent's rough odds, a judgment not a posterior: nuclear supernova 36%, early TDE 34%, artifact 20%, AGN flare 10%. No past AGN signs in the DESI spectrum, WISE colour, X-ray or radio catalogues. ATLAS forced photometry skipped because ~20.2 mag is below ATLAS reach. A spectrum would settle it. TNS returned HTTP 403, so a TNS name is not ruled out. Two detections on one night do not meet the Skydex bar; nothing submitted.",
+  "agent_url": "https://cursor.com/agents/bc-6f7b7b20-c5dc-5755-91da-44892c50bb4c",
+  "branch": "cursor/ztf26acpcwkz-tde-vet-bb4c",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "ZTF26acpcwkz",
+    "ra_deg": 35.4319215,
+    "dec_deg": 8.7166585,
+    "coord_source": "orcus/pull-2026-12-28/tde/ZTF26acpcwkz.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/chased.csv"
+  ]
+ },
+ {
+  "id": "X-daily-orcus-triage-28-dec",
+  "label": "Daily Orcus triage, 28 Dec",
+  "date": "2026-12-28",
+  "hunt": null,
+  "short_title": "Daily Orcus triage",
+  "verdict": "TRIAGE",
+  "data": "Orcus sources saved or candidates started after 2026-12-27 06:00 UTC, excluding objects in earlier pulls",
+  "headline_result": "Nothing cleared the bar; no cloud agent launched. Closest call AT 2026aqwb (ZTF26acookkt), rising about 0.56 mag/day in i over 3 days to i 17.79, but the ALeRCE stamp classifier prefers bogus (0.82).",
+  "summary": "New saves not in prior pulls: 11 Supernovae, 4 TDE, 29 CV, 1374 Sitewide; 15 new unsaved Orphan Afterglow candidates. Other skips: SN 2026aqhy (classified Ia, ~57 Mpc), AT 2026argz (stamp bogus 0.74), ZTF26acozjgw (inconsistent photometry), ZTF26acoywvf (stamp asteroid 1.0), AT 2026aqut (classified CV), MASTER long variables. AT 2026apax still fading: ZTF r = 17.11 on MJD 61402.150, peak r 16.42 on MJD 61398.09; no reply, spectrum or classification. Read-only; nothing commented, classified or submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026aqwb (ZTF26acookkt)",
+    "ra_deg": 100.5421895,
+    "dec_deg": -17.9318605,
+    "coord_source": "orcus/pull-2026-12-28/details/ZTF26acookkt.json"
+   },
+   {
+    "name": "AT 2026apax (ZTF26acolszy)",
+    "ra_deg": 16.2898847,
+    "dec_deg": 2.2320576,
+    "coord_source": "orcus/pull-2026-12-28/details/ZTF26acolszy.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-28.md",
+   "/workspace/skydex/orcus/summary-2026-12-28.csv"
+  ]
+ },
+ {
+  "id": "X-alert-stream-triage-27-28-dec",
+  "label": "Alert-stream triage, 27-28 Dec",
+  "date": "2026-12-28",
+  "hunt": null,
+  "short_title": "Live alert stream and GCN alert triage",
+  "verdict": "TRIAGE",
+  "data": "Stream listener (Lasair, ALeRCE, GCN) and Orcus GCN alert mail",
+  "headline_result": "No alert was worth chasing. ZTF26acoscng: only 2 detections on one night near 20.3, with shallower earlier limits, so youth and rise are not shown. Fermi GBM bn261228011: final error 4.61 deg, too coarse for a counterpart search. Fermi GBM trigger of 28 Dec 13:50 UTC (GRB261228A): coarse localization, near the Sun. Einstein Probe EP261227: GCN 46607 describes a stellar flare.",
+  "summary": "Einstein Probe alert of 27 Dec 20:16 UTC (RA 104.586, Dec +45.048, 3 arcmin error, SNR 7.4) was judged weak, with no circular or refined position. Lasair young-SN alerts ZTF26acpblbl, ZTF26acpblag, ZTF26acpabak and ZTF26acozyxe (AT 2026argz) were passed on by the listener; no separate chase was recorded, and AT 2026argz was skipped in the 28 Dec Orcus triage. No cloud agent launched; nothing submitted.",
+  "agent_url": null,
   "branch": null,
   "footprint_type": "allsky",
   "points": [],
-  "files": []
+  "files": [
+   "/workspace/skydex/stream-listener/logs/listener.log"
+  ]
  }
 ]

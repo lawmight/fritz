@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -48,7 +49,9 @@ def test_normalize_findings_assigns_unique_ids():
     reversed_findings = normalize_findings(
         [{"id": "AST-1", "label": "old"}, second, first]
     )
-    ids = {item["short_title"]: item["id"] for item in findings if item.get("short_title")}
+    ids = {
+        item["short_title"]: item["id"] for item in findings if item.get("short_title")
+    }
     reversed_ids = {
         item["short_title"]: item["id"]
         for item in reversed_findings
@@ -74,6 +77,7 @@ def test_new_verdicts_map_onto_existing_four():
     assert map_verdict("pending") == "NULL"
     assert map_verdict("classified") == "MARGINAL"
     assert map_verdict("identified") == "MARGINAL"
+    assert map_verdict("MIXED; hunt remains NULL") == "NULL"
 
 
 def test_mixed_object_verdicts_are_mapped_per_source():
@@ -110,11 +114,68 @@ def test_ast_source_ids_keep_compact_prefix():
 
 def test_stale_cleanup_requires_skydex_origin_for_x_sources():
     keep: set[str] = set()
-    assert importer_owned_stale_source(
-        {"id": "X-external", "origin": "manual"}, keep
-    ) is False
-    assert importer_owned_stale_source(
-        {"id": "X-daily-orcus-triage-27-dec-at-2026apsn", "origin": "skydex:X-daily"},
-        keep,
-    ) is True
+    assert (
+        importer_owned_stale_source({"id": "X-external", "origin": "manual"}, keep)
+        is False
+    )
+    assert (
+        importer_owned_stale_source(
+            {
+                "id": "X-daily-orcus-triage-27-dec-at-2026apsn",
+                "origin": "skydex:X-daily",
+            },
+            keep,
+        )
+        is True
+    )
     assert importer_owned_stale_source({"id": "AST33-gaia-dr4-1"}, keep) is True
+
+
+def test_atlas_shortlist_mixed_verdict_stays_null_for_each_source():
+    search = {
+        "verdict": "MIXED; hunt remains NULL",
+        "headline_result": (
+            "Four other targets show a stable double wave at P/2 in phase with "
+            "t0 (4273834755542984448, the clearest). That shows a tidally "
+            "distorted star in a binary, not a compact companion."
+        ),
+        "summary": (
+            "Per-target verdicts: 4273834755542984448 DETECTED; "
+            "2935020056974805760 MARGINAL (only o significant)."
+        ),
+        "points": [],
+    }
+    assert object_verdict(search, {"name": "Gaia DR4 4273834755542984448"}) == "NULL"
+    assert object_verdict(search, {"name": "Gaia DR4 2935020056974805760"}) == "NULL"
+    assert object_verdict(search, {"name": "Gaia DR4 5594541008687434112"}) == "NULL"
+
+
+def test_logbook_records_27_28_dec_batch_and_finished_gaia_hunt():
+    findings = json.loads(
+        (Path(__file__).resolve().parent / "findings.json").read_text()
+    )
+    by_id = {item["id"]: item for item in findings}
+    ids = [item["id"] for item in findings]
+    assert len(ids) == len(set(ids))
+    assert all("replaces_running_entry" not in item for item in findings)
+
+    hunt = by_id["X-gaia-dr4-hunt-ellipsoidal-compact-companions-cloud-agent"]
+    assert hunt["verdict"] == "NULL"
+    assert hunt["label"] == "Gaia DR4 hunt ellipsoidal-compact-companions (cloud agent)"
+    assert "No result yet" not in (hunt.get("headline_result") or "")
+    assert len(hunt.get("points") or []) == 10
+
+    expected = {
+        "X-daily-orcus-triage-27-dec-evening-addendum": "TRIAGE",
+        "X-atlas-forced-photometry-of-the-10-gaia-dr4-ellipsoidal-shortlist-candidates": (
+            "MIXED; hunt remains NULL"
+        ),
+        "X-ztf26acpcwkz-vetting-cloud-agent-young-nuclear-tde-candidate": "UNDETERMINED",
+        "X-daily-orcus-triage-28-dec": "TRIAGE",
+        "X-alert-stream-triage-27-28-dec": "TRIAGE",
+    }
+    for search_id, verdict in expected.items():
+        assert by_id[search_id]["verdict"] == verdict
+        assert stable_search_id({"id": None, "label": by_id[search_id]["label"]}) == (
+            search_id
+        )

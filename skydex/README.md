@@ -11,11 +11,16 @@ them.
 
 `findings.json` now also holds the follow-up recorded on and after 23 Dec 2026: the
 Gaia DR4 binary AST-28 follow-up, Orcus/ATLAS triage of fresh transients
-(including AT 2026apax), and the Gaia DR4 hunt that was still running on 27 Dec.
-Those later entries keep a human `label`. When `id` is null, the importer
-assigns a stable id `X-<label-slug>`. If two null-id labels share a slug, each
-id also includes a short content fingerprint so the assignment does not depend
-on list order. Searches with no hunt stay in the parent `Skydex` group only.
+(including AT 2026apax), and later nightly batches. The 27-28 Dec 2026 batch
+records the 27 Dec evening Orcus addendum, the finished Gaia DR4
+ellipsoidal-compact-companions hunt (NULL), the ATLAS check of that hunt's
+shortlist, ZTF26acpcwkz vetting, the 28 Dec Orcus triage, and the 27-28 Dec
+alert-stream triage. The Gaia DR4 hunt keeps its original id and is stored as
+NULL rather than as a second running entry. Those later entries keep a human
+`label`. When `id` is null, the importer assigns a stable id `X-<label-slug>`.
+If two null-id labels share a slug, each id also includes a short content
+fingerprint so the assignment does not depend on list order. Searches with no
+hunt stay in the parent `Skydex` group only.
 
 ## What gets loaded
 
@@ -43,6 +48,7 @@ Verdict mapping used for classification and tags:
 | `TRIAGE`, `DATA INSUFFICIENT`, `UNRESOLVED`, `RUNNING`, `pending` | `NULL` |
 | `UNDETERMINED`, `LIKELY YOUNG SUPERNOVA`, `LIKELY DWARF NOVA`, `classified`, `identified` | `MARGINAL` |
 | Mixed strings such as `LIKELY DWARF NOVA (aqkt); UNRESOLVED (aqko)` | mapped per object from the parenthetical name token |
+| `MIXED; hunt remains NULL` | `NULL` |
 
 - Searches and named objects with no coordinates stay visible in the `Skydex`
   group description, the hunt-group description, and (when the search also has

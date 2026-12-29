@@ -73,6 +73,7 @@ def test_new_verdicts_map_onto_existing_four():
     assert map_verdict("UNDETERMINED") == "MARGINAL"
     assert map_verdict("DATA INSUFFICIENT") == "NULL"
     assert map_verdict("LIKELY YOUNG SUPERNOVA") == "MARGINAL"
+    assert map_verdict("LIKELY DWARF NOVA") == "MARGINAL"
     assert map_verdict("RUNNING") == "NULL"
     assert map_verdict("pending") == "NULL"
     assert map_verdict("classified") == "MARGINAL"
@@ -192,51 +193,55 @@ def test_logbook_records_28_29_dec_batch_with_null_ids():
         "AT 2026aqkt precovery and history check": (
             "X-at-2026aqkt-precovery-and-history-check",
             "LIKELY DWARF NOVA",
+            "MARGINAL",
         ),
         "Ellipsoidal amplitude versus Gaia DR4 mass function, four ATLAS double-wave SB1s": (
             "X-ellipsoidal-amplitude-versus-gaia-dr4-mass-function-four-atlas-double-wave-sb1s",
+            "NULL",
             "NULL",
         ),
         "EP-01709323773 counterpart search": (
             "X-ep-01709323773-counterpart-search",
             "NULL",
+            "NULL",
         ),
         "ZTF DR25 day-one pipeline stand-in test": (
             "X-ztf-dr25-day-one-pipeline-stand-in-test",
+            "NULL",
             "NULL",
         ),
         "LVK IR1 kilonova follow-up pipeline dry run": (
             "X-lvk-ir1-kilonova-follow-up-pipeline-dry-run",
             "NULL",
+            "NULL",
         ),
         "Roman Program 1400 XMM-LSS lead vetting": (
             "X-roman-program-1400-xmm-lss-lead-vetting",
+            "rejected",
             "rejected",
         ),
         "Daily Orcus triage, 29 Dec": (
             "X-daily-orcus-triage-29-dec",
             "TRIAGE",
+            "NULL",
         ),
         "AT 2026askj vetting (cloud agent), young fast riser": (
             "X-at-2026askj-vetting-cloud-agent-young-fast-riser",
             "UNDETERMINED",
+            "MARGINAL",
         ),
         "Alert-stream triage, 29 Dec": (
             "X-alert-stream-triage-29-dec",
             "TRIAGE",
+            "NULL",
         ),
     }
     raw_by_label = {item.get("label"): item for item in raw if item.get("label")}
-    for label, (search_id, verdict) in expected.items():
+    for label, (search_id, verdict, mapped) in expected.items():
         stored = raw_by_label[label]
         assert stored["id"] is None
         assert stored["verdict"] == verdict
         assert by_id[search_id]["label"] == label
         assert by_id[search_id]["verdict"] == verdict
         assert stable_search_id({"id": None, "label": label}) == search_id
-        assert map_verdict(verdict) in {
-            "NULL",
-            "MARGINAL",
-            "rejected",
-            "benchmark recovered",
-        }
+        assert map_verdict(verdict) == mapped

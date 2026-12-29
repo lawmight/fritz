@@ -15,12 +15,18 @@ Gaia DR4 binary AST-28 follow-up, Orcus/ATLAS triage of fresh transients
 records the 27 Dec evening Orcus addendum, the finished Gaia DR4
 ellipsoidal-compact-companions hunt (NULL), the ATLAS check of that hunt's
 shortlist, ZTF26acpcwkz vetting, the 28 Dec Orcus triage, and the 27-28 Dec
-alert-stream triage. The Gaia DR4 hunt keeps its original id and is stored as
-NULL rather than as a second running entry. Those later entries keep a human
-`label`. When `id` is null, the importer assigns a stable id `X-<label-slug>`.
-If two null-id labels share a slug, each id also includes a short content
-fingerprint so the assignment does not depend on list order. Searches with no
-hunt stay in the parent `Skydex` group only.
+alert-stream triage. The 28-29 Dec 2026 batch records the AT 2026aqkt
+precovery and history check, the mass-function check of four ellipsoidal SB1s
+(NULL), the EP-01709323773 counterpart search (NULL), the ZTF DR25 day-one
+pipeline stand-in test, the LVK IR1 kilonova pipeline dry run, Roman Program
+1400 XMM-LSS lead vetting (rejected), the 29 Dec Orcus triage, AT 2026askj
+vetting (UNDETERMINED), and the 29 Dec alert-stream triage. The Gaia DR4 hunt
+keeps its original id and is stored as NULL rather than as a second running
+entry. Those later entries keep a human `label`. When `id` is null, the
+importer assigns a stable id `X-<label-slug>`. If two null-id labels share a
+slug, each id also includes a short content fingerprint so the assignment does
+not depend on list order. Searches with no hunt stay in the parent `Skydex`
+group only.
 
 ## What gets loaded
 

@@ -6070,5 +6070,391 @@
   "files": [
    "/workspace/skydex/stream-listener/logs/listener.log"
   ]
+ },
+ {
+  "id": null,
+  "label": "AT 2026aqkt precovery and history check",
+  "date": "2026-12-28",
+  "hunt": null,
+  "short_title": "AT 2026aqkt recurrent dwarf nova",
+  "verdict": "LIKELY DWARF NOVA",
+  "data": "TNS reports and ePESSTO+ classification; ATLAS and ASAS-SN photometry; Rubin template; Gaia, SkyMapper, VHS, VSX and X-ray catalogues",
+  "headline_result": "Recurrent dwarf nova, already classified CV by ePESSTO+ on 28 Dec 2026. An earlier outburst, ATLAS22jcq, peaked near o = 18.08 on 14 Mar 2022. The 2026 outburst was precovered by ATLAS on 17 Dec, 9 days before the Rubin discovery. Not a first outburst, and not a new discovery.",
+  "summary": "Reported late on 28 Dec Paris (the note is titled 29 Dec). Coordinates RA 123.787542, Dec -64.916861. ePESSTO+ classified it CV on 28 Dec 2026 15:08 UT from an NTT/EFOSC2 spectrum: blue continuum with broad Balmer absorption. Outburst amplitudes are about 5.0 mag in 2022 and about 5.8 mag in 2026 against the quiescent Rubin z template of 23.08, approximate because the bands differ. Interval between peaks 1736 d, about 4.75 yr. ATLAS baseline of 613 nights outside the outbursts has no night above 3 sigma. ASAS-SN candidate nights are single-exposure spikes or flagged images and are not accepted. No Gaia source at the position, so no parallax. 1eRASS J081509.4-645452 is 8.7 arcsec away and only a possible match. Confidence about 95% that it is a recurrent dwarf nova. SU UMa or WZ Sge subtype is not confirmed; there is no superhump data. Nothing submitted or posted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026aqkt",
+    "ra_deg": 123.787542,
+    "dec_deg": -64.916861,
+    "coord_source": "at2026aqkt/REPORT.md"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/at2026aqkt/REPORT.md"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Ellipsoidal amplitude versus Gaia DR4 mass function, four ATLAS double-wave SB1s",
+  "date": "2026-12-28",
+  "hunt": "ellipsoidal-compact-companions",
+  "short_title": "Mass-function check of four ellipsoidal SB1s",
+  "verdict": "NULL",
+  "data": "Gaia DR4 NSS orbits, masses, epoch photometry, epoch RVs and XP spectra; ATLAS forced photometry; PS1 DR2",
+  "headline_result": "Null. None of the four stars needs a dark companion. The double waves are real and locked to half the Gaia SB1 period, but the amplitudes are smaller than an edge-on orbit at the mass-function minimum mass, which inclination below 90 deg can explain. A main-sequence companion is not ruled out.",
+  "summary": "Reported about 23:21 Paris on 28 Dec. Targets: 4273834755542984448, 3125117852110199040, 2211595007085527552 and 4311761928142146432. For three stars the amplitude-based minimum companion mass is below the mass-function minimum. 2211595007085527552 is consistent with i near 90 deg and M2 about 2.7-3.0 if the primary is about 3.5 solar masses, but a luminous companion of that mass would be only about 5% of the primary light. Inferred dark-companion masses, if dark, are roughly 2-4 solar masses and depend strongly on radius. SIMBAD was unavailable, so the known-object veto is incomplete. The hunt stays NULL. Nothing submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "Gaia DR4 4273834755542984448",
+    "ra_deg": 278.602558,
+    "dec_deg": 1.814753,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 3125117852110199040",
+    "ra_deg": 96.697886,
+    "dec_deg": 3.462282,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 2211595007085527552",
+    "ra_deg": 341.097325,
+    "dec_deg": 64.924716,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   },
+   {
+    "name": "Gaia DR4 4311761928142146432",
+    "ra_deg": 283.872289,
+    "dec_deg": 10.491674,
+    "coord_source": "atlas-fp/gaia-dr4-shortlist/targets.csv"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/ellipsoidal-mf-check/REPORT.md",
+   "/workspace/skydex/ellipsoidal-mf-check/summary.csv"
+  ]
+ },
+ {
+  "id": null,
+  "label": "EP-01709323773 counterpart search",
+  "date": "2026-12-28",
+  "hunt": null,
+  "short_title": "Einstein Probe EP 261227.844 counterpart",
+  "verdict": "NULL",
+  "data": "GCN circulars 46607, 46608, 46609, 46613 and 46618; Gaia DR3/DR4; PS1; ZTF; GLADE+; VSX; TNS; Orcus",
+  "headline_result": "Stellar flare from the M dwarf 2MASS J06582215+4502466, about 70 pc away, 16.9 arcsec from the WXT centre. Not an extragalactic transient. This agrees with the EP team and three follow-up groups. The 27-28 Dec alert-stream note had already recorded the GCN stellar-flare description; this is the independent check.",
+  "summary": "Reported about 23:35 Paris on 28 Dec. T0 2026-12-27 20:16:36 UT, WXT RA 104.586, Dec +45.048, error radius 0.0514 deg. Gaia DR4 parallax 14.368 mas. ZTF caught earlier flares of the same star in 2018, 2019 and 2021. A nearby M dwarf within 17 arcsec of a random circle centre occurs in about 0.2-0.3% of control circles. Galaxies in the circle are chance coincidences. No EP-FXT refinement. A GCN or TNS report is not worth it. ATLAS forced photometry was not queued. Nothing submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "2MASS J06582215+4502466 (EP-01709323773 counterpart)",
+    "ra_deg": 104.592167,
+    "dec_deg": 45.046264,
+    "coord_source": "ep-01709323773/REPORT.md, 06:58:22.12 +45:02:46.55"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/ep-01709323773/REPORT.md"
+  ]
+ },
+ {
+  "id": null,
+  "label": "ZTF DR25 day-one pipeline stand-in test",
+  "date": "2026-12-29",
+  "hunt": null,
+  "short_title": "ZTF DR25 day-one pipeline, DR23 versus DR24 stand-in",
+  "verdict": "NULL",
+  "data": "ZTF DR23 baseline and DR24 target light curves, field 724 CCD 08 and field 697 CCD 10; VSX",
+  "headline_result": "No excess over the null controls. The stand-in found no candidate, which is expected because DR24 is already public and mined. DR25 is not out yet; the pipeline is prepared for the 20 Jan 2027 release.",
+  "summary": "Reported about 00:38 Paris on 29 Dec. dip_first: 0 real versus 2 pseudo-window null. dip_recurrent: 902 real versus 889 pseudo, excess +1.5%, Poisson p = 0.34. State and variability flags likewise show no excess. The 902 recurrent-dip triggers are mostly faint scatter, and 15 match VSX. Three state triggers are not new-epoch discoveries. Benchmark: 8 of 9 eligible known VSX eclipsers with a faint new epoch were recovered. Injections show single-night dips are essentially missed. Nothing submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "allsky",
+  "points": [],
+  "files": [
+   "/workspace/skydex/ztf-dr25-dayone/REPORT.md"
+  ]
+ },
+ {
+  "id": null,
+  "label": "LVK IR1 kilonova follow-up pipeline dry run",
+  "date": "2026-12-29",
+  "hunt": null,
+  "short_title": "Kilonova pipeline tested on three past GW events",
+  "verdict": "NULL",
+  "data": "Past IGWN notices and skymaps for S230529ay, S250206dm and S230518h; GLADE+; ALeRCE ZTF; Orcus read-only",
+  "headline_result": "Dry-run null on all three past events: 0 kilonova passes in the real windows and 0 in the six controls per event. One injected AT2017gfo-like kilonova was recovered in each event. This is a pipeline test, not a new search of a live event.",
+  "summary": "Reported about 01:03 Paris on 29 Dec. S230529ay: 90% area 25,623 deg2, 162 survivors scored, 0 passes. S250206dm: 910 deg2, 3 survivors, 0 passes. S230518h: 666 deg2, 0 survivors, because no ALeRCE object lay in that region in the window. The pipeline is built for LVK IR1 on 13 Jan 2027. Lasair required authentication and Fink was unreachable, so ALeRCE was the working ZTF broker. A pass would be a candidate for vetting, not a discovery. Nothing submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "allsky",
+  "points": [],
+  "files": [
+   "/workspace/skydex/gw-ir1-pipeline/REPORT.md"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Roman Program 1400 XMM-LSS lead vetting",
+  "date": "2026-12-29",
+  "hunt": null,
+  "short_title": "Roman Program 1400 XMM-LSS, not a fresh lead",
+  "verdict": "rejected",
+  "data": "MAST public prompt products for Roman Program 1400; Skydex public search list; public posts about the XMM-LSS panorama",
+  "headline_result": "Not worth vetting as a fresh Skydex lead. The XMM-LSS part of Program 1400 is public and deep, but it has already been searched on Skydex since 24 Dec for moving objects, T dwarfs and supernovae. The Abell 3128 lensing claim is about a different dataset, about 48 deg away.",
+  "summary": "Reported about 06:53 Paris on 29 Dec. Program 1400 is early High-Latitude Wide-Area Survey data, not commissioning. MAST lists 112,151 dataset rows, about 1,718 exposures, taken 23-27 Dec over roughly RA 33.6-37.6, Dec -6.9 to -2.8. One 294 s F087 exposure reaches roughly AB 26.5-27. Already posted on Skydex: TNO candidates, T-dwarf candidates, 598 supernova candidates plus one later object, and a calibration audit. If pursued anyway, later-pass supernova residuals are the least crowded angle, and novelty is still low. Nothing submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "allsky",
+  "points": [],
+  "files": [
+   "/workspace/skydex/roman-p1400/NOTES.md"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Daily Orcus triage, 29 Dec",
+  "date": "2026-12-29",
+  "hunt": null,
+  "short_title": "Daily Orcus triage",
+  "verdict": "TRIAGE",
+  "data": "Orcus groups read-only; ALeRCE, Lasair and TNS context",
+  "headline_result": "One pick: AT 2026askj (ZTF26acpfbgp), an unclassified fast riser of at least about 2 mag in about one day, with difference stamps showing a point source. One follow-up agent launched. Other new saves were skipped as slow, classified, recurrent, stellar or poorly observed. AT 2026apax remains on watch: no spectrum, no classification, no new photometry since 28 Dec.",
+  "summary": "Triage file written 08:22 Paris on 29 Dec. Skipped examples: AT 2026aqyy rose about 1.2 mag in 4 days and its host is about 190 Mpc; AT 2026anqh is classified IIn and faint; five CV saves are recurrent old objects; ZTF26acpezmt has no jump of 2 mag or more; AT 2026asot is amateur-only with no survey light curve; ZTF26acphbqn matches a Gaia star. GRB261227A and GRB261228B have no optical photometry on Orcus. Nothing commented, classified or submitted.",
+  "agent_url": "https://cursor.com/agents/bc-e36e45a8-62b1-5f35-92e5-5ae3facaf3dd",
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026askj (ZTF26acpfbgp)",
+    "ra_deg": 75.4829199,
+    "dec_deg": 13.8326282,
+    "coord_source": "orcus/pull-2026-12-29/details/ZTF26acpfbgp.json"
+   },
+   {
+    "name": "AT 2026aqyy (ZTF26acoypxx)",
+    "ra_deg": 122.9272844,
+    "dec_deg": 15.9578619,
+    "coord_source": "orcus/pull-2026-12-29/details/ZTF26acoypxx.json"
+   },
+   {
+    "name": "AT 2026anqh (ZTF26acmanpa)",
+    "ra_deg": 12.2448864,
+    "dec_deg": 12.2844195,
+    "coord_source": "orcus/pull-2026-12-29/details/ZTF26acmanpa.json"
+   },
+   {
+    "name": "AT 2026apax (ZTF26acolszy)",
+    "ra_deg": 16.2898847,
+    "dec_deg": 2.2320576,
+    "coord_source": "orcus/pull-2026-12-29/details/ZTF26acolszy.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-29.md",
+   "/workspace/skydex/orcus/summary-2026-12-29.csv",
+   "/workspace/skydex/orcus/chased.csv"
+  ]
+ },
+ {
+  "id": null,
+  "label": "AT 2026askj vetting (cloud agent), young fast riser",
+  "date": "2026-12-29",
+  "hunt": null,
+  "short_title": "AT 2026askj real point source, class unclear",
+  "verdict": "UNDETERMINED",
+  "data": "Public ZTF difference stamps and ALeRCE/Lasair photometry; Pan-STARRS; Gaia; MPChecker and SkyBoT",
+  "headline_result": "Real point source on the public g and r difference images, so the ALeRCE stamp-classifier bogus score of 0.82 is not treated as decisive. Class is still unclear: a young supernova and a Galactic outburst both remain open. Already on TNS; no Skydex entry.",
+  "summary": "Cloud agent reported about 08:35 Paris on 29 Dec. Detections on 28 Dec: i 17.431, r 17.565, g 17.887. Previous-night limits: i 19.46, r 19.81, g 19.46. Rise at least 2.03 mag in i and 2.24 mag in r in about one day; these are lower limits because the previous epochs are non-detections. Observed g-r = 0.32 and r-i = 0.13, on a heavily reddened line of sight, SFD E(B-V) = 0.760. Peak stamp signal-to-noise 13.9 in g and 14.0 in r. A Pan-STARRS stack source with r = 23.28 lies 0.11 arcsec away; Sherlock calls the association unclear. No known asteroid. Nearest Gaia DR3 source is 15.96 arcsec away. Fink, SIMBAD and VSX lookups failed, so they are not counted as non-matches. An ATel draft exists and has not been posted. Next useful data would be a spectrum and ATLAS forced photometry. Nothing submitted.",
+  "agent_url": "https://cursor.com/agents/bc-e36e45a8-62b1-5f35-92e5-5ae3facaf3dd",
+  "branch": "cursor/vet-at-2026askj-f3dd",
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026askj (ZTF26acpfbgp)",
+    "ra_deg": 75.4829199,
+    "dec_deg": 13.8326282,
+    "coord_source": "orcus/pull-2026-12-29/details/ZTF26acpfbgp.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-29.md"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Alert-stream triage, 29 Dec",
+  "date": "2026-12-29",
+  "hunt": null,
+  "short_title": "Live alert stream and GCN alert triage",
+  "verdict": "TRIAGE",
+  "data": "Stream listener (Lasair, ALeRCE, GCN) and Orcus GCN alert mail",
+  "headline_result": "No confirmed counterpart. Fermi GBM trigger of 29 Dec 13:39:41 UTC was coarse, with error radii of about 1-12 deg across notices, and near the Sun, so it was not chased. Lasair young-SN alert ZTF26acoqrnu (2.0 d old, g 18.90, 3.05 arcsec from a Sherlock SN host) was queued but not delivered for triage, and has no vetting verdict. SVOM ECLAIRs trigger SB26122903 at 22:01 Paris, RA 53.53, Dec +4.14, error about 4.6 arcmin, was flagged as worth a morning check; the notice gives no significance, and no counterpart search has been recorded yet.",
+  "summary": "ZTF26acoqrnu stayed queued because the listener could not post the alert onward. It is not a vetted candidate. SVOM-sb26122903 is a screening flag only. Nothing submitted or posted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "ZTF26acoqrnu",
+    "ra_deg": 9.291079225,
+    "dec_deg": 1.5234407,
+    "coord_source": "stream-listener/state.sqlite pending payload"
+   },
+   {
+    "name": "SVOM-sb26122903",
+    "ra_deg": 53.5336,
+    "dec_deg": 4.1371,
+    "coord_source": "stream-listener/state.sqlite pending payload"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/stream-listener/logs/listener.log",
+   "/workspace/skydex/stream-listener/status.json"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Daily Orcus triage, 30 Dec",
+  "date": "2026-12-30",
+  "hunt": null,
+  "short_title": "Daily Orcus triage",
+  "verdict": "TRIAGE",
+  "data": "Orcus groups read-only, including newly joined GRBs (130); ALeRCE, TNS and survey context",
+  "headline_result": "No pick. No new saved source in the joined science groups, excluding Sitewide. Across 805 Sitewide saves not in prior pulls, none cleared a follow-up bar, so no cloud agent was launched. AT 2026apax remains on watch: no spectrum, no classification, and no new photometry since 28 Dec.",
+  "summary": "Triage file written 08:33 Paris on 30 Dec. GRBs group 130 is newly joined and was also queried from 2026-12-26. Unique new saved sources in joined science groups, excluding Sitewide: 0. Brightest new Sitewide reports were skipped: AT 2026atbu is a single ATLAS 16.65 detection whose rise above the prior limit is under 1 mag; AT 2026asyb brightened about 2 mag over about 5 days, not at least 1 mag/day, and its associated host NGC 3019 is about 136 Mpc. Other new 2026 Sitewide detections at or brighter than 18.8 are single or sparse points around 18.1-18.8 (AT 2026atbp, 2026astc, 2026atbo, 2026asqt, 2026atbs, 2026asro, 2026atby, 2026asra, 2026atbz). GRB261229B optical points are faint, about 21-23; GRB-261229_210105 has no optical photometry. One new unsaved Orphan Afterglows candidate, 171387528907063446, is faint and already fading (LSST z 20.63 to about 22.4). Nothing commented, classified or submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026atbu",
+    "ra_deg": 199.90921,
+    "dec_deg": -33.3806271429,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbu.json"
+   },
+   {
+    "name": "AT 2026asyb",
+    "ra_deg": 147.528062941,
+    "dec_deg": 12.7423005882,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asyb.json"
+   },
+   {
+    "name": "AT 2026atbp",
+    "ra_deg": 210.168931667,
+    "dec_deg": -28.9795683333,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbp.json"
+   },
+   {
+    "name": "AT 2026astc",
+    "ra_deg": 350.87059625,
+    "dec_deg": -31.92680875,
+    "coord_source": "orcus/pull-2026-12-30/details/2026astc.json"
+   },
+   {
+    "name": "AT 2026atbo",
+    "ra_deg": 351.2851375,
+    "dec_deg": -19.4442725,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbo.json"
+   },
+   {
+    "name": "AT 2026asqt",
+    "ra_deg": 349.1637653,
+    "dec_deg": -27.7221284,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asqt.json"
+   },
+   {
+    "name": "AT 2026atbs",
+    "ra_deg": 332.240707778,
+    "dec_deg": -3.37403888889,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbs.json"
+   },
+   {
+    "name": "AT 2026asro",
+    "ra_deg": 147.495024,
+    "dec_deg": 34.61555,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asro.json"
+   },
+   {
+    "name": "AT 2026atby",
+    "ra_deg": 160.214485,
+    "dec_deg": 40.6286166667,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atby.json"
+   },
+   {
+    "name": "AT 2026asra",
+    "ra_deg": 98.60420227050781,
+    "dec_deg": 43.75352478027344,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asra.json"
+   },
+   {
+    "name": "AT 2026atbz",
+    "ra_deg": 341.526506471,
+    "dec_deg": 28.8331782353,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbz.json"
+   },
+   {
+    "name": "GRB261229B",
+    "ra_deg": 53.46129166666666,
+    "dec_deg": 4.121777777777777,
+    "coord_source": "orcus/pull-2026-12-30/details/GRB261229B.json"
+   },
+   {
+    "name": "GRB-261229_210105",
+    "ra_deg": 53.5336,
+    "dec_deg": 4.1371,
+    "coord_source": "orcus/pull-2026-12-30/details/GRB-261229_210105.json"
+   },
+   {
+    "name": "171387528907063446",
+    "ra_deg": 111.12681462977596,
+    "dec_deg": -67.40937464302931,
+    "coord_source": "orcus/pull-2026-12-30/details/171387528907063446.json"
+   },
+   {
+    "name": "AT 2026apax (ZTF26acolszy)",
+    "ra_deg": 16.2898847,
+    "dec_deg": 2.2320576,
+    "coord_source": "orcus/pull-2026-12-30/details/ZTF26acolszy.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-30.md",
+   "/workspace/skydex/orcus/summary-2026-12-30.csv"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Alert-stream triage, 30 Dec",
+  "date": "2026-12-30",
+  "hunt": null,
+  "short_title": "Live alert stream triage",
+  "verdict": "TRIAGE",
+  "data": "Stream listener (Lasair LSST, Lasair ZTF, ALeRCE, GCN)",
+  "headline_result": "No confirmed counterpart and no vetted candidate. One new listener alert since the 29 Dec sync: Lasair LSST BBB fast-riser LSST-171405084080996450, queued at 05:36 Paris on 30 Dec (rise 0.528 mag/day, n=5, Sherlock SN). The topic carries no coordinates. The same internal name appears on Orcus Sitewide as AT 2026atev, unclassified, with faint LSST points around 22.6-23.4. It was queued but not delivered for triage, and has no vetting verdict.",
+  "summary": "The listener still could not post alerts onward, so queued alerts stayed undelivered. ZTF26acoqrnu and SVOM-sb26122903, already recorded on 29 Dec, remain queued. No counterpart search for SVOM-sb26122903 has been recorded. AT 2026atev photometry on Orcus: LSST i 23.353 and 23.253 on 2026-12-29, then z 23.004 and 22.822 and r 22.571 on 2026-12-30. This is a screening flag only, not a discovery. Nothing submitted or posted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026atev (LSST-171405084080996450)",
+    "ra_deg": 54.1366504,
+    "dec_deg": -27.7620371,
+    "coord_source": "orcus/pull-2026-12-30/sources_group_2.json tns_info; listener payload had no coordinates"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/stream-listener/logs/listener.log",
+   "/workspace/skydex/stream-listener/status.json"
+  ]
  }
 ]

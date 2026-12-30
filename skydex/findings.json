@@ -6320,5 +6320,141 @@
    "/workspace/skydex/stream-listener/logs/listener.log",
    "/workspace/skydex/stream-listener/status.json"
   ]
+ },
+ {
+  "id": null,
+  "label": "Daily Orcus triage, 30 Dec",
+  "date": "2026-12-30",
+  "hunt": null,
+  "short_title": "Daily Orcus triage",
+  "verdict": "TRIAGE",
+  "data": "Orcus groups read-only, including newly joined GRBs (130); ALeRCE, TNS and survey context",
+  "headline_result": "No pick. No new saved source in the joined science groups, excluding Sitewide. Across 805 Sitewide saves not in prior pulls, none cleared a follow-up bar, so no cloud agent was launched. AT 2026apax remains on watch: no spectrum, no classification, and no new photometry since 28 Dec.",
+  "summary": "Triage file written 08:33 Paris on 30 Dec. GRBs group 130 is newly joined and was also queried from 2026-12-26. Unique new saved sources in joined science groups, excluding Sitewide: 0. Brightest new Sitewide reports were skipped: AT 2026atbu is a single ATLAS 16.65 detection whose rise above the prior limit is under 1 mag; AT 2026asyb brightened about 2 mag over about 5 days, not at least 1 mag/day, and its associated host NGC 3019 is about 136 Mpc. Other new 2026 Sitewide detections at or brighter than 18.8 are single or sparse points around 18.1-18.8 (AT 2026atbp, 2026astc, 2026atbo, 2026asqt, 2026atbs, 2026asro, 2026atby, 2026asra, 2026atbz). GRB261229B optical points are faint, about 21-23; GRB-261229_210105 has no optical photometry. One new unsaved Orphan Afterglows candidate, 171387528907063446, is faint and already fading (LSST z 20.63 to about 22.4). Nothing commented, classified or submitted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026atbu",
+    "ra_deg": 199.90921,
+    "dec_deg": -33.3806271429,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbu.json"
+   },
+   {
+    "name": "AT 2026asyb",
+    "ra_deg": 147.528062941,
+    "dec_deg": 12.7423005882,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asyb.json"
+   },
+   {
+    "name": "AT 2026atbp",
+    "ra_deg": 210.168931667,
+    "dec_deg": -28.9795683333,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbp.json"
+   },
+   {
+    "name": "AT 2026astc",
+    "ra_deg": 350.87059625,
+    "dec_deg": -31.92680875,
+    "coord_source": "orcus/pull-2026-12-30/details/2026astc.json"
+   },
+   {
+    "name": "AT 2026atbo",
+    "ra_deg": 351.2851375,
+    "dec_deg": -19.4442725,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbo.json"
+   },
+   {
+    "name": "AT 2026asqt",
+    "ra_deg": 349.1637653,
+    "dec_deg": -27.7221284,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asqt.json"
+   },
+   {
+    "name": "AT 2026atbs",
+    "ra_deg": 332.240707778,
+    "dec_deg": -3.37403888889,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbs.json"
+   },
+   {
+    "name": "AT 2026asro",
+    "ra_deg": 147.495024,
+    "dec_deg": 34.61555,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asro.json"
+   },
+   {
+    "name": "AT 2026atby",
+    "ra_deg": 160.214485,
+    "dec_deg": 40.6286166667,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atby.json"
+   },
+   {
+    "name": "AT 2026asra",
+    "ra_deg": 98.60420227050781,
+    "dec_deg": 43.75352478027344,
+    "coord_source": "orcus/pull-2026-12-30/details/2026asra.json"
+   },
+   {
+    "name": "AT 2026atbz",
+    "ra_deg": 341.526506471,
+    "dec_deg": 28.8331782353,
+    "coord_source": "orcus/pull-2026-12-30/details/2026atbz.json"
+   },
+   {
+    "name": "GRB261229B",
+    "ra_deg": 53.46129166666666,
+    "dec_deg": 4.121777777777777,
+    "coord_source": "orcus/pull-2026-12-30/details/GRB261229B.json"
+   },
+   {
+    "name": "GRB-261229_210105",
+    "ra_deg": 53.5336,
+    "dec_deg": 4.1371,
+    "coord_source": "orcus/pull-2026-12-30/details/GRB-261229_210105.json"
+   },
+   {
+    "name": "171387528907063446",
+    "ra_deg": 111.12681462977596,
+    "dec_deg": -67.40937464302931,
+    "coord_source": "orcus/pull-2026-12-30/details/171387528907063446.json"
+   },
+   {
+    "name": "AT 2026apax (ZTF26acolszy)",
+    "ra_deg": 16.2898847,
+    "dec_deg": 2.2320576,
+    "coord_source": "orcus/pull-2026-12-30/details/ZTF26acolszy.json"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/orcus/triage-2026-12-30.md",
+   "/workspace/skydex/orcus/summary-2026-12-30.csv"
+  ]
+ },
+ {
+  "id": null,
+  "label": "Alert-stream triage, 30 Dec",
+  "date": "2026-12-30",
+  "hunt": null,
+  "short_title": "Live alert stream triage",
+  "verdict": "TRIAGE",
+  "data": "Stream listener (Lasair LSST, Lasair ZTF, ALeRCE, GCN)",
+  "headline_result": "No confirmed counterpart and no vetted candidate. One new listener alert since the 29 Dec sync: Lasair LSST BBB fast-riser LSST-171405084080996450, queued at 05:36 Paris on 30 Dec (rise 0.528 mag/day, n=5, Sherlock SN). The topic carries no coordinates. The same internal name appears on Orcus Sitewide as AT 2026atev, unclassified, with faint LSST points around 22.6-23.4. It was queued but not delivered for triage, and has no vetting verdict.",
+  "summary": "The listener still could not post alerts onward, so queued alerts stayed undelivered. ZTF26acoqrnu and SVOM-sb26122903, already recorded on 29 Dec, remain queued. No counterpart search for SVOM-sb26122903 has been recorded. AT 2026atev photometry on Orcus: LSST i 23.353 and 23.253 on 2026-12-29, then z 23.004 and 22.822 and r 22.571 on 2026-12-30. This is a screening flag only, not a discovery. Nothing submitted or posted.",
+  "agent_url": null,
+  "branch": null,
+  "footprint_type": "points",
+  "points": [
+   {
+    "name": "AT 2026atev (LSST-171405084080996450)",
+    "ra_deg": 54.1366504,
+    "dec_deg": -27.7620371,
+    "coord_source": "orcus/pull-2026-12-30/sources_group_2.json tns_info; listener payload had no coordinates"
+   }
+  ],
+  "files": [
+   "/workspace/skydex/stream-listener/logs/listener.log",
+   "/workspace/skydex/stream-listener/status.json"
+  ]
  }
 ]

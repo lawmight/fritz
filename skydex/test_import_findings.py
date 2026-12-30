@@ -245,3 +245,33 @@ def test_logbook_records_28_29_dec_batch_with_null_ids():
         assert by_id[search_id]["verdict"] == verdict
         assert stable_search_id({"id": None, "label": label}) == search_id
         assert map_verdict(verdict) == mapped
+
+
+def test_logbook_records_30_dec_batch_with_null_ids():
+    raw = json.loads((Path(__file__).resolve().parent / "findings.json").read_text())
+    findings = normalize_findings(raw)
+    by_id = {item["id"]: item for item in findings}
+    ids = [item["id"] for item in findings]
+    assert len(ids) == len(set(ids))
+
+    expected = {
+        "Daily Orcus triage, 30 Dec": (
+            "X-daily-orcus-triage-30-dec",
+            "TRIAGE",
+            "NULL",
+        ),
+        "Alert-stream triage, 30 Dec": (
+            "X-alert-stream-triage-30-dec",
+            "TRIAGE",
+            "NULL",
+        ),
+    }
+    raw_by_label = {item.get("label"): item for item in raw if item.get("label")}
+    for label, (search_id, verdict, mapped) in expected.items():
+        stored = raw_by_label[label]
+        assert stored["id"] is None
+        assert stored["verdict"] == verdict
+        assert by_id[search_id]["label"] == label
+        assert by_id[search_id]["verdict"] == verdict
+        assert stable_search_id({"id": None, "label": label}) == search_id
+        assert map_verdict(verdict) == mapped
